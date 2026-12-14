@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_H008_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H008_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pepper, purple, pocket, pocketbook, promise, patient, pencil, present, protect, paperclip, paper",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "pepper,",
+      "start": 0.56,
+      "end": 1.11,
+      "confidence": 0.906
+    },
+    {
+      "word": "purple,",
+      "start": 5.86,
+      "end": 6.3,
+      "confidence": 0.969
+    },
+    {
+      "word": "pocket,",
+      "start": 11.71,
+      "end": 12.15,
+      "confidence": 0.978
+    },
+    {
+      "word": "pocketbook,",
+      "start": 16.83,
+      "end": 17.14,
+      "confidence": 0.959
+    },
+    {
+      "word": "promise,",
+      "start": 22.11,
+      "end": 22.56,
+      "confidence": 0.921
+    },
+    {
+      "word": "patient,",
+      "start": 27.32,
+      "end": 27.65,
+      "confidence": 0.925
+    },
+    {
+      "word": "pencil,",
+      "start": 33.37,
+      "end": 33.92,
+      "confidence": 0.985
+    },
+    {
+      "word": "present,",
+      "start": 38.84,
+      "end": 39.02,
+      "confidence": 0.907
+    },
+    {
+      "word": "protect,",
+      "start": 43.94,
+      "end": 44.41,
+      "confidence": 0.916
+    },
+    {
+      "word": "paperclip,",
+      "start": 49.33,
+      "end": 49.69,
+      "confidence": 0.903
+    },
+    {
+      "word": "paper",
+      "start": 55.31,
+      "end": 55.73,
+      "confidence": 0.905
+    }
+  ]
+}

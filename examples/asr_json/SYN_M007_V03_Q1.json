@@ -1,0 +1,171 @@
+{
+  "audio_file": "SYN_M007_V03_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_M007_V03_Q1.wav",
+  "duration": 20.0,
+  "transcript": "A bag is resting on the floor. A cup sits beside a plate. The window is open near a chair. A person is standing beside a table.",
+  "word_count": 27,
+  "word_timestamps": [
+    {
+      "word": "A",
+      "start": 0.08,
+      "end": 0.51,
+      "confidence": 0.98
+    },
+    {
+      "word": "bag",
+      "start": 0.75,
+      "end": 1.13,
+      "confidence": 0.907
+    },
+    {
+      "word": "is",
+      "start": 1.55,
+      "end": 2.04,
+      "confidence": 0.98
+    },
+    {
+      "word": "resting",
+      "start": 2.28,
+      "end": 2.68,
+      "confidence": 0.932
+    },
+    {
+      "word": "on",
+      "start": 3.0,
+      "end": 3.47,
+      "confidence": 0.982
+    },
+    {
+      "word": "the",
+      "start": 3.77,
+      "end": 3.96,
+      "confidence": 0.956
+    },
+    {
+      "word": "floor.",
+      "start": 4.5,
+      "end": 4.77,
+      "confidence": 0.95
+    },
+    {
+      "word": "A",
+      "start": 5.25,
+      "end": 5.72,
+      "confidence": 0.921
+    },
+    {
+      "word": "cup",
+      "start": 5.97,
+      "end": 6.26,
+      "confidence": 0.912
+    },
+    {
+      "word": "sits",
+      "start": 6.74,
+      "end": 7.06,
+      "confidence": 0.914
+    },
+    {
+      "word": "beside",
+      "start": 7.51,
+      "end": 7.77,
+      "confidence": 0.941
+    },
+    {
+      "word": "a",
+      "start": 8.19,
+      "end": 8.48,
+      "confidence": 0.977
+    },
+    {
+      "word": "plate.",
+      "start": 8.92,
+      "end": 9.21,
+      "confidence": 0.917
+    },
+    {
+      "word": "The",
+      "start": 9.63,
+      "end": 9.91,
+      "confidence": 0.969
+    },
+    {
+      "word": "window",
+      "start": 10.44,
+      "end": 10.83,
+      "confidence": 0.982
+    },
+    {
+      "word": "is",
+      "start": 11.18,
+      "end": 11.5,
+      "confidence": 0.969
+    },
+    {
+      "word": "open",
+      "start": 11.88,
+      "end": 12.34,
+      "confidence": 0.919
+    },
+    {
+      "word": "near",
+      "start": 12.61,
+      "end": 13.01,
+      "confidence": 0.988
+    },
+    {
+      "word": "a",
+      "start": 13.44,
+      "end": 13.67,
+      "confidence": 0.983
+    },
+    {
+      "word": "chair.",
+      "start": 14.1,
+      "end": 14.37,
+      "confidence": 0.903
+    },
+    {
+      "word": "A",
+      "start": 14.84,
+      "end": 15.33,
+      "confidence": 0.938
+    },
+    {
+      "word": "person",
+      "start": 15.57,
+      "end": 16.02,
+      "confidence": 0.908
+    },
+    {
+      "word": "is",
+      "start": 16.32,
+      "end": 16.76,
+      "confidence": 0.93
+    },
+    {
+      "word": "standing",
+      "start": 17.07,
+      "end": 17.35,
+      "confidence": 0.988
+    },
+    {
+      "word": "beside",
+      "start": 17.89,
+      "end": 18.06,
+      "confidence": 0.956
+    },
+    {
+      "word": "a",
+      "start": 18.58,
+      "end": 19.06,
+      "confidence": 0.977
+    },
+    {
+      "word": "table.",
+      "start": 19.32,
+      "end": 19.64,
+      "confidence": 0.936
+    }
+  ]
+}

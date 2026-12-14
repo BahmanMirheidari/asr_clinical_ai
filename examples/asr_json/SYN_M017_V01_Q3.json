@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_M017_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M017_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "paper, prepare, perfect, pencil, people, protect",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "paper,",
+      "start": 1.1,
+      "end": 1.67,
+      "confidence": 0.946
+    },
+    {
+      "word": "prepare,",
+      "start": 11.47,
+      "end": 11.82,
+      "confidence": 0.94
+    },
+    {
+      "word": "perfect,",
+      "start": 20.42,
+      "end": 20.71,
+      "confidence": 0.928
+    },
+    {
+      "word": "pencil,",
+      "start": 30.67,
+      "end": 30.86,
+      "confidence": 0.976
+    },
+    {
+      "word": "people,",
+      "start": 40.9,
+      "end": 41.09,
+      "confidence": 0.99
+    },
+    {
+      "word": "protect",
+      "start": 50.81,
+      "end": 51.3,
+      "confidence": 0.979
+    }
+  ]
+}

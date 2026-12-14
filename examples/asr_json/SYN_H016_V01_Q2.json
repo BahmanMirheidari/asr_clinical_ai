@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_H016_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H016_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "otter, ant, eagle, cat, tiger, goat, deer, frog, monkey, whale",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "otter,",
+      "start": 0.88,
+      "end": 1.21,
+      "confidence": 0.976
+    },
+    {
+      "word": "ant,",
+      "start": 6.53,
+      "end": 6.88,
+      "confidence": 0.992
+    },
+    {
+      "word": "eagle,",
+      "start": 12.6,
+      "end": 13.09,
+      "confidence": 0.951
+    },
+    {
+      "word": "cat,",
+      "start": 18.45,
+      "end": 18.65,
+      "confidence": 0.913
+    },
+    {
+      "word": "tiger,",
+      "start": 24.21,
+      "end": 24.79,
+      "confidence": 0.954
+    },
+    {
+      "word": "goat,",
+      "start": 30.49,
+      "end": 30.68,
+      "confidence": 0.992
+    },
+    {
+      "word": "deer,",
+      "start": 36.08,
+      "end": 36.29,
+      "confidence": 0.941
+    },
+    {
+      "word": "frog,",
+      "start": 42.68,
+      "end": 43.08,
+      "confidence": 0.917
+    },
+    {
+      "word": "monkey,",
+      "start": 48.33,
+      "end": 48.82,
+      "confidence": 0.982
+    },
+    {
+      "word": "whale",
+      "start": 54.64,
+      "end": 55.02,
+      "confidence": 0.974
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "audio_file": "SYN_M008_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M008_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pocketbook, present, prepare, purple, paper, people, popular, puzzle, parade",
+  "word_count": 9,
+  "word_timestamps": [
+    {
+      "word": "pocketbook,",
+      "start": 0.32,
+      "end": 0.78,
+      "confidence": 0.99
+    },
+    {
+      "word": "present,",
+      "start": 7.32,
+      "end": 7.85,
+      "confidence": 0.988
+    },
+    {
+      "word": "prepare,",
+      "start": 14.12,
+      "end": 14.52,
+      "confidence": 0.983
+    },
+    {
+      "word": "purple,",
+      "start": 20.48,
+      "end": 20.65,
+      "confidence": 0.928
+    },
+    {
+      "word": "paper,",
+      "start": 27.25,
+      "end": 27.68,
+      "confidence": 0.986
+    },
+    {
+      "word": "people,",
+      "start": 34.3,
+      "end": 34.49,
+      "confidence": 0.948
+    },
+    {
+      "word": "popular,",
+      "start": 40.02,
+      "end": 40.47,
+      "confidence": 0.982
+    },
+    {
+      "word": "puzzle,",
+      "start": 46.9,
+      "end": 47.45,
+      "confidence": 0.927
+    },
+    {
+      "word": "parade",
+      "start": 54.12,
+      "end": 54.47,
+      "confidence": 0.991
+    }
+  ]
+}

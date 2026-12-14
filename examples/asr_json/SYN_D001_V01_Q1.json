@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_D001_V01_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_D001_V01_Q1.wav",
+  "duration": 20.0,
+  "transcript": "A bag is resting on the floor.",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "A",
+      "start": 0.06,
+      "end": 0.5,
+      "confidence": 0.928
+    },
+    {
+      "word": "bag",
+      "start": 3.01,
+      "end": 3.52,
+      "confidence": 0.954
+    },
+    {
+      "word": "is",
+      "start": 6.0,
+      "end": 6.55,
+      "confidence": 0.994
+    },
+    {
+      "word": "resting",
+      "start": 8.93,
+      "end": 9.12,
+      "confidence": 0.955
+    },
+    {
+      "word": "on",
+      "start": 11.61,
+      "end": 11.87,
+      "confidence": 0.944
+    },
+    {
+      "word": "the",
+      "start": 14.53,
+      "end": 14.73,
+      "confidence": 0.939
+    },
+    {
+      "word": "floor.",
+      "start": 17.22,
+      "end": 17.49,
+      "confidence": 0.978
+    }
+  ]
+}

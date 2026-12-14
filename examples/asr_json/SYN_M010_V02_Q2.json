@@ -1,0 +1,63 @@
+{
+  "audio_file": "SYN_M010_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M010_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "panda, sheep, frog, dolphin, goat, whale, deer, dog, fox",
+  "word_count": 9,
+  "word_timestamps": [
+    {
+      "word": "panda,",
+      "start": 0.67,
+      "end": 1.09,
+      "confidence": 0.93
+    },
+    {
+      "word": "sheep,",
+      "start": 7.21,
+      "end": 7.37,
+      "confidence": 0.926
+    },
+    {
+      "word": "frog,",
+      "start": 13.65,
+      "end": 14.0,
+      "confidence": 0.912
+    },
+    {
+      "word": "dolphin,",
+      "start": 20.3,
+      "end": 20.46,
+      "confidence": 0.924
+    },
+    {
+      "word": "goat,",
+      "start": 27.15,
+      "end": 27.49,
+      "confidence": 0.91
+    },
+    {
+      "word": "whale,",
+      "start": 33.98,
+      "end": 34.27,
+      "confidence": 0.921
+    },
+    {
+      "word": "deer,",
+      "start": 40.57,
+      "end": 40.82,
+      "confidence": 0.925
+    },
+    {
+      "word": "dog,",
+      "start": 47.13,
+      "end": 47.35,
+      "confidence": 0.953
+    },
+    {
+      "word": "fox",
+      "start": 53.74,
+      "end": 54.25,
+      "confidence": 0.984
+    }
+  ]
+}

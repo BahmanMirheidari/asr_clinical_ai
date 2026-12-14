@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_M004_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M004_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "parcel, pillow, pencil, possible, people, puzzle",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "parcel,",
+      "start": 0.47,
+      "end": 0.75,
+      "confidence": 0.99
+    },
+    {
+      "word": "pillow,",
+      "start": 10.14,
+      "end": 10.39,
+      "confidence": 0.94
+    },
+    {
+      "word": "pencil,",
+      "start": 20.89,
+      "end": 21.05,
+      "confidence": 0.959
+    },
+    {
+      "word": "possible,",
+      "start": 31.1,
+      "end": 31.56,
+      "confidence": 0.91
+    },
+    {
+      "word": "people,",
+      "start": 40.9,
+      "end": 41.45,
+      "confidence": 0.973
+    },
+    {
+      "word": "puzzle",
+      "start": 50.21,
+      "end": 50.55,
+      "confidence": 0.932
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "audio_file": "SYN_D004_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D004_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "bear, fox, whale, sheep, horse",
+  "word_count": 5,
+  "word_timestamps": [
+    {
+      "word": "bear,",
+      "start": 0.05,
+      "end": 0.35,
+      "confidence": 0.922
+    },
+    {
+      "word": "fox,",
+      "start": 13.52,
+      "end": 14.04,
+      "confidence": 0.967
+    },
+    {
+      "word": "whale,",
+      "start": 24.92,
+      "end": 25.44,
+      "confidence": 0.907
+    },
+    {
+      "word": "sheep,",
+      "start": 37.28,
+      "end": 37.74,
+      "confidence": 0.968
+    },
+    {
+      "word": "horse",
+      "start": 48.58,
+      "end": 49.07,
+      "confidence": 0.926
+    }
+  ]
+}

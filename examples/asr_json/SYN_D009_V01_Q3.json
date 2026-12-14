@@ -1,0 +1,33 @@
+{
+  "audio_file": "SYN_D009_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D009_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "paper, popular, peach, purpose",
+  "word_count": 4,
+  "word_timestamps": [
+    {
+      "word": "paper,",
+      "start": 1.68,
+      "end": 2.15,
+      "confidence": 0.983
+    },
+    {
+      "word": "popular,",
+      "start": 16.18,
+      "end": 16.68,
+      "confidence": 0.991
+    },
+    {
+      "word": "peach,",
+      "start": 31.66,
+      "end": 31.86,
+      "confidence": 0.961
+    },
+    {
+      "word": "purpose",
+      "start": 45.51,
+      "end": 45.96,
+      "confidence": 0.992
+    }
+  ]
+}

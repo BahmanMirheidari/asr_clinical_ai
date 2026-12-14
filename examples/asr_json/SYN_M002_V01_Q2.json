@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M002_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M002_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "horse, ant, bear, rabbit, dog, tiger, sheep",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "horse,",
+      "start": 0.23,
+      "end": 0.74,
+      "confidence": 0.939
+    },
+    {
+      "word": "ant,",
+      "start": 8.84,
+      "end": 9.08,
+      "confidence": 0.99
+    },
+    {
+      "word": "bear,",
+      "start": 17.39,
+      "end": 17.66,
+      "confidence": 0.926
+    },
+    {
+      "word": "rabbit,",
+      "start": 26.39,
+      "end": 26.57,
+      "confidence": 0.924
+    },
+    {
+      "word": "dog,",
+      "start": 34.46,
+      "end": 34.93,
+      "confidence": 0.962
+    },
+    {
+      "word": "tiger,",
+      "start": 43.95,
+      "end": 44.41,
+      "confidence": 0.961
+    },
+    {
+      "word": "sheep",
+      "start": 52.17,
+      "end": 52.54,
+      "confidence": 0.951
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_H014_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H014_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "tiger, otter, goat, sheep, frog, bear, dog, horse, eagle, whale, monkey",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "tiger,",
+      "start": 0.32,
+      "end": 0.59,
+      "confidence": 0.972
+    },
+    {
+      "word": "otter,",
+      "start": 5.73,
+      "end": 6.16,
+      "confidence": 0.922
+    },
+    {
+      "word": "goat,",
+      "start": 11.36,
+      "end": 11.8,
+      "confidence": 0.905
+    },
+    {
+      "word": "sheep,",
+      "start": 16.37,
+      "end": 16.78,
+      "confidence": 0.962
+    },
+    {
+      "word": "frog,",
+      "start": 22.14,
+      "end": 22.58,
+      "confidence": 0.956
+    },
+    {
+      "word": "bear,",
+      "start": 27.55,
+      "end": 28.11,
+      "confidence": 0.924
+    },
+    {
+      "word": "dog,",
+      "start": 33.2,
+      "end": 33.53,
+      "confidence": 0.922
+    },
+    {
+      "word": "horse,",
+      "start": 38.86,
+      "end": 39.4,
+      "confidence": 0.967
+    },
+    {
+      "word": "eagle,",
+      "start": 43.96,
+      "end": 44.26,
+      "confidence": 0.976
+    },
+    {
+      "word": "whale,",
+      "start": 49.55,
+      "end": 49.99,
+      "confidence": 0.98
+    },
+    {
+      "word": "monkey",
+      "start": 54.93,
+      "end": 55.23,
+      "confidence": 0.916
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "audio_file": "SYN_D006_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D006_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "present, parade, paperclip, porch, protect",
+  "word_count": 5,
+  "word_timestamps": [
+    {
+      "word": "present,",
+      "start": 1.72,
+      "end": 2.28,
+      "confidence": 0.933
+    },
+    {
+      "word": "parade,",
+      "start": 13.26,
+      "end": 13.83,
+      "confidence": 0.913
+    },
+    {
+      "word": "paperclip,",
+      "start": 25.08,
+      "end": 25.55,
+      "confidence": 0.957
+    },
+    {
+      "word": "porch,",
+      "start": 37.72,
+      "end": 37.94,
+      "confidence": 0.949
+    },
+    {
+      "word": "protect",
+      "start": 48.13,
+      "end": 48.56,
+      "confidence": 0.944
+    }
+  ]
+}

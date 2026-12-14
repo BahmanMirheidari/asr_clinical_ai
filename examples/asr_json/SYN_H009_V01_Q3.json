@@ -1,0 +1,81 @@
+{
+  "audio_file": "SYN_H009_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H009_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "parade, paper, patient, paint, pencil, popular, piano, perfect, pepper, present, pleasant, prepare",
+  "word_count": 12,
+  "word_timestamps": [
+    {
+      "word": "parade,",
+      "start": 0.09,
+      "end": 0.57,
+      "confidence": 0.92
+    },
+    {
+      "word": "paper,",
+      "start": 5.07,
+      "end": 5.48,
+      "confidence": 0.923
+    },
+    {
+      "word": "patient,",
+      "start": 10.42,
+      "end": 10.62,
+      "confidence": 0.955
+    },
+    {
+      "word": "paint,",
+      "start": 15.53,
+      "end": 15.97,
+      "confidence": 0.994
+    },
+    {
+      "word": "pencil,",
+      "start": 20.69,
+      "end": 21.09,
+      "confidence": 0.908
+    },
+    {
+      "word": "popular,",
+      "start": 25.01,
+      "end": 25.18,
+      "confidence": 0.971
+    },
+    {
+      "word": "piano,",
+      "start": 30.24,
+      "end": 30.56,
+      "confidence": 0.924
+    },
+    {
+      "word": "perfect,",
+      "start": 35.28,
+      "end": 35.78,
+      "confidence": 0.908
+    },
+    {
+      "word": "pepper,",
+      "start": 40.06,
+      "end": 40.27,
+      "confidence": 0.976
+    },
+    {
+      "word": "present,",
+      "start": 45.66,
+      "end": 45.89,
+      "confidence": 0.916
+    },
+    {
+      "word": "pleasant,",
+      "start": 50.44,
+      "end": 50.82,
+      "confidence": 0.958
+    },
+    {
+      "word": "prepare",
+      "start": 55.04,
+      "end": 55.43,
+      "confidence": 0.914
+    }
+  ]
+}

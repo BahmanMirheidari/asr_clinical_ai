@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_M002_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M002_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pepper, popular, paperclip, protect, prepare, perfect",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "pepper,",
+      "start": 1.28,
+      "end": 1.83,
+      "confidence": 0.92
+    },
+    {
+      "word": "popular,",
+      "start": 10.19,
+      "end": 10.68,
+      "confidence": 0.987
+    },
+    {
+      "word": "paperclip,",
+      "start": 20.66,
+      "end": 20.95,
+      "confidence": 0.974
+    },
+    {
+      "word": "protect,",
+      "start": 31.24,
+      "end": 31.75,
+      "confidence": 0.966
+    },
+    {
+      "word": "prepare,",
+      "start": 40.86,
+      "end": 41.24,
+      "confidence": 0.944
+    },
+    {
+      "word": "perfect",
+      "start": 51.32,
+      "end": 51.62,
+      "confidence": 0.949
+    }
+  ]
+}

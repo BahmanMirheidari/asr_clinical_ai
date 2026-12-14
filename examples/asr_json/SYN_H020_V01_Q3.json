@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_H020_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H020_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "prepare, paper, puddle, perfect, parcel, paint, possible, pencil",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "prepare,",
+      "start": 0.68,
+      "end": 0.97,
+      "confidence": 0.9
+    },
+    {
+      "word": "paper,",
+      "start": 7.8,
+      "end": 7.99,
+      "confidence": 0.951
+    },
+    {
+      "word": "puddle,",
+      "start": 15.08,
+      "end": 15.64,
+      "confidence": 0.975
+    },
+    {
+      "word": "perfect,",
+      "start": 22.87,
+      "end": 23.22,
+      "confidence": 0.916
+    },
+    {
+      "word": "parcel,",
+      "start": 30.82,
+      "end": 31.34,
+      "confidence": 0.9
+    },
+    {
+      "word": "paint,",
+      "start": 38.06,
+      "end": 38.27,
+      "confidence": 0.946
+    },
+    {
+      "word": "possible,",
+      "start": 45.7,
+      "end": 45.93,
+      "confidence": 0.961
+    },
+    {
+      "word": "pencil",
+      "start": 53.02,
+      "end": 53.19,
+      "confidence": 0.97
+    }
+  ]
+}

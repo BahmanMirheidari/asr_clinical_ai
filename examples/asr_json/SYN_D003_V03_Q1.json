@@ -1,0 +1,33 @@
+{
+  "audio_file": "SYN_D003_V03_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_D003_V03_Q1.wav",
+  "duration": 20.0,
+  "transcript": "I see a table.",
+  "word_count": 4,
+  "word_timestamps": [
+    {
+      "word": "I",
+      "start": 0.24,
+      "end": 0.76,
+      "confidence": 0.923
+    },
+    {
+      "word": "see",
+      "start": 5.41,
+      "end": 5.61,
+      "confidence": 0.934
+    },
+    {
+      "word": "a",
+      "start": 10.14,
+      "end": 10.71,
+      "confidence": 0.959
+    },
+    {
+      "word": "table.",
+      "start": 15.74,
+      "end": 16.05,
+      "confidence": 0.959
+    }
+  ]
+}

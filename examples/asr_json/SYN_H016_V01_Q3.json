@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_H016_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H016_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "paperclip, pleasant, promise, popular, puddle, piano, people",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "paperclip,",
+      "start": 0.96,
+      "end": 1.35,
+      "confidence": 0.933
+    },
+    {
+      "word": "pleasant,",
+      "start": 9.64,
+      "end": 10.1,
+      "confidence": 0.935
+    },
+    {
+      "word": "promise,",
+      "start": 18.25,
+      "end": 18.75,
+      "confidence": 0.956
+    },
+    {
+      "word": "popular,",
+      "start": 26.72,
+      "end": 27.18,
+      "confidence": 0.903
+    },
+    {
+      "word": "puddle,",
+      "start": 34.61,
+      "end": 35.11,
+      "confidence": 0.991
+    },
+    {
+      "word": "piano,",
+      "start": 43.58,
+      "end": 43.96,
+      "confidence": 0.957
+    },
+    {
+      "word": "people",
+      "start": 51.55,
+      "end": 52.07,
+      "confidence": 0.927
+    }
+  ]
+}

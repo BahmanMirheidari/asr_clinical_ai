@@ -1,0 +1,15 @@
+{
+  "audio_file": "SYN_D010_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D010_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pocketbook",
+  "word_count": 1,
+  "word_timestamps": [
+    {
+      "word": "pocketbook",
+      "start": 8.49,
+      "end": 8.83,
+      "confidence": 0.926
+    }
+  ]
+}

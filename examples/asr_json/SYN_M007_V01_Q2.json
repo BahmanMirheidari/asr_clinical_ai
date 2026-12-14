@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_M007_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M007_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "eagle, panda, sheep, cat, lion, whale, deer, otter, frog, horse, ant",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "eagle,",
+      "start": 0.56,
+      "end": 0.98,
+      "confidence": 0.982
+    },
+    {
+      "word": "panda,",
+      "start": 5.86,
+      "end": 6.14,
+      "confidence": 0.958
+    },
+    {
+      "word": "sheep,",
+      "start": 11.27,
+      "end": 11.69,
+      "confidence": 0.969
+    },
+    {
+      "word": "cat,",
+      "start": 17.03,
+      "end": 17.2,
+      "confidence": 0.971
+    },
+    {
+      "word": "lion,",
+      "start": 22.03,
+      "end": 22.19,
+      "confidence": 0.933
+    },
+    {
+      "word": "whale,",
+      "start": 27.48,
+      "end": 27.99,
+      "confidence": 0.931
+    },
+    {
+      "word": "deer,",
+      "start": 33.37,
+      "end": 33.83,
+      "confidence": 0.921
+    },
+    {
+      "word": "otter,",
+      "start": 38.21,
+      "end": 38.62,
+      "confidence": 0.986
+    },
+    {
+      "word": "frog,",
+      "start": 44.39,
+      "end": 44.78,
+      "confidence": 0.955
+    },
+    {
+      "word": "horse,",
+      "start": 49.57,
+      "end": 50.13,
+      "confidence": 0.938
+    },
+    {
+      "word": "ant",
+      "start": 55.3,
+      "end": 55.5,
+      "confidence": 0.943
+    }
+  ]
+}

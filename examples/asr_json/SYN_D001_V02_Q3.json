@@ -1,0 +1,21 @@
+{
+  "audio_file": "SYN_D001_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D001_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "present, patient",
+  "word_count": 2,
+  "word_timestamps": [
+    {
+      "word": "present,",
+      "start": 1.46,
+      "end": 1.9,
+      "confidence": 0.959
+    },
+    {
+      "word": "patient",
+      "start": 30.51,
+      "end": 30.9,
+      "confidence": 0.959
+    }
+  ]
+}

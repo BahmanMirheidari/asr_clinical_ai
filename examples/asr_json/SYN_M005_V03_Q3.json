@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_M005_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M005_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pocket, paper, pencil, puddle, porch, purple",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "pocket,",
+      "start": 1.04,
+      "end": 1.45,
+      "confidence": 0.946
+    },
+    {
+      "word": "paper,",
+      "start": 10.92,
+      "end": 11.41,
+      "confidence": 0.928
+    },
+    {
+      "word": "pencil,",
+      "start": 21.33,
+      "end": 21.62,
+      "confidence": 0.935
+    },
+    {
+      "word": "puddle,",
+      "start": 30.95,
+      "end": 31.31,
+      "confidence": 0.979
+    },
+    {
+      "word": "porch,",
+      "start": 41.37,
+      "end": 41.57,
+      "confidence": 0.947
+    },
+    {
+      "word": "purple",
+      "start": 51.07,
+      "end": 51.4,
+      "confidence": 0.932
+    }
+  ]
+}

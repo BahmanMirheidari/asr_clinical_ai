@@ -1,0 +1,135 @@
+{
+  "audio_file": "SYN_M015_V02_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_M015_V02_Q1.wav",
+  "duration": 20.0,
+  "transcript": "The window is open near a chair. A person is standing beside a table. A bag is resting on the floor.",
+  "word_count": 21,
+  "word_timestamps": [
+    {
+      "word": "The",
+      "start": 0.09,
+      "end": 0.36,
+      "confidence": 0.962
+    },
+    {
+      "word": "window",
+      "start": 1.02,
+      "end": 1.36,
+      "confidence": 0.976
+    },
+    {
+      "word": "is",
+      "start": 1.94,
+      "end": 2.38,
+      "confidence": 0.904
+    },
+    {
+      "word": "open",
+      "start": 2.89,
+      "end": 3.42,
+      "confidence": 0.939
+    },
+    {
+      "word": "near",
+      "start": 3.88,
+      "end": 4.32,
+      "confidence": 0.986
+    },
+    {
+      "word": "a",
+      "start": 4.9,
+      "end": 5.42,
+      "confidence": 0.949
+    },
+    {
+      "word": "chair.",
+      "start": 5.85,
+      "end": 6.34,
+      "confidence": 0.945
+    },
+    {
+      "word": "A",
+      "start": 6.8,
+      "end": 7.17,
+      "confidence": 0.989
+    },
+    {
+      "word": "person",
+      "start": 7.74,
+      "end": 8.19,
+      "confidence": 0.96
+    },
+    {
+      "word": "is",
+      "start": 8.68,
+      "end": 8.9,
+      "confidence": 0.93
+    },
+    {
+      "word": "standing",
+      "start": 9.59,
+      "end": 9.97,
+      "confidence": 0.913
+    },
+    {
+      "word": "beside",
+      "start": 10.52,
+      "end": 10.88,
+      "confidence": 0.989
+    },
+    {
+      "word": "a",
+      "start": 11.56,
+      "end": 11.76,
+      "confidence": 0.972
+    },
+    {
+      "word": "table.",
+      "start": 12.46,
+      "end": 13.03,
+      "confidence": 0.97
+    },
+    {
+      "word": "A",
+      "start": 13.4,
+      "end": 13.8,
+      "confidence": 0.906
+    },
+    {
+      "word": "bag",
+      "start": 14.39,
+      "end": 14.68,
+      "confidence": 0.907
+    },
+    {
+      "word": "is",
+      "start": 15.29,
+      "end": 15.62,
+      "confidence": 0.928
+    },
+    {
+      "word": "resting",
+      "start": 16.27,
+      "end": 16.6,
+      "confidence": 0.926
+    },
+    {
+      "word": "on",
+      "start": 17.18,
+      "end": 17.4,
+      "confidence": 0.975
+    },
+    {
+      "word": "the",
+      "start": 18.11,
+      "end": 18.46,
+      "confidence": 0.942
+    },
+    {
+      "word": "floor.",
+      "start": 19.15,
+      "end": 19.42,
+      "confidence": 0.916
+    }
+  ]
+}

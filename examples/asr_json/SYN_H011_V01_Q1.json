@@ -1,0 +1,141 @@
+{
+  "audio_file": "SYN_H011_V01_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_H011_V01_Q1.wav",
+  "duration": 20.0,
+  "transcript": "A bag is resting on the floor. A person is standing beside a table. A small dog is looking at a ball.",
+  "word_count": 22,
+  "word_timestamps": [
+    {
+      "word": "A",
+      "start": 0.04,
+      "end": 0.37,
+      "confidence": 0.942
+    },
+    {
+      "word": "bag",
+      "start": 0.91,
+      "end": 1.23,
+      "confidence": 0.948
+    },
+    {
+      "word": "is",
+      "start": 1.91,
+      "end": 2.27,
+      "confidence": 0.939
+    },
+    {
+      "word": "resting",
+      "start": 2.81,
+      "end": 3.1,
+      "confidence": 0.902
+    },
+    {
+      "word": "on",
+      "start": 3.69,
+      "end": 3.92,
+      "confidence": 0.95
+    },
+    {
+      "word": "the",
+      "start": 4.57,
+      "end": 5.01,
+      "confidence": 0.938
+    },
+    {
+      "word": "floor.",
+      "start": 5.52,
+      "end": 6.09,
+      "confidence": 0.971
+    },
+    {
+      "word": "A",
+      "start": 6.47,
+      "end": 7.03,
+      "confidence": 0.923
+    },
+    {
+      "word": "person",
+      "start": 7.38,
+      "end": 7.89,
+      "confidence": 0.955
+    },
+    {
+      "word": "is",
+      "start": 8.25,
+      "end": 8.54,
+      "confidence": 0.923
+    },
+    {
+      "word": "standing",
+      "start": 9.1,
+      "end": 9.54,
+      "confidence": 0.909
+    },
+    {
+      "word": "beside",
+      "start": 10.11,
+      "end": 10.62,
+      "confidence": 0.984
+    },
+    {
+      "word": "a",
+      "start": 10.99,
+      "end": 11.23,
+      "confidence": 0.933
+    },
+    {
+      "word": "table.",
+      "start": 11.85,
+      "end": 12.42,
+      "confidence": 0.955
+    },
+    {
+      "word": "A",
+      "start": 12.73,
+      "end": 13.07,
+      "confidence": 0.936
+    },
+    {
+      "word": "small",
+      "start": 13.7,
+      "end": 13.91,
+      "confidence": 0.941
+    },
+    {
+      "word": "dog",
+      "start": 14.58,
+      "end": 14.87,
+      "confidence": 0.919
+    },
+    {
+      "word": "is",
+      "start": 15.52,
+      "end": 15.99,
+      "confidence": 0.971
+    },
+    {
+      "word": "looking",
+      "start": 16.42,
+      "end": 16.91,
+      "confidence": 0.911
+    },
+    {
+      "word": "at",
+      "start": 17.39,
+      "end": 17.87,
+      "confidence": 0.964
+    },
+    {
+      "word": "a",
+      "start": 18.27,
+      "end": 18.43,
+      "confidence": 0.95
+    },
+    {
+      "word": "ball.",
+      "start": 19.18,
+      "end": 19.39,
+      "confidence": 0.928
+    }
+  ]
+}

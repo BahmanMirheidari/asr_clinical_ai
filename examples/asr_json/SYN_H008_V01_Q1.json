@@ -1,0 +1,219 @@
+{
+  "audio_file": "SYN_H008_V01_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_H008_V01_Q1.wav",
+  "duration": 20.0,
+  "transcript": "The window is open near a chair. A cup sits beside a plate. A bag is resting on the floor. A small dog is looking at a ball. A person is standing beside a table.",
+  "word_count": 35,
+  "word_timestamps": [
+    {
+      "word": "The",
+      "start": 0.06,
+      "end": 0.43,
+      "confidence": 0.962
+    },
+    {
+      "word": "window",
+      "start": 0.64,
+      "end": 1.01,
+      "confidence": 0.951
+    },
+    {
+      "word": "is",
+      "start": 1.2,
+      "end": 1.4,
+      "confidence": 0.952
+    },
+    {
+      "word": "open",
+      "start": 1.74,
+      "end": 1.98,
+      "confidence": 0.93
+    },
+    {
+      "word": "near",
+      "start": 2.35,
+      "end": 2.64,
+      "confidence": 0.982
+    },
+    {
+      "word": "a",
+      "start": 2.92,
+      "end": 3.09,
+      "confidence": 0.941
+    },
+    {
+      "word": "chair.",
+      "start": 3.46,
+      "end": 3.7,
+      "confidence": 0.94
+    },
+    {
+      "word": "A",
+      "start": 4.03,
+      "end": 4.4,
+      "confidence": 0.931
+    },
+    {
+      "word": "cup",
+      "start": 4.64,
+      "end": 4.88,
+      "confidence": 0.902
+    },
+    {
+      "word": "sits",
+      "start": 5.19,
+      "end": 5.5,
+      "confidence": 0.924
+    },
+    {
+      "word": "beside",
+      "start": 5.74,
+      "end": 6.11,
+      "confidence": 0.917
+    },
+    {
+      "word": "a",
+      "start": 6.35,
+      "end": 6.72,
+      "confidence": 0.975
+    },
+    {
+      "word": "plate.",
+      "start": 6.91,
+      "end": 7.25,
+      "confidence": 0.982
+    },
+    {
+      "word": "A",
+      "start": 7.46,
+      "end": 7.72,
+      "confidence": 0.975
+    },
+    {
+      "word": "bag",
+      "start": 8.08,
+      "end": 8.32,
+      "confidence": 0.948
+    },
+    {
+      "word": "is",
+      "start": 8.66,
+      "end": 9.03,
+      "confidence": 0.974
+    },
+    {
+      "word": "resting",
+      "start": 9.22,
+      "end": 9.51,
+      "confidence": 0.936
+    },
+    {
+      "word": "on",
+      "start": 9.8,
+      "end": 10.11,
+      "confidence": 0.973
+    },
+    {
+      "word": "the",
+      "start": 10.32,
+      "end": 10.69,
+      "confidence": 0.951
+    },
+    {
+      "word": "floor.",
+      "start": 10.92,
+      "end": 11.3,
+      "confidence": 0.93
+    },
+    {
+      "word": "A",
+      "start": 11.46,
+      "end": 11.83,
+      "confidence": 0.99
+    },
+    {
+      "word": "small",
+      "start": 12.07,
+      "end": 12.44,
+      "confidence": 0.94
+    },
+    {
+      "word": "dog",
+      "start": 12.64,
+      "end": 12.84,
+      "confidence": 0.963
+    },
+    {
+      "word": "is",
+      "start": 13.22,
+      "end": 13.55,
+      "confidence": 0.96
+    },
+    {
+      "word": "looking",
+      "start": 13.72,
+      "end": 13.92,
+      "confidence": 0.93
+    },
+    {
+      "word": "at",
+      "start": 14.35,
+      "end": 14.64,
+      "confidence": 0.955
+    },
+    {
+      "word": "a",
+      "start": 14.87,
+      "end": 15.24,
+      "confidence": 0.951
+    },
+    {
+      "word": "ball.",
+      "start": 15.43,
+      "end": 15.8,
+      "confidence": 0.981
+    },
+    {
+      "word": "A",
+      "start": 16.0,
+      "end": 16.37,
+      "confidence": 0.913
+    },
+    {
+      "word": "person",
+      "start": 16.65,
+      "end": 16.88,
+      "confidence": 0.944
+    },
+    {
+      "word": "is",
+      "start": 17.2,
+      "end": 17.57,
+      "confidence": 0.933
+    },
+    {
+      "word": "standing",
+      "start": 17.72,
+      "end": 17.99,
+      "confidence": 0.988
+    },
+    {
+      "word": "beside",
+      "start": 18.32,
+      "end": 18.67,
+      "confidence": 0.949
+    },
+    {
+      "word": "a",
+      "start": 18.86,
+      "end": 19.1,
+      "confidence": 0.912
+    },
+    {
+      "word": "table.",
+      "start": 19.46,
+      "end": 19.63,
+      "confidence": 0.95
+    }
+  ]
+}

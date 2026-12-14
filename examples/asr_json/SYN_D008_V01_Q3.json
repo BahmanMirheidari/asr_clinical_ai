@@ -1,0 +1,27 @@
+{
+  "audio_file": "SYN_D008_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D008_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "puddle, parade, pleasant",
+  "word_count": 3,
+  "word_timestamps": [
+    {
+      "word": "puddle,",
+      "start": 1.64,
+      "end": 2.08,
+      "confidence": 0.961
+    },
+    {
+      "word": "parade,",
+      "start": 20.37,
+      "end": 20.87,
+      "confidence": 0.969
+    },
+    {
+      "word": "pleasant",
+      "start": 41.43,
+      "end": 41.59,
+      "confidence": 0.929
+    }
+  ]
+}

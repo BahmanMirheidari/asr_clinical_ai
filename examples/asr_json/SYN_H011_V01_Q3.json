@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_H011_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H011_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "puzzle, parade, purpose, pleasant, patient, pocket, puddle, porch",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "puzzle,",
+      "start": 0.5,
+      "end": 0.71,
+      "confidence": 0.995
+    },
+    {
+      "word": "parade,",
+      "start": 8.32,
+      "end": 8.51,
+      "confidence": 0.958
+    },
+    {
+      "word": "purpose,",
+      "start": 15.91,
+      "end": 16.45,
+      "confidence": 0.972
+    },
+    {
+      "word": "pleasant,",
+      "start": 23.31,
+      "end": 23.67,
+      "confidence": 0.994
+    },
+    {
+      "word": "patient,",
+      "start": 30.52,
+      "end": 30.8,
+      "confidence": 0.918
+    },
+    {
+      "word": "pocket,",
+      "start": 38.22,
+      "end": 38.61,
+      "confidence": 0.979
+    },
+    {
+      "word": "puddle,",
+      "start": 45.27,
+      "end": 45.51,
+      "confidence": 0.961
+    },
+    {
+      "word": "porch",
+      "start": 53.11,
+      "end": 53.39,
+      "confidence": 0.96
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "audio_file": "SYN_D004_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D004_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "porch, picture, people",
+  "word_count": 3,
+  "word_timestamps": [
+    {
+      "word": "porch,",
+      "start": 2.51,
+      "end": 2.91,
+      "confidence": 0.95
+    },
+    {
+      "word": "picture,",
+      "start": 21.79,
+      "end": 22.21,
+      "confidence": 0.99
+    },
+    {
+      "word": "people",
+      "start": 40.42,
+      "end": 40.96,
+      "confidence": 0.928
+    }
+  ]
+}

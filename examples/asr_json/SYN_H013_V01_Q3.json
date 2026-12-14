@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_H013_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H013_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "patient, piano, protect, pencil, pillow, perhaps, prepare, parcel, puzzle, puddle",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "patient,",
+      "start": 0.17,
+      "end": 0.63,
+      "confidence": 0.967
+    },
+    {
+      "word": "piano,",
+      "start": 6.07,
+      "end": 6.25,
+      "confidence": 0.994
+    },
+    {
+      "word": "protect,",
+      "start": 12.26,
+      "end": 12.8,
+      "confidence": 0.994
+    },
+    {
+      "word": "pencil,",
+      "start": 18.82,
+      "end": 19.4,
+      "confidence": 0.923
+    },
+    {
+      "word": "pillow,",
+      "start": 24.07,
+      "end": 24.32,
+      "confidence": 0.964
+    },
+    {
+      "word": "perhaps,",
+      "start": 30.16,
+      "end": 30.32,
+      "confidence": 0.914
+    },
+    {
+      "word": "prepare,",
+      "start": 36.33,
+      "end": 36.52,
+      "confidence": 0.968
+    },
+    {
+      "word": "parcel,",
+      "start": 42.0,
+      "end": 42.35,
+      "confidence": 0.932
+    },
+    {
+      "word": "puzzle,",
+      "start": 48.81,
+      "end": 49.2,
+      "confidence": 0.975
+    },
+    {
+      "word": "puddle",
+      "start": 54.31,
+      "end": 54.68,
+      "confidence": 0.91
+    }
+  ]
+}

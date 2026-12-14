@@ -1,0 +1,135 @@
+{
+  "audio_file": "SYN_M005_V03_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_M005_V03_Q1.wav",
+  "duration": 20.0,
+  "transcript": "The window is open near a chair. A small dog is looking at a ball. A cup sits beside a plate.",
+  "word_count": 21,
+  "word_timestamps": [
+    {
+      "word": "The",
+      "start": 0.11,
+      "end": 0.66,
+      "confidence": 0.947
+    },
+    {
+      "word": "window",
+      "start": 1.03,
+      "end": 1.39,
+      "confidence": 0.931
+    },
+    {
+      "word": "is",
+      "start": 1.99,
+      "end": 2.25,
+      "confidence": 0.915
+    },
+    {
+      "word": "open",
+      "start": 2.98,
+      "end": 3.29,
+      "confidence": 0.976
+    },
+    {
+      "word": "near",
+      "start": 3.93,
+      "end": 4.29,
+      "confidence": 0.963
+    },
+    {
+      "word": "a",
+      "start": 4.8,
+      "end": 5.14,
+      "confidence": 0.913
+    },
+    {
+      "word": "chair.",
+      "start": 5.86,
+      "end": 6.33,
+      "confidence": 0.907
+    },
+    {
+      "word": "A",
+      "start": 6.69,
+      "end": 7.25,
+      "confidence": 0.988
+    },
+    {
+      "word": "small",
+      "start": 7.73,
+      "end": 7.92,
+      "confidence": 0.939
+    },
+    {
+      "word": "dog",
+      "start": 8.63,
+      "end": 9.06,
+      "confidence": 0.908
+    },
+    {
+      "word": "is",
+      "start": 9.55,
+      "end": 9.89,
+      "confidence": 0.94
+    },
+    {
+      "word": "looking",
+      "start": 10.57,
+      "end": 10.89,
+      "confidence": 0.92
+    },
+    {
+      "word": "at",
+      "start": 11.56,
+      "end": 11.89,
+      "confidence": 0.96
+    },
+    {
+      "word": "a",
+      "start": 12.44,
+      "end": 12.65,
+      "confidence": 0.944
+    },
+    {
+      "word": "ball.",
+      "start": 13.38,
+      "end": 13.77,
+      "confidence": 0.921
+    },
+    {
+      "word": "A",
+      "start": 14.38,
+      "end": 14.86,
+      "confidence": 0.938
+    },
+    {
+      "word": "cup",
+      "start": 15.24,
+      "end": 15.52,
+      "confidence": 0.959
+    },
+    {
+      "word": "sits",
+      "start": 16.26,
+      "end": 16.66,
+      "confidence": 0.952
+    },
+    {
+      "word": "beside",
+      "start": 17.2,
+      "end": 17.73,
+      "confidence": 0.903
+    },
+    {
+      "word": "a",
+      "start": 18.13,
+      "end": 18.3,
+      "confidence": 0.962
+    },
+    {
+      "word": "plate.",
+      "start": 19.14,
+      "end": 19.56,
+      "confidence": 0.963
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_H019_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H019_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "mouse, bear, panda, goat, ant, lion, dog, horse",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "mouse,",
+      "start": 0.75,
+      "end": 1.33,
+      "confidence": 0.927
+    },
+    {
+      "word": "bear,",
+      "start": 7.71,
+      "end": 8.03,
+      "confidence": 0.972
+    },
+    {
+      "word": "panda,",
+      "start": 15.06,
+      "end": 15.31,
+      "confidence": 0.975
+    },
+    {
+      "word": "goat,",
+      "start": 22.95,
+      "end": 23.32,
+      "confidence": 0.927
+    },
+    {
+      "word": "ant,",
+      "start": 30.05,
+      "end": 30.58,
+      "confidence": 0.984
+    },
+    {
+      "word": "lion,",
+      "start": 38.28,
+      "end": 38.72,
+      "confidence": 0.938
+    },
+    {
+      "word": "dog,",
+      "start": 45.81,
+      "end": 46.32,
+      "confidence": 0.949
+    },
+    {
+      "word": "horse",
+      "start": 53.15,
+      "end": 53.58,
+      "confidence": 0.982
+    }
+  ]
+}

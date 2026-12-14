@@ -1,0 +1,33 @@
+{
+  "audio_file": "SYN_D009_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D009_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "deer, horse, dog, whale",
+  "word_count": 4,
+  "word_timestamps": [
+    {
+      "word": "deer,",
+      "start": 0.02,
+      "end": 0.46,
+      "confidence": 0.945
+    },
+    {
+      "word": "horse,",
+      "start": 16.28,
+      "end": 16.7,
+      "confidence": 0.924
+    },
+    {
+      "word": "dog,",
+      "start": 32.24,
+      "end": 32.49,
+      "confidence": 0.9
+    },
+    {
+      "word": "whale",
+      "start": 45.18,
+      "end": 45.48,
+      "confidence": 0.942
+    }
+  ]
+}

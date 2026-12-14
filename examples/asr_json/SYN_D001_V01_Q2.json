@@ -1,0 +1,33 @@
+{
+  "audio_file": "SYN_D001_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D001_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "eagle, rabbit, sheep, deer",
+  "word_count": 4,
+  "word_timestamps": [
+    {
+      "word": "eagle,",
+      "start": 1.3,
+      "end": 1.82,
+      "confidence": 0.992
+    },
+    {
+      "word": "rabbit,",
+      "start": 16.88,
+      "end": 17.38,
+      "confidence": 0.967
+    },
+    {
+      "word": "sheep,",
+      "start": 30.38,
+      "end": 30.64,
+      "confidence": 0.938
+    },
+    {
+      "word": "deer",
+      "start": 45.02,
+      "end": 45.47,
+      "confidence": 0.966
+    }
+  ]
+}

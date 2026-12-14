@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_M010_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M010_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "monkey, lion, eagle, otter, rabbit, frog, horse, fox, bear, tiger, mouse",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "monkey,",
+      "start": 0.29,
+      "end": 0.79,
+      "confidence": 0.911
+    },
+    {
+      "word": "lion,",
+      "start": 6.04,
+      "end": 6.61,
+      "confidence": 0.932
+    },
+    {
+      "word": "eagle,",
+      "start": 11.08,
+      "end": 11.54,
+      "confidence": 0.921
+    },
+    {
+      "word": "otter,",
+      "start": 16.41,
+      "end": 16.84,
+      "confidence": 0.923
+    },
+    {
+      "word": "rabbit,",
+      "start": 21.89,
+      "end": 22.39,
+      "confidence": 0.921
+    },
+    {
+      "word": "frog,",
+      "start": 27.87,
+      "end": 28.37,
+      "confidence": 0.908
+    },
+    {
+      "word": "horse,",
+      "start": 32.83,
+      "end": 33.01,
+      "confidence": 0.944
+    },
+    {
+      "word": "fox,",
+      "start": 38.23,
+      "end": 38.61,
+      "confidence": 0.955
+    },
+    {
+      "word": "bear,",
+      "start": 43.64,
+      "end": 44.01,
+      "confidence": 0.943
+    },
+    {
+      "word": "tiger,",
+      "start": 49.32,
+      "end": 49.64,
+      "confidence": 0.937
+    },
+    {
+      "word": "mouse",
+      "start": 54.62,
+      "end": 54.9,
+      "confidence": 0.959
+    }
+  ]
+}

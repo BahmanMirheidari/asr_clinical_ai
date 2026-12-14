@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_H010_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H010_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "present, puzzle, pepper, piano, paperclip, perfect, popular, paper",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "present,",
+      "start": 0.59,
+      "end": 0.96,
+      "confidence": 0.969
+    },
+    {
+      "word": "puzzle,",
+      "start": 7.97,
+      "end": 8.2,
+      "confidence": 0.986
+    },
+    {
+      "word": "pepper,",
+      "start": 15.58,
+      "end": 16.12,
+      "confidence": 0.92
+    },
+    {
+      "word": "piano,",
+      "start": 22.75,
+      "end": 22.99,
+      "confidence": 0.909
+    },
+    {
+      "word": "paperclip,",
+      "start": 30.87,
+      "end": 31.39,
+      "confidence": 0.985
+    },
+    {
+      "word": "perfect,",
+      "start": 38.58,
+      "end": 39.14,
+      "confidence": 0.927
+    },
+    {
+      "word": "popular,",
+      "start": 45.48,
+      "end": 45.67,
+      "confidence": 0.982
+    },
+    {
+      "word": "paper",
+      "start": 53.19,
+      "end": 53.69,
+      "confidence": 0.958
+    }
+  ]
+}

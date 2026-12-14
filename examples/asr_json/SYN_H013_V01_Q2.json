@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_H013_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H013_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "frog, panda, rabbit, bear, goat, sheep, fox, monkey, deer, whale, dolphin",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "frog,",
+      "start": 0.16,
+      "end": 0.64,
+      "confidence": 0.962
+    },
+    {
+      "word": "panda,",
+      "start": 5.62,
+      "end": 5.92,
+      "confidence": 0.98
+    },
+    {
+      "word": "rabbit,",
+      "start": 11.26,
+      "end": 11.62,
+      "confidence": 0.941
+    },
+    {
+      "word": "bear,",
+      "start": 16.73,
+      "end": 17.19,
+      "confidence": 0.941
+    },
+    {
+      "word": "goat,",
+      "start": 22.06,
+      "end": 22.24,
+      "confidence": 0.912
+    },
+    {
+      "word": "sheep,",
+      "start": 27.54,
+      "end": 27.93,
+      "confidence": 0.95
+    },
+    {
+      "word": "fox,",
+      "start": 32.85,
+      "end": 33.4,
+      "confidence": 0.974
+    },
+    {
+      "word": "monkey,",
+      "start": 38.81,
+      "end": 39.28,
+      "confidence": 0.914
+    },
+    {
+      "word": "deer,",
+      "start": 44.35,
+      "end": 44.8,
+      "confidence": 0.943
+    },
+    {
+      "word": "whale,",
+      "start": 49.26,
+      "end": 49.73,
+      "confidence": 0.974
+    },
+    {
+      "word": "dolphin",
+      "start": 55.11,
+      "end": 55.58,
+      "confidence": 0.984
+    }
+  ]
+}

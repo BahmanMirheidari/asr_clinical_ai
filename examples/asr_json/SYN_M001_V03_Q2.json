@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M001_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M001_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "ant, cat, dolphin, mouse, rabbit, dog, fox",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "ant,",
+      "start": 0.03,
+      "end": 0.6,
+      "confidence": 0.916
+    },
+    {
+      "word": "cat,",
+      "start": 8.99,
+      "end": 9.29,
+      "confidence": 0.955
+    },
+    {
+      "word": "dolphin,",
+      "start": 18.18,
+      "end": 18.72,
+      "confidence": 0.978
+    },
+    {
+      "word": "mouse,",
+      "start": 25.86,
+      "end": 26.18,
+      "confidence": 0.929
+    },
+    {
+      "word": "rabbit,",
+      "start": 34.47,
+      "end": 34.93,
+      "confidence": 0.926
+    },
+    {
+      "word": "dog,",
+      "start": 43.48,
+      "end": 43.65,
+      "confidence": 0.949
+    },
+    {
+      "word": "fox",
+      "start": 51.85,
+      "end": 52.23,
+      "confidence": 0.902
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "audio_file": "SYN_H022_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H022_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "protect, porch, parcel, peach, picture, piano, purpose, planet, pencil",
+  "word_count": 9,
+  "word_timestamps": [
+    {
+      "word": "protect,",
+      "start": 0.58,
+      "end": 0.99,
+      "confidence": 0.982
+    },
+    {
+      "word": "porch,",
+      "start": 7.32,
+      "end": 7.63,
+      "confidence": 0.906
+    },
+    {
+      "word": "parcel,",
+      "start": 13.49,
+      "end": 13.97,
+      "confidence": 0.971
+    },
+    {
+      "word": "peach,",
+      "start": 20.8,
+      "end": 21.37,
+      "confidence": 0.921
+    },
+    {
+      "word": "picture,",
+      "start": 27.03,
+      "end": 27.54,
+      "confidence": 0.944
+    },
+    {
+      "word": "piano,",
+      "start": 33.56,
+      "end": 33.76,
+      "confidence": 0.917
+    },
+    {
+      "word": "purpose,",
+      "start": 40.89,
+      "end": 41.21,
+      "confidence": 0.954
+    },
+    {
+      "word": "planet,",
+      "start": 46.99,
+      "end": 47.55,
+      "confidence": 0.933
+    },
+    {
+      "word": "pencil",
+      "start": 53.51,
+      "end": 53.77,
+      "confidence": 0.936
+    }
+  ]
+}

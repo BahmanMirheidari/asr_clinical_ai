@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_M012_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M012_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pocketbook, present, prepare, popular, pocket, pepper",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "pocketbook,",
+      "start": 0.55,
+      "end": 0.84,
+      "confidence": 0.913
+    },
+    {
+      "word": "present,",
+      "start": 10.3,
+      "end": 10.71,
+      "confidence": 0.983
+    },
+    {
+      "word": "prepare,",
+      "start": 20.24,
+      "end": 20.42,
+      "confidence": 0.901
+    },
+    {
+      "word": "popular,",
+      "start": 30.96,
+      "end": 31.41,
+      "confidence": 0.987
+    },
+    {
+      "word": "pocket,",
+      "start": 40.6,
+      "end": 41.03,
+      "confidence": 0.92
+    },
+    {
+      "word": "pepper",
+      "start": 51.4,
+      "end": 51.88,
+      "confidence": 0.986
+    }
+  ]
+}

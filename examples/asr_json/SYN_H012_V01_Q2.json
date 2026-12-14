@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_H012_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H012_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "monkey, horse, panda, fox, mouse, eagle, goat, tiger",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "monkey,",
+      "start": 0.87,
+      "end": 1.14,
+      "confidence": 0.963
+    },
+    {
+      "word": "horse,",
+      "start": 8.02,
+      "end": 8.19,
+      "confidence": 0.94
+    },
+    {
+      "word": "panda,",
+      "start": 15.99,
+      "end": 16.32,
+      "confidence": 0.916
+    },
+    {
+      "word": "fox,",
+      "start": 23.41,
+      "end": 23.92,
+      "confidence": 0.995
+    },
+    {
+      "word": "mouse,",
+      "start": 30.65,
+      "end": 31.06,
+      "confidence": 0.972
+    },
+    {
+      "word": "eagle,",
+      "start": 38.57,
+      "end": 38.89,
+      "confidence": 0.983
+    },
+    {
+      "word": "goat,",
+      "start": 45.0,
+      "end": 45.25,
+      "confidence": 0.91
+    },
+    {
+      "word": "tiger",
+      "start": 53.09,
+      "end": 53.5,
+      "confidence": 0.912
+    }
+  ]
+}

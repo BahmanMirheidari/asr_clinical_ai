@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_D005_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D005_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "monkey, tiger, eagle, whale, ant, dolphin",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "monkey,",
+      "start": 1.04,
+      "end": 1.34,
+      "confidence": 0.907
+    },
+    {
+      "word": "tiger,",
+      "start": 11.24,
+      "end": 11.41,
+      "confidence": 0.974
+    },
+    {
+      "word": "eagle,",
+      "start": 20.33,
+      "end": 20.51,
+      "confidence": 0.917
+    },
+    {
+      "word": "whale,",
+      "start": 31.01,
+      "end": 31.41,
+      "confidence": 0.976
+    },
+    {
+      "word": "ant,",
+      "start": 40.46,
+      "end": 40.83,
+      "confidence": 0.977
+    },
+    {
+      "word": "dolphin",
+      "start": 50.46,
+      "end": 50.83,
+      "confidence": 0.99
+    }
+  ]
+}

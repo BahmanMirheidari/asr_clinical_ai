@@ -1,0 +1,27 @@
+{
+  "audio_file": "SYN_D010_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D010_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "tiger, dolphin, deer",
+  "word_count": 3,
+  "word_timestamps": [
+    {
+      "word": "tiger,",
+      "start": 1.56,
+      "end": 1.84,
+      "confidence": 0.952
+    },
+    {
+      "word": "dolphin,",
+      "start": 22.15,
+      "end": 22.41,
+      "confidence": 0.984
+    },
+    {
+      "word": "deer",
+      "start": 41.52,
+      "end": 41.86,
+      "confidence": 0.911
+    }
+  ]
+}

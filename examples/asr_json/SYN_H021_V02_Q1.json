@@ -1,0 +1,183 @@
+{
+  "audio_file": "SYN_H021_V02_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_H021_V02_Q1.wav",
+  "duration": 20.0,
+  "transcript": "A small dog is looking at a ball. A bag is resting on the floor. The window is open near a chair. A person is standing beside a table.",
+  "word_count": 29,
+  "word_timestamps": [
+    {
+      "word": "A",
+      "start": 0.02,
+      "end": 0.26,
+      "confidence": 0.945
+    },
+    {
+      "word": "small",
+      "start": 0.75,
+      "end": 1.16,
+      "confidence": 0.95
+    },
+    {
+      "word": "dog",
+      "start": 1.42,
+      "end": 1.87,
+      "confidence": 0.941
+    },
+    {
+      "word": "is",
+      "start": 2.14,
+      "end": 2.46,
+      "confidence": 0.974
+    },
+    {
+      "word": "looking",
+      "start": 2.85,
+      "end": 3.06,
+      "confidence": 0.914
+    },
+    {
+      "word": "at",
+      "start": 3.54,
+      "end": 3.73,
+      "confidence": 0.978
+    },
+    {
+      "word": "a",
+      "start": 4.21,
+      "end": 4.66,
+      "confidence": 0.967
+    },
+    {
+      "word": "ball.",
+      "start": 4.92,
+      "end": 5.11,
+      "confidence": 0.95
+    },
+    {
+      "word": "A",
+      "start": 5.57,
+      "end": 5.93,
+      "confidence": 0.912
+    },
+    {
+      "word": "bag",
+      "start": 6.27,
+      "end": 6.55,
+      "confidence": 0.961
+    },
+    {
+      "word": "is",
+      "start": 6.98,
+      "end": 7.3,
+      "confidence": 0.903
+    },
+    {
+      "word": "resting",
+      "start": 7.64,
+      "end": 8.0,
+      "confidence": 0.988
+    },
+    {
+      "word": "on",
+      "start": 8.28,
+      "end": 8.73,
+      "confidence": 0.949
+    },
+    {
+      "word": "the",
+      "start": 9.0,
+      "end": 9.24,
+      "confidence": 0.904
+    },
+    {
+      "word": "floor.",
+      "start": 9.67,
+      "end": 9.95,
+      "confidence": 0.922
+    },
+    {
+      "word": "The",
+      "start": 10.44,
+      "end": 10.88,
+      "confidence": 0.975
+    },
+    {
+      "word": "window",
+      "start": 11.14,
+      "end": 11.37,
+      "confidence": 0.949
+    },
+    {
+      "word": "is",
+      "start": 11.77,
+      "end": 11.95,
+      "confidence": 0.98
+    },
+    {
+      "word": "open",
+      "start": 12.51,
+      "end": 12.96,
+      "confidence": 0.905
+    },
+    {
+      "word": "near",
+      "start": 13.19,
+      "end": 13.63,
+      "confidence": 0.934
+    },
+    {
+      "word": "a",
+      "start": 13.83,
+      "end": 14.15,
+      "confidence": 0.933
+    },
+    {
+      "word": "chair.",
+      "start": 14.56,
+      "end": 14.79,
+      "confidence": 0.973
+    },
+    {
+      "word": "A",
+      "start": 15.19,
+      "end": 15.61,
+      "confidence": 0.954
+    },
+    {
+      "word": "person",
+      "start": 15.93,
+      "end": 16.2,
+      "confidence": 0.958
+    },
+    {
+      "word": "is",
+      "start": 16.62,
+      "end": 17.07,
+      "confidence": 0.936
+    },
+    {
+      "word": "standing",
+      "start": 17.33,
+      "end": 17.7,
+      "confidence": 0.966
+    },
+    {
+      "word": "beside",
+      "start": 18.01,
+      "end": 18.46,
+      "confidence": 0.917
+    },
+    {
+      "word": "a",
+      "start": 18.67,
+      "end": 19.1,
+      "confidence": 0.932
+    },
+    {
+      "word": "table.",
+      "start": 19.37,
+      "end": 19.68,
+      "confidence": 0.987
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_H005_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H005_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "people, parcel, pocketbook, paint, piano, peach, possible",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "people,",
+      "start": 0.38,
+      "end": 0.91,
+      "confidence": 0.992
+    },
+    {
+      "word": "parcel,",
+      "start": 9.11,
+      "end": 9.37,
+      "confidence": 0.983
+    },
+    {
+      "word": "pocketbook,",
+      "start": 17.32,
+      "end": 17.8,
+      "confidence": 0.944
+    },
+    {
+      "word": "paint,",
+      "start": 26.3,
+      "end": 26.53,
+      "confidence": 0.916
+    },
+    {
+      "word": "piano,",
+      "start": 34.82,
+      "end": 35.18,
+      "confidence": 0.918
+    },
+    {
+      "word": "peach,",
+      "start": 43.91,
+      "end": 44.36,
+      "confidence": 0.94
+    },
+    {
+      "word": "possible",
+      "start": 52.09,
+      "end": 52.59,
+      "confidence": 0.978
+    }
+  ]
+}

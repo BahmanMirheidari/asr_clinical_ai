@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_M012_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M012_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "paper, promise, perhaps, people, pocketbook, present, patient, pleasant",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "paper,",
+      "start": 0.81,
+      "end": 1.1,
+      "confidence": 0.927
+    },
+    {
+      "word": "promise,",
+      "start": 7.76,
+      "end": 8.3,
+      "confidence": 0.945
+    },
+    {
+      "word": "perhaps,",
+      "start": 16.06,
+      "end": 16.46,
+      "confidence": 0.914
+    },
+    {
+      "word": "people,",
+      "start": 23.09,
+      "end": 23.3,
+      "confidence": 0.916
+    },
+    {
+      "word": "pocketbook,",
+      "start": 30.77,
+      "end": 31.3,
+      "confidence": 0.961
+    },
+    {
+      "word": "present,",
+      "start": 38.44,
+      "end": 38.91,
+      "confidence": 0.968
+    },
+    {
+      "word": "patient,",
+      "start": 45.5,
+      "end": 45.75,
+      "confidence": 0.97
+    },
+    {
+      "word": "pleasant",
+      "start": 53.53,
+      "end": 54.0,
+      "confidence": 0.901
+    }
+  ]
+}

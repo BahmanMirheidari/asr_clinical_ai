@@ -1,0 +1,21 @@
+{
+  "audio_file": "SYN_D007_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D007_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "perhaps, purple",
+  "word_count": 2,
+  "word_timestamps": [
+    {
+      "word": "perhaps,",
+      "start": 1.05,
+      "end": 1.35,
+      "confidence": 0.927
+    },
+    {
+      "word": "purple",
+      "start": 34.21,
+      "end": 34.38,
+      "confidence": 0.909
+    }
+  ]
+}

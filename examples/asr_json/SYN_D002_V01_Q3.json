@@ -1,0 +1,21 @@
+{
+  "audio_file": "SYN_D002_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D002_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "popular, patient",
+  "word_count": 2,
+  "word_timestamps": [
+    {
+      "word": "popular,",
+      "start": 3.49,
+      "end": 3.77,
+      "confidence": 0.935
+    },
+    {
+      "word": "patient",
+      "start": 30.87,
+      "end": 31.22,
+      "confidence": 0.973
+    }
+  ]
+}

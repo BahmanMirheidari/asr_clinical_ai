@@ -1,0 +1,87 @@
+{
+  "audio_file": "SYN_H017_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H017_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "promise, planet, pocket, parcel, pillow, pleasant, purple, paint, piano, pocketbook, perhaps, puddle, pepper",
+  "word_count": 13,
+  "word_timestamps": [
+    {
+      "word": "promise,",
+      "start": 0.64,
+      "end": 0.96,
+      "confidence": 0.928
+    },
+    {
+      "word": "planet,",
+      "start": 5.12,
+      "end": 5.54,
+      "confidence": 0.96
+    },
+    {
+      "word": "pocket,",
+      "start": 9.88,
+      "end": 10.33,
+      "confidence": 0.933
+    },
+    {
+      "word": "parcel,",
+      "start": 14.06,
+      "end": 14.63,
+      "confidence": 0.989
+    },
+    {
+      "word": "pillow,",
+      "start": 18.48,
+      "end": 18.84,
+      "confidence": 0.937
+    },
+    {
+      "word": "pleasant,",
+      "start": 23.15,
+      "end": 23.32,
+      "confidence": 0.937
+    },
+    {
+      "word": "purple,",
+      "start": 28.18,
+      "end": 28.6,
+      "confidence": 0.993
+    },
+    {
+      "word": "paint,",
+      "start": 32.75,
+      "end": 32.96,
+      "confidence": 0.918
+    },
+    {
+      "word": "piano,",
+      "start": 36.93,
+      "end": 37.29,
+      "confidence": 0.981
+    },
+    {
+      "word": "pocketbook,",
+      "start": 42.21,
+      "end": 42.68,
+      "confidence": 0.902
+    },
+    {
+      "word": "perhaps,",
+      "start": 46.58,
+      "end": 46.96,
+      "confidence": 0.965
+    },
+    {
+      "word": "puddle,",
+      "start": 50.91,
+      "end": 51.31,
+      "confidence": 0.931
+    },
+    {
+      "word": "pepper",
+      "start": 55.93,
+      "end": 56.51,
+      "confidence": 0.992
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_M007_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M007_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "horse, cat, lion, panda, tiger, whale, otter, ant",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "horse,",
+      "start": 1.02,
+      "end": 1.25,
+      "confidence": 0.917
+    },
+    {
+      "word": "cat,",
+      "start": 8.32,
+      "end": 8.87,
+      "confidence": 0.936
+    },
+    {
+      "word": "lion,",
+      "start": 15.3,
+      "end": 15.65,
+      "confidence": 0.906
+    },
+    {
+      "word": "panda,",
+      "start": 23.19,
+      "end": 23.41,
+      "confidence": 0.96
+    },
+    {
+      "word": "tiger,",
+      "start": 30.86,
+      "end": 31.09,
+      "confidence": 0.989
+    },
+    {
+      "word": "whale,",
+      "start": 37.85,
+      "end": 38.15,
+      "confidence": 0.905
+    },
+    {
+      "word": "otter,",
+      "start": 45.0,
+      "end": 45.57,
+      "confidence": 0.916
+    },
+    {
+      "word": "ant",
+      "start": 52.66,
+      "end": 53.23,
+      "confidence": 0.911
+    }
+  ]
+}

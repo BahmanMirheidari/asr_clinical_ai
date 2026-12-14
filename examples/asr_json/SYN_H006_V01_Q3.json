@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_H006_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H006_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "purpose, patient, promise, people, puzzle, pillow, peach, paint",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "purpose,",
+      "start": 0.46,
+      "end": 0.69,
+      "confidence": 0.929
+    },
+    {
+      "word": "patient,",
+      "start": 8.24,
+      "end": 8.43,
+      "confidence": 0.929
+    },
+    {
+      "word": "promise,",
+      "start": 15.87,
+      "end": 16.2,
+      "confidence": 0.958
+    },
+    {
+      "word": "people,",
+      "start": 23.59,
+      "end": 23.98,
+      "confidence": 0.972
+    },
+    {
+      "word": "puzzle,",
+      "start": 30.62,
+      "end": 30.95,
+      "confidence": 0.902
+    },
+    {
+      "word": "pillow,",
+      "start": 37.9,
+      "end": 38.26,
+      "confidence": 0.943
+    },
+    {
+      "word": "peach,",
+      "start": 45.59,
+      "end": 46.14,
+      "confidence": 0.931
+    },
+    {
+      "word": "paint",
+      "start": 53.16,
+      "end": 53.34,
+      "confidence": 0.958
+    }
+  ]
+}

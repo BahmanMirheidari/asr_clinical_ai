@@ -1,0 +1,63 @@
+{
+  "audio_file": "SYN_M005_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M005_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "paperclip, paint, prepare, popular, puddle, present, purple, people, porch",
+  "word_count": 9,
+  "word_timestamps": [
+    {
+      "word": "paperclip,",
+      "start": 0.42,
+      "end": 0.87,
+      "confidence": 0.955
+    },
+    {
+      "word": "paint,",
+      "start": 7.23,
+      "end": 7.75,
+      "confidence": 0.981
+    },
+    {
+      "word": "prepare,",
+      "start": 13.96,
+      "end": 14.15,
+      "confidence": 0.988
+    },
+    {
+      "word": "popular,",
+      "start": 20.63,
+      "end": 21.21,
+      "confidence": 0.919
+    },
+    {
+      "word": "puddle,",
+      "start": 27.64,
+      "end": 27.85,
+      "confidence": 0.914
+    },
+    {
+      "word": "present,",
+      "start": 33.65,
+      "end": 34.14,
+      "confidence": 0.99
+    },
+    {
+      "word": "purple,",
+      "start": 40.76,
+      "end": 41.15,
+      "confidence": 0.943
+    },
+    {
+      "word": "people,",
+      "start": 47.41,
+      "end": 47.74,
+      "confidence": 0.934
+    },
+    {
+      "word": "porch",
+      "start": 53.99,
+      "end": 54.3,
+      "confidence": 0.901
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M003_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M003_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "mouse, rabbit, frog, dog, bear, zebra, whale",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "mouse,",
+      "start": 1.12,
+      "end": 1.56,
+      "confidence": 0.994
+    },
+    {
+      "word": "rabbit,",
+      "start": 9.07,
+      "end": 9.45,
+      "confidence": 0.98
+    },
+    {
+      "word": "frog,",
+      "start": 18.3,
+      "end": 18.51,
+      "confidence": 0.911
+    },
+    {
+      "word": "dog,",
+      "start": 26.64,
+      "end": 27.14,
+      "confidence": 0.981
+    },
+    {
+      "word": "bear,",
+      "start": 35.05,
+      "end": 35.6,
+      "confidence": 0.972
+    },
+    {
+      "word": "zebra,",
+      "start": 43.81,
+      "end": 44.39,
+      "confidence": 0.963
+    },
+    {
+      "word": "whale",
+      "start": 51.76,
+      "end": 52.09,
+      "confidence": 0.981
+    }
+  ]
+}

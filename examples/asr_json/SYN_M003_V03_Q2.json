@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_M003_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M003_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "fox, lion, panda, dolphin, ant, monkey, sheep, rabbit, tiger, otter",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "fox,",
+      "start": 0.35,
+      "end": 0.52,
+      "confidence": 0.915
+    },
+    {
+      "word": "lion,",
+      "start": 6.56,
+      "end": 6.79,
+      "confidence": 0.925
+    },
+    {
+      "word": "panda,",
+      "start": 12.1,
+      "end": 12.3,
+      "confidence": 0.938
+    },
+    {
+      "word": "dolphin,",
+      "start": 18.48,
+      "end": 19.0,
+      "confidence": 0.904
+    },
+    {
+      "word": "ant,",
+      "start": 24.19,
+      "end": 24.45,
+      "confidence": 0.963
+    },
+    {
+      "word": "monkey,",
+      "start": 30.53,
+      "end": 30.95,
+      "confidence": 0.989
+    },
+    {
+      "word": "sheep,",
+      "start": 36.09,
+      "end": 36.3,
+      "confidence": 0.94
+    },
+    {
+      "word": "rabbit,",
+      "start": 42.03,
+      "end": 42.56,
+      "confidence": 0.937
+    },
+    {
+      "word": "tiger,",
+      "start": 48.21,
+      "end": 48.7,
+      "confidence": 0.934
+    },
+    {
+      "word": "otter",
+      "start": 54.3,
+      "end": 54.55,
+      "confidence": 0.978
+    }
+  ]
+}

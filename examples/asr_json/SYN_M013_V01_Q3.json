@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_M013_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M013_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pepper, puddle, possible, paper, pocketbook, planet",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "pepper,",
+      "start": 0.65,
+      "end": 0.91,
+      "confidence": 0.974
+    },
+    {
+      "word": "puddle,",
+      "start": 10.33,
+      "end": 10.74,
+      "confidence": 0.927
+    },
+    {
+      "word": "possible,",
+      "start": 20.71,
+      "end": 21.28,
+      "confidence": 0.968
+    },
+    {
+      "word": "paper,",
+      "start": 30.63,
+      "end": 30.87,
+      "confidence": 0.907
+    },
+    {
+      "word": "pocketbook,",
+      "start": 40.6,
+      "end": 41.15,
+      "confidence": 0.955
+    },
+    {
+      "word": "planet",
+      "start": 50.63,
+      "end": 50.88,
+      "confidence": 0.91
+    }
+  ]
+}

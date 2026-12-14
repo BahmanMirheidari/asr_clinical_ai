@@ -1,0 +1,27 @@
+{
+  "audio_file": "SYN_D005_V01_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_D005_V01_Q1.wav",
+  "duration": 20.0,
+  "transcript": "A person there.",
+  "word_count": 3,
+  "word_timestamps": [
+    {
+      "word": "A",
+      "start": 0.51,
+      "end": 0.76,
+      "confidence": 0.91
+    },
+    {
+      "word": "person",
+      "start": 6.83,
+      "end": 7.11,
+      "confidence": 0.93
+    },
+    {
+      "word": "there.",
+      "start": 13.46,
+      "end": 13.82,
+      "confidence": 0.992
+    }
+  ]
+}

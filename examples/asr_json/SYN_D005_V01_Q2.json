@@ -1,0 +1,27 @@
+{
+  "audio_file": "SYN_D005_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D005_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "panda, zebra, mouse",
+  "word_count": 3,
+  "word_timestamps": [
+    {
+      "word": "panda,",
+      "start": 1.69,
+      "end": 2.2,
+      "confidence": 0.975
+    },
+    {
+      "word": "zebra,",
+      "start": 22.36,
+      "end": 22.64,
+      "confidence": 0.914
+    },
+    {
+      "word": "mouse",
+      "start": 41.92,
+      "end": 42.17,
+      "confidence": 0.992
+    }
+  ]
+}

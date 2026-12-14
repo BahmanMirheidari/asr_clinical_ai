@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_H002_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H002_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "eagle, dolphin, otter, panda, goat, frog",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "eagle,",
+      "start": 0.34,
+      "end": 0.74,
+      "confidence": 0.926
+    },
+    {
+      "word": "dolphin,",
+      "start": 10.64,
+      "end": 10.84,
+      "confidence": 0.947
+    },
+    {
+      "word": "otter,",
+      "start": 20.54,
+      "end": 20.77,
+      "confidence": 0.985
+    },
+    {
+      "word": "panda,",
+      "start": 30.58,
+      "end": 30.8,
+      "confidence": 0.958
+    },
+    {
+      "word": "goat,",
+      "start": 41.18,
+      "end": 41.73,
+      "confidence": 0.972
+    },
+    {
+      "word": "frog",
+      "start": 51.28,
+      "end": 51.51,
+      "confidence": 0.922
+    }
+  ]
+}

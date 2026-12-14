@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M010_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M010_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "perhaps, popular, pocketbook, purpose, pillow, porch, pleasant",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "perhaps,",
+      "start": 0.09,
+      "end": 0.41,
+      "confidence": 0.938
+    },
+    {
+      "word": "popular,",
+      "start": 9.36,
+      "end": 9.68,
+      "confidence": 0.901
+    },
+    {
+      "word": "pocketbook,",
+      "start": 17.55,
+      "end": 17.84,
+      "confidence": 0.924
+    },
+    {
+      "word": "purpose,",
+      "start": 26.3,
+      "end": 26.6,
+      "confidence": 0.903
+    },
+    {
+      "word": "pillow,",
+      "start": 35.09,
+      "end": 35.53,
+      "confidence": 0.994
+    },
+    {
+      "word": "porch,",
+      "start": 43.64,
+      "end": 43.89,
+      "confidence": 0.935
+    },
+    {
+      "word": "pleasant",
+      "start": 51.98,
+      "end": 52.19,
+      "confidence": 0.922
+    }
+  ]
+}

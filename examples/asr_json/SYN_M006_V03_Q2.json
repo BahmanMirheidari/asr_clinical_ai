@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M006_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M006_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "fox, lion, sheep, cat, deer, dog, mouse",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "fox,",
+      "start": 0.93,
+      "end": 1.31,
+      "confidence": 0.98
+    },
+    {
+      "word": "lion,",
+      "start": 8.78,
+      "end": 9.29,
+      "confidence": 0.952
+    },
+    {
+      "word": "sheep,",
+      "start": 17.42,
+      "end": 17.78,
+      "confidence": 0.956
+    },
+    {
+      "word": "cat,",
+      "start": 26.34,
+      "end": 26.88,
+      "confidence": 0.933
+    },
+    {
+      "word": "deer,",
+      "start": 35.31,
+      "end": 35.52,
+      "confidence": 0.957
+    },
+    {
+      "word": "dog,",
+      "start": 43.22,
+      "end": 43.79,
+      "confidence": 0.932
+    },
+    {
+      "word": "mouse",
+      "start": 52.43,
+      "end": 52.91,
+      "confidence": 0.967
+    }
+  ]
+}

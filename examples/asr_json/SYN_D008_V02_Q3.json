@@ -1,0 +1,15 @@
+{
+  "audio_file": "SYN_D008_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D008_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pleasant",
+  "word_count": 1,
+  "word_timestamps": [
+    {
+      "word": "pleasant",
+      "start": 7.53,
+      "end": 7.98,
+      "confidence": 0.993
+    }
+  ]
+}

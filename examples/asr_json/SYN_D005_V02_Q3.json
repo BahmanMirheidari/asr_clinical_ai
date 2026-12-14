@@ -1,0 +1,21 @@
+{
+  "audio_file": "SYN_D005_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D005_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "parade, parcel",
+  "word_count": 2,
+  "word_timestamps": [
+    {
+      "word": "parade,",
+      "start": 2.36,
+      "end": 2.92,
+      "confidence": 0.9
+    },
+    {
+      "word": "parcel",
+      "start": 33.95,
+      "end": 34.3,
+      "confidence": 0.911
+    }
+  ]
+}

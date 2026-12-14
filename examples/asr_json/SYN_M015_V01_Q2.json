@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M015_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M015_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "zebra, eagle, cat, deer, dog, ant, otter",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "zebra,",
+      "start": 0.64,
+      "end": 1.2,
+      "confidence": 0.921
+    },
+    {
+      "word": "eagle,",
+      "start": 9.34,
+      "end": 9.61,
+      "confidence": 0.948
+    },
+    {
+      "word": "cat,",
+      "start": 17.81,
+      "end": 18.18,
+      "confidence": 0.902
+    },
+    {
+      "word": "deer,",
+      "start": 26.96,
+      "end": 27.37,
+      "confidence": 0.957
+    },
+    {
+      "word": "dog,",
+      "start": 35.23,
+      "end": 35.65,
+      "confidence": 0.955
+    },
+    {
+      "word": "ant,",
+      "start": 43.42,
+      "end": 43.99,
+      "confidence": 0.926
+    },
+    {
+      "word": "otter",
+      "start": 52.46,
+      "end": 52.85,
+      "confidence": 0.97
+    }
+  ]
+}

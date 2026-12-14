@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_M008_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M008_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "dog, eagle, fox, frog, sheep, panda, dolphin, whale, rabbit, deer",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "dog,",
+      "start": 0.68,
+      "end": 0.96,
+      "confidence": 0.981
+    },
+    {
+      "word": "eagle,",
+      "start": 6.32,
+      "end": 6.72,
+      "confidence": 0.9
+    },
+    {
+      "word": "fox,",
+      "start": 12.63,
+      "end": 12.8,
+      "confidence": 0.991
+    },
+    {
+      "word": "frog,",
+      "start": 18.16,
+      "end": 18.54,
+      "confidence": 0.97
+    },
+    {
+      "word": "sheep,",
+      "start": 24.05,
+      "end": 24.53,
+      "confidence": 0.98
+    },
+    {
+      "word": "panda,",
+      "start": 30.41,
+      "end": 30.71,
+      "confidence": 0.943
+    },
+    {
+      "word": "dolphin,",
+      "start": 36.32,
+      "end": 36.83,
+      "confidence": 0.963
+    },
+    {
+      "word": "whale,",
+      "start": 42.76,
+      "end": 43.01,
+      "confidence": 0.922
+    },
+    {
+      "word": "rabbit,",
+      "start": 48.57,
+      "end": 49.01,
+      "confidence": 0.929
+    },
+    {
+      "word": "deer",
+      "start": 54.85,
+      "end": 55.05,
+      "confidence": 0.923
+    }
+  ]
+}

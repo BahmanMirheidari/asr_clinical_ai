@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_H015_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H015_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "horse, mouse, bear, deer, whale, goat",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "horse,",
+      "start": 0.84,
+      "end": 1.26,
+      "confidence": 0.994
+    },
+    {
+      "word": "mouse,",
+      "start": 10.23,
+      "end": 10.59,
+      "confidence": 0.951
+    },
+    {
+      "word": "bear,",
+      "start": 20.35,
+      "end": 20.57,
+      "confidence": 0.958
+    },
+    {
+      "word": "deer,",
+      "start": 30.93,
+      "end": 31.28,
+      "confidence": 0.977
+    },
+    {
+      "word": "whale,",
+      "start": 40.95,
+      "end": 41.3,
+      "confidence": 0.936
+    },
+    {
+      "word": "goat",
+      "start": 51.28,
+      "end": 51.79,
+      "confidence": 0.948
+    }
+  ]
+}

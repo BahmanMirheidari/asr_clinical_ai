@@ -1,0 +1,81 @@
+{
+  "audio_file": "SYN_H002_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H002_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "perhaps, pepper, possible, puzzle, people, patient, porch, present, paperclip, parade, planet, puddle",
+  "word_count": 12,
+  "word_timestamps": [
+    {
+      "word": "perhaps,",
+      "start": 0.41,
+      "end": 0.75,
+      "confidence": 0.926
+    },
+    {
+      "word": "pepper,",
+      "start": 5.36,
+      "end": 5.91,
+      "confidence": 0.918
+    },
+    {
+      "word": "possible,",
+      "start": 10.08,
+      "end": 10.25,
+      "confidence": 0.984
+    },
+    {
+      "word": "puzzle,",
+      "start": 15.42,
+      "end": 15.89,
+      "confidence": 0.963
+    },
+    {
+      "word": "people,",
+      "start": 20.28,
+      "end": 20.75,
+      "confidence": 0.929
+    },
+    {
+      "word": "patient,",
+      "start": 25.15,
+      "end": 25.66,
+      "confidence": 0.952
+    },
+    {
+      "word": "porch,",
+      "start": 30.72,
+      "end": 31.23,
+      "confidence": 0.929
+    },
+    {
+      "word": "present,",
+      "start": 35.07,
+      "end": 35.28,
+      "confidence": 0.926
+    },
+    {
+      "word": "paperclip,",
+      "start": 40.15,
+      "end": 40.73,
+      "confidence": 0.981
+    },
+    {
+      "word": "parade,",
+      "start": 45.58,
+      "end": 45.97,
+      "confidence": 0.975
+    },
+    {
+      "word": "planet,",
+      "start": 50.07,
+      "end": 50.44,
+      "confidence": 0.909
+    },
+    {
+      "word": "puddle",
+      "start": 55.04,
+      "end": 55.49,
+      "confidence": 0.906
+    }
+  ]
+}

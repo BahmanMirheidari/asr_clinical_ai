@@ -1,0 +1,33 @@
+{
+  "audio_file": "SYN_D005_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D005_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "deer, lion, panda, dolphin",
+  "word_count": 4,
+  "word_timestamps": [
+    {
+      "word": "deer,",
+      "start": 0.44,
+      "end": 0.84,
+      "confidence": 0.948
+    },
+    {
+      "word": "lion,",
+      "start": 16.74,
+      "end": 16.93,
+      "confidence": 0.955
+    },
+    {
+      "word": "panda,",
+      "start": 30.21,
+      "end": 30.66,
+      "confidence": 0.967
+    },
+    {
+      "word": "dolphin",
+      "start": 46.68,
+      "end": 46.92,
+      "confidence": 0.932
+    }
+  ]
+}

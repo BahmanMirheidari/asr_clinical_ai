@@ -1,0 +1,81 @@
+{
+  "audio_file": "SYN_M006_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M006_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pencil, prepare, puzzle, perhaps, paint, paper, promise, picture, purple, possible, peach, pleasant",
+  "word_count": 12,
+  "word_timestamps": [
+    {
+      "word": "pencil,",
+      "start": 0.12,
+      "end": 0.31,
+      "confidence": 0.939
+    },
+    {
+      "word": "prepare,",
+      "start": 5.31,
+      "end": 5.71,
+      "confidence": 0.976
+    },
+    {
+      "word": "puzzle,",
+      "start": 10.66,
+      "end": 10.84,
+      "confidence": 0.984
+    },
+    {
+      "word": "perhaps,",
+      "start": 15.18,
+      "end": 15.73,
+      "confidence": 0.911
+    },
+    {
+      "word": "paint,",
+      "start": 20.65,
+      "end": 21.07,
+      "confidence": 0.992
+    },
+    {
+      "word": "paper,",
+      "start": 25.16,
+      "end": 25.38,
+      "confidence": 0.982
+    },
+    {
+      "word": "promise,",
+      "start": 30.37,
+      "end": 30.94,
+      "confidence": 0.99
+    },
+    {
+      "word": "picture,",
+      "start": 35.36,
+      "end": 35.83,
+      "confidence": 0.971
+    },
+    {
+      "word": "purple,",
+      "start": 40.53,
+      "end": 40.94,
+      "confidence": 0.965
+    },
+    {
+      "word": "possible,",
+      "start": 45.45,
+      "end": 45.89,
+      "confidence": 0.936
+    },
+    {
+      "word": "peach,",
+      "start": 50.67,
+      "end": 50.93,
+      "confidence": 0.901
+    },
+    {
+      "word": "pleasant",
+      "start": 55.15,
+      "end": 55.62,
+      "confidence": 0.957
+    }
+  ]
+}

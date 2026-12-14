@@ -1,0 +1,39 @@
+{
+  "audio_file": "SYN_D003_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D003_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "dolphin, frog, lion, tiger, fox",
+  "word_count": 5,
+  "word_timestamps": [
+    {
+      "word": "dolphin,",
+      "start": 0.55,
+      "end": 0.87,
+      "confidence": 0.901
+    },
+    {
+      "word": "frog,",
+      "start": 12.75,
+      "end": 13.18,
+      "confidence": 0.963
+    },
+    {
+      "word": "lion,",
+      "start": 25.78,
+      "end": 25.99,
+      "confidence": 0.962
+    },
+    {
+      "word": "tiger,",
+      "start": 36.04,
+      "end": 36.53,
+      "confidence": 0.976
+    },
+    {
+      "word": "fox",
+      "start": 48.68,
+      "end": 48.95,
+      "confidence": 0.918
+    }
+  ]
+}

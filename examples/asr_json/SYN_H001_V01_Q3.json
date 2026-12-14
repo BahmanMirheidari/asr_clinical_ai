@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_H001_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H001_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "piano, protect, popular, picture, purpose, puzzle, pocket, perhaps",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "piano,",
+      "start": 1.08,
+      "end": 1.56,
+      "confidence": 0.926
+    },
+    {
+      "word": "protect,",
+      "start": 8.0,
+      "end": 8.18,
+      "confidence": 0.952
+    },
+    {
+      "word": "popular,",
+      "start": 15.39,
+      "end": 15.82,
+      "confidence": 0.993
+    },
+    {
+      "word": "picture,",
+      "start": 22.55,
+      "end": 23.06,
+      "confidence": 0.93
+    },
+    {
+      "word": "purpose,",
+      "start": 30.13,
+      "end": 30.68,
+      "confidence": 0.945
+    },
+    {
+      "word": "puzzle,",
+      "start": 38.0,
+      "end": 38.24,
+      "confidence": 0.921
+    },
+    {
+      "word": "pocket,",
+      "start": 45.52,
+      "end": 45.99,
+      "confidence": 0.935
+    },
+    {
+      "word": "perhaps",
+      "start": 52.85,
+      "end": 53.25,
+      "confidence": 0.932
+    }
+  ]
+}

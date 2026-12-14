@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_M005_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M005_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pocket, possible, paint, piano, pleasant, puddle, purple, planet, pencil, perfect",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "pocket,",
+      "start": 0.16,
+      "end": 0.43,
+      "confidence": 0.982
+    },
+    {
+      "word": "possible,",
+      "start": 6.27,
+      "end": 6.53,
+      "confidence": 0.931
+    },
+    {
+      "word": "paint,",
+      "start": 12.42,
+      "end": 12.66,
+      "confidence": 0.963
+    },
+    {
+      "word": "piano,",
+      "start": 18.31,
+      "end": 18.83,
+      "confidence": 0.903
+    },
+    {
+      "word": "pleasant,",
+      "start": 24.03,
+      "end": 24.34,
+      "confidence": 0.972
+    },
+    {
+      "word": "puddle,",
+      "start": 30.35,
+      "end": 30.82,
+      "confidence": 0.99
+    },
+    {
+      "word": "purple,",
+      "start": 36.3,
+      "end": 36.67,
+      "confidence": 0.914
+    },
+    {
+      "word": "planet,",
+      "start": 42.18,
+      "end": 42.58,
+      "confidence": 0.994
+    },
+    {
+      "word": "pencil,",
+      "start": 48.34,
+      "end": 48.55,
+      "confidence": 0.926
+    },
+    {
+      "word": "perfect",
+      "start": 54.32,
+      "end": 54.75,
+      "confidence": 0.956
+    }
+  ]
+}

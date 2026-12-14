@@ -1,0 +1,63 @@
+{
+  "audio_file": "SYN_H005_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H005_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "eagle, goat, dog, rabbit, sheep, tiger, otter, cat, bear",
+  "word_count": 9,
+  "word_timestamps": [
+    {
+      "word": "eagle,",
+      "start": 0.15,
+      "end": 0.46,
+      "confidence": 0.904
+    },
+    {
+      "word": "goat,",
+      "start": 6.81,
+      "end": 6.98,
+      "confidence": 0.92
+    },
+    {
+      "word": "dog,",
+      "start": 13.82,
+      "end": 14.03,
+      "confidence": 0.931
+    },
+    {
+      "word": "rabbit,",
+      "start": 20.04,
+      "end": 20.59,
+      "confidence": 0.906
+    },
+    {
+      "word": "sheep,",
+      "start": 26.69,
+      "end": 26.97,
+      "confidence": 0.948
+    },
+    {
+      "word": "tiger,",
+      "start": 34.19,
+      "end": 34.64,
+      "confidence": 0.993
+    },
+    {
+      "word": "otter,",
+      "start": 40.68,
+      "end": 41.11,
+      "confidence": 0.911
+    },
+    {
+      "word": "cat,",
+      "start": 46.98,
+      "end": 47.51,
+      "confidence": 0.911
+    },
+    {
+      "word": "bear",
+      "start": 53.68,
+      "end": 54.2,
+      "confidence": 0.911
+    }
+  ]
+}

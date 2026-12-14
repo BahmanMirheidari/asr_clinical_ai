@@ -1,0 +1,81 @@
+{
+  "audio_file": "SYN_H019_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H019_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "parcel, piano, pillow, peach, puzzle, prepare, perfect, planet, purpose, possible, protect, paperclip",
+  "word_count": 12,
+  "word_timestamps": [
+    {
+      "word": "parcel,",
+      "start": 0.15,
+      "end": 0.49,
+      "confidence": 0.984
+    },
+    {
+      "word": "piano,",
+      "start": 5.45,
+      "end": 5.77,
+      "confidence": 0.931
+    },
+    {
+      "word": "pillow,",
+      "start": 10.28,
+      "end": 10.57,
+      "confidence": 0.952
+    },
+    {
+      "word": "peach,",
+      "start": 15.11,
+      "end": 15.56,
+      "confidence": 0.954
+    },
+    {
+      "word": "puzzle,",
+      "start": 20.61,
+      "end": 20.98,
+      "confidence": 0.972
+    },
+    {
+      "word": "prepare,",
+      "start": 25.48,
+      "end": 25.85,
+      "confidence": 0.92
+    },
+    {
+      "word": "perfect,",
+      "start": 30.21,
+      "end": 30.46,
+      "confidence": 0.958
+    },
+    {
+      "word": "planet,",
+      "start": 35.46,
+      "end": 36.04,
+      "confidence": 0.991
+    },
+    {
+      "word": "purpose,",
+      "start": 40.06,
+      "end": 40.3,
+      "confidence": 0.933
+    },
+    {
+      "word": "possible,",
+      "start": 45.47,
+      "end": 45.99,
+      "confidence": 0.969
+    },
+    {
+      "word": "protect,",
+      "start": 50.25,
+      "end": 50.53,
+      "confidence": 0.979
+    },
+    {
+      "word": "paperclip",
+      "start": 55.24,
+      "end": 55.8,
+      "confidence": 0.923
+    }
+  ]
+}

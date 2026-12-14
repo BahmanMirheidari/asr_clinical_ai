@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M011_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M011_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pocketbook, patient, people, porch, possible, prepare, paperclip",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "pocketbook,",
+      "start": 0.62,
+      "end": 0.99,
+      "confidence": 0.903
+    },
+    {
+      "word": "patient,",
+      "start": 9.62,
+      "end": 9.85,
+      "confidence": 0.934
+    },
+    {
+      "word": "people,",
+      "start": 18.39,
+      "end": 18.72,
+      "confidence": 0.956
+    },
+    {
+      "word": "porch,",
+      "start": 26.87,
+      "end": 27.44,
+      "confidence": 0.932
+    },
+    {
+      "word": "possible,",
+      "start": 35.25,
+      "end": 35.56,
+      "confidence": 0.901
+    },
+    {
+      "word": "prepare,",
+      "start": 43.74,
+      "end": 44.1,
+      "confidence": 0.971
+    },
+    {
+      "word": "paperclip",
+      "start": 51.67,
+      "end": 52.16,
+      "confidence": 0.923
+    }
+  ]
+}

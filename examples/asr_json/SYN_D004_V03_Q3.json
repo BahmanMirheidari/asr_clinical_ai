@@ -1,0 +1,27 @@
+{
+  "audio_file": "SYN_D004_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D004_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pillow, patient, peach",
+  "word_count": 3,
+  "word_timestamps": [
+    {
+      "word": "pillow,",
+      "start": 0.18,
+      "end": 0.7,
+      "confidence": 0.971
+    },
+    {
+      "word": "patient,",
+      "start": 21.36,
+      "end": 21.63,
+      "confidence": 0.965
+    },
+    {
+      "word": "peach",
+      "start": 41.48,
+      "end": 41.68,
+      "confidence": 0.972
+    }
+  ]
+}

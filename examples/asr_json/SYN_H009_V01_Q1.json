@@ -1,0 +1,177 @@
+{
+  "audio_file": "SYN_H009_V01_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_H009_V01_Q1.wav",
+  "duration": 20.0,
+  "transcript": "A small dog is looking at a ball. The window is open near a chair. A person is standing beside a table. A cup sits beside a plate.",
+  "word_count": 28,
+  "word_timestamps": [
+    {
+      "word": "A",
+      "start": 0.01,
+      "end": 0.47,
+      "confidence": 0.947
+    },
+    {
+      "word": "small",
+      "start": 0.78,
+      "end": 1.13,
+      "confidence": 0.99
+    },
+    {
+      "word": "dog",
+      "start": 1.51,
+      "end": 1.98,
+      "confidence": 0.932
+    },
+    {
+      "word": "is",
+      "start": 2.17,
+      "end": 2.62,
+      "confidence": 0.935
+    },
+    {
+      "word": "looking",
+      "start": 2.92,
+      "end": 3.1,
+      "confidence": 0.909
+    },
+    {
+      "word": "at",
+      "start": 3.65,
+      "end": 3.89,
+      "confidence": 0.93
+    },
+    {
+      "word": "a",
+      "start": 4.29,
+      "end": 4.75,
+      "confidence": 0.902
+    },
+    {
+      "word": "ball.",
+      "start": 5.03,
+      "end": 5.25,
+      "confidence": 0.914
+    },
+    {
+      "word": "The",
+      "start": 5.73,
+      "end": 6.0,
+      "confidence": 0.995
+    },
+    {
+      "word": "window",
+      "start": 6.45,
+      "end": 6.72,
+      "confidence": 0.919
+    },
+    {
+      "word": "is",
+      "start": 7.22,
+      "end": 7.4,
+      "confidence": 0.983
+    },
+    {
+      "word": "open",
+      "start": 7.92,
+      "end": 8.15,
+      "confidence": 0.939
+    },
+    {
+      "word": "near",
+      "start": 8.65,
+      "end": 9.08,
+      "confidence": 0.978
+    },
+    {
+      "word": "a",
+      "start": 9.39,
+      "end": 9.67,
+      "confidence": 0.93
+    },
+    {
+      "word": "chair.",
+      "start": 10.03,
+      "end": 10.27,
+      "confidence": 0.97
+    },
+    {
+      "word": "A",
+      "start": 10.77,
+      "end": 11.23,
+      "confidence": 0.91
+    },
+    {
+      "word": "person",
+      "start": 11.44,
+      "end": 11.91,
+      "confidence": 0.966
+    },
+    {
+      "word": "is",
+      "start": 12.2,
+      "end": 12.41,
+      "confidence": 0.926
+    },
+    {
+      "word": "standing",
+      "start": 12.91,
+      "end": 13.37,
+      "confidence": 0.938
+    },
+    {
+      "word": "beside",
+      "start": 13.61,
+      "end": 13.83,
+      "confidence": 0.972
+    },
+    {
+      "word": "a",
+      "start": 14.36,
+      "end": 14.83,
+      "confidence": 0.935
+    },
+    {
+      "word": "table.",
+      "start": 15.01,
+      "end": 15.47,
+      "confidence": 0.959
+    },
+    {
+      "word": "A",
+      "start": 15.73,
+      "end": 16.15,
+      "confidence": 0.97
+    },
+    {
+      "word": "cup",
+      "start": 16.49,
+      "end": 16.7,
+      "confidence": 0.96
+    },
+    {
+      "word": "sits",
+      "start": 17.16,
+      "end": 17.48,
+      "confidence": 0.968
+    },
+    {
+      "word": "beside",
+      "start": 17.91,
+      "end": 18.37,
+      "confidence": 0.938
+    },
+    {
+      "word": "a",
+      "start": 18.67,
+      "end": 18.88,
+      "confidence": 0.906
+    },
+    {
+      "word": "plate.",
+      "start": 19.36,
+      "end": 19.83,
+      "confidence": 0.966
+    }
+  ]
+}

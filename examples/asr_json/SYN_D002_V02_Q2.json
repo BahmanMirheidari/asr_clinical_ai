@@ -1,0 +1,27 @@
+{
+  "audio_file": "SYN_D002_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D002_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "eagle, rabbit, sheep",
+  "word_count": 3,
+  "word_timestamps": [
+    {
+      "word": "eagle,",
+      "start": 1.86,
+      "end": 2.28,
+      "confidence": 0.967
+    },
+    {
+      "word": "rabbit,",
+      "start": 22.2,
+      "end": 22.73,
+      "confidence": 0.936
+    },
+    {
+      "word": "sheep",
+      "start": 42.01,
+      "end": 42.33,
+      "confidence": 0.956
+    }
+  ]
+}

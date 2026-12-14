@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M016_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M016_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pocket, perhaps, parade, protect, paperclip, paper, picture",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "pocket,",
+      "start": 1.03,
+      "end": 1.38,
+      "confidence": 0.938
+    },
+    {
+      "word": "perhaps,",
+      "start": 9.24,
+      "end": 9.63,
+      "confidence": 0.956
+    },
+    {
+      "word": "parade,",
+      "start": 18.36,
+      "end": 18.9,
+      "confidence": 0.98
+    },
+    {
+      "word": "protect,",
+      "start": 26.85,
+      "end": 27.1,
+      "confidence": 0.912
+    },
+    {
+      "word": "paperclip,",
+      "start": 35.17,
+      "end": 35.51,
+      "confidence": 0.909
+    },
+    {
+      "word": "paper,",
+      "start": 43.79,
+      "end": 44.31,
+      "confidence": 0.919
+    },
+    {
+      "word": "picture",
+      "start": 52.37,
+      "end": 52.6,
+      "confidence": 0.975
+    }
+  ]
+}

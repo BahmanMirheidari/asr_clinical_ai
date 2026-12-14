@@ -1,0 +1,21 @@
+{
+  "audio_file": "SYN_D006_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D006_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "goat, panda",
+  "word_count": 2,
+  "word_timestamps": [
+    {
+      "word": "goat,",
+      "start": 0.12,
+      "end": 0.41,
+      "confidence": 0.971
+    },
+    {
+      "word": "panda",
+      "start": 33.58,
+      "end": 33.95,
+      "confidence": 0.958
+    }
+  ]
+}

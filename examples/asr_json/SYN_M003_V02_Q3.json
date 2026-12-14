@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_M003_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M003_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "parcel, people, piano, purple, pocket, pleasant, perhaps, popular, patient, pillow, perfect",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "parcel,",
+      "start": 0.51,
+      "end": 0.76,
+      "confidence": 0.959
+    },
+    {
+      "word": "people,",
+      "start": 6.05,
+      "end": 6.37,
+      "confidence": 0.991
+    },
+    {
+      "word": "piano,",
+      "start": 11.11,
+      "end": 11.33,
+      "confidence": 0.914
+    },
+    {
+      "word": "purple,",
+      "start": 16.45,
+      "end": 16.82,
+      "confidence": 0.922
+    },
+    {
+      "word": "pocket,",
+      "start": 22.4,
+      "end": 22.66,
+      "confidence": 0.946
+    },
+    {
+      "word": "pleasant,",
+      "start": 27.5,
+      "end": 27.78,
+      "confidence": 0.95
+    },
+    {
+      "word": "perhaps,",
+      "start": 33.51,
+      "end": 33.82,
+      "confidence": 0.903
+    },
+    {
+      "word": "popular,",
+      "start": 38.39,
+      "end": 38.67,
+      "confidence": 0.924
+    },
+    {
+      "word": "patient,",
+      "start": 44.13,
+      "end": 44.65,
+      "confidence": 0.978
+    },
+    {
+      "word": "pillow,",
+      "start": 49.76,
+      "end": 50.21,
+      "confidence": 0.959
+    },
+    {
+      "word": "perfect",
+      "start": 55.26,
+      "end": 55.68,
+      "confidence": 0.96
+    }
+  ]
+}

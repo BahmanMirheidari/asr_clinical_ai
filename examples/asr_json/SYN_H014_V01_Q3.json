@@ -1,0 +1,87 @@
+{
+  "audio_file": "SYN_H014_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H014_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "promise, picture, pocketbook, present, pleasant, paperclip, perhaps, purple, protect, peach, porch, patient, paint",
+  "word_count": 13,
+  "word_timestamps": [
+    {
+      "word": "promise,",
+      "start": 0.59,
+      "end": 0.94,
+      "confidence": 0.993
+    },
+    {
+      "word": "picture,",
+      "start": 4.66,
+      "end": 4.92,
+      "confidence": 0.962
+    },
+    {
+      "word": "pocketbook,",
+      "start": 9.32,
+      "end": 9.63,
+      "confidence": 0.943
+    },
+    {
+      "word": "present,",
+      "start": 14.04,
+      "end": 14.36,
+      "confidence": 0.913
+    },
+    {
+      "word": "pleasant,",
+      "start": 18.64,
+      "end": 19.0,
+      "confidence": 0.969
+    },
+    {
+      "word": "paperclip,",
+      "start": 23.28,
+      "end": 23.65,
+      "confidence": 0.974
+    },
+    {
+      "word": "perhaps,",
+      "start": 28.37,
+      "end": 28.77,
+      "confidence": 0.939
+    },
+    {
+      "word": "purple,",
+      "start": 32.53,
+      "end": 32.82,
+      "confidence": 0.961
+    },
+    {
+      "word": "protect,",
+      "start": 37.47,
+      "end": 37.92,
+      "confidence": 0.964
+    },
+    {
+      "word": "peach,",
+      "start": 41.72,
+      "end": 42.0,
+      "confidence": 0.994
+    },
+    {
+      "word": "porch,",
+      "start": 46.54,
+      "end": 46.8,
+      "confidence": 0.989
+    },
+    {
+      "word": "patient,",
+      "start": 51.4,
+      "end": 51.86,
+      "confidence": 0.946
+    },
+    {
+      "word": "paint",
+      "start": 55.79,
+      "end": 56.12,
+      "confidence": 0.99
+    }
+  ]
+}

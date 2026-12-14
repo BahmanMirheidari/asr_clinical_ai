@@ -1,0 +1,15 @@
+{
+  "audio_file": "SYN_D003_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D003_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "promise",
+  "word_count": 1,
+  "word_timestamps": [
+    {
+      "word": "promise",
+      "start": 4.79,
+      "end": 5.04,
+      "confidence": 0.947
+    }
+  ]
+}

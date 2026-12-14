@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_H018_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H018_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "patient, popular, picture, people, paint, paper, protect, pleasant, possible, perfect",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "patient,",
+      "start": 0.15,
+      "end": 0.64,
+      "confidence": 0.95
+    },
+    {
+      "word": "popular,",
+      "start": 6.07,
+      "end": 6.47,
+      "confidence": 0.965
+    },
+    {
+      "word": "picture,",
+      "start": 12.46,
+      "end": 12.83,
+      "confidence": 0.98
+    },
+    {
+      "word": "people,",
+      "start": 18.88,
+      "end": 19.17,
+      "confidence": 0.948
+    },
+    {
+      "word": "paint,",
+      "start": 24.87,
+      "end": 25.14,
+      "confidence": 0.969
+    },
+    {
+      "word": "paper,",
+      "start": 30.02,
+      "end": 30.22,
+      "confidence": 0.949
+    },
+    {
+      "word": "protect,",
+      "start": 36.68,
+      "end": 37.21,
+      "confidence": 0.96
+    },
+    {
+      "word": "pleasant,",
+      "start": 42.25,
+      "end": 42.68,
+      "confidence": 0.951
+    },
+    {
+      "word": "possible,",
+      "start": 48.65,
+      "end": 49.18,
+      "confidence": 0.902
+    },
+    {
+      "word": "perfect",
+      "start": 54.88,
+      "end": 55.21,
+      "confidence": 0.994
+    }
+  ]
+}

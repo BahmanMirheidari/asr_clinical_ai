@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_H008_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H008_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "sheep, tiger, dolphin, bear, deer, cat, fox",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "sheep,",
+      "start": 1.07,
+      "end": 1.5,
+      "confidence": 0.929
+    },
+    {
+      "word": "tiger,",
+      "start": 9.76,
+      "end": 10.31,
+      "confidence": 0.907
+    },
+    {
+      "word": "dolphin,",
+      "start": 18.33,
+      "end": 18.51,
+      "confidence": 0.987
+    },
+    {
+      "word": "bear,",
+      "start": 26.26,
+      "end": 26.71,
+      "confidence": 0.975
+    },
+    {
+      "word": "deer,",
+      "start": 35.42,
+      "end": 35.64,
+      "confidence": 0.99
+    },
+    {
+      "word": "cat,",
+      "start": 44.12,
+      "end": 44.6,
+      "confidence": 0.9
+    },
+    {
+      "word": "fox",
+      "start": 52.02,
+      "end": 52.34,
+      "confidence": 0.921
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_D004_V02_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_D004_V02_Q1.wav",
+  "duration": 20.0,
+  "transcript": "A cup sits beside a plate.",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "A",
+      "start": 0.05,
+      "end": 0.59,
+      "confidence": 0.943
+    },
+    {
+      "word": "cup",
+      "start": 3.52,
+      "end": 3.75,
+      "confidence": 0.919
+    },
+    {
+      "word": "sits",
+      "start": 6.96,
+      "end": 7.47,
+      "confidence": 0.958
+    },
+    {
+      "word": "beside",
+      "start": 10.11,
+      "end": 10.6,
+      "confidence": 0.966
+    },
+    {
+      "word": "a",
+      "start": 13.67,
+      "end": 13.99,
+      "confidence": 0.962
+    },
+    {
+      "word": "plate.",
+      "start": 16.93,
+      "end": 17.34,
+      "confidence": 0.949
+    }
+  ]
+}

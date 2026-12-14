@@ -1,0 +1,21 @@
+{
+  "audio_file": "SYN_D001_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D001_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "cat, horse",
+  "word_count": 2,
+  "word_timestamps": [
+    {
+      "word": "cat,",
+      "start": 2.09,
+      "end": 2.35,
+      "confidence": 0.903
+    },
+    {
+      "word": "horse",
+      "start": 32.07,
+      "end": 32.59,
+      "confidence": 0.982
+    }
+  ]
+}

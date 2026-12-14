@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M010_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M010_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "people, perhaps, protect, patient, popular, possible, parade",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "people,",
+      "start": 0.02,
+      "end": 0.18,
+      "confidence": 0.959
+    },
+    {
+      "word": "perhaps,",
+      "start": 9.19,
+      "end": 9.65,
+      "confidence": 0.921
+    },
+    {
+      "word": "protect,",
+      "start": 17.22,
+      "end": 17.72,
+      "confidence": 0.923
+    },
+    {
+      "word": "patient,",
+      "start": 25.99,
+      "end": 26.51,
+      "confidence": 0.911
+    },
+    {
+      "word": "popular,",
+      "start": 34.41,
+      "end": 34.7,
+      "confidence": 0.924
+    },
+    {
+      "word": "possible,",
+      "start": 43.83,
+      "end": 44.29,
+      "confidence": 0.969
+    },
+    {
+      "word": "parade",
+      "start": 52.2,
+      "end": 52.37,
+      "confidence": 0.918
+    }
+  ]
+}

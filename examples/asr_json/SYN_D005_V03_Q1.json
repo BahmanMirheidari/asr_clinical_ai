@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_D005_V03_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_D005_V03_Q1.wav",
+  "duration": 20.0,
+  "transcript": "The window is open near a chair.",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "The",
+      "start": 0.29,
+      "end": 0.58,
+      "confidence": 0.921
+    },
+    {
+      "word": "window",
+      "start": 2.99,
+      "end": 3.47,
+      "confidence": 0.938
+    },
+    {
+      "word": "is",
+      "start": 6.1,
+      "end": 6.58,
+      "confidence": 0.955
+    },
+    {
+      "word": "open",
+      "start": 8.69,
+      "end": 9.07,
+      "confidence": 0.917
+    },
+    {
+      "word": "near",
+      "start": 11.59,
+      "end": 11.82,
+      "confidence": 0.955
+    },
+    {
+      "word": "a",
+      "start": 14.65,
+      "end": 14.87,
+      "confidence": 0.981
+    },
+    {
+      "word": "chair.",
+      "start": 17.53,
+      "end": 17.78,
+      "confidence": 0.93
+    }
+  ]
+}

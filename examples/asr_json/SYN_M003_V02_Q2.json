@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_M003_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M003_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "horse, panda, cat, bear, goat, tiger, monkey, otter",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "horse,",
+      "start": 0.85,
+      "end": 1.24,
+      "confidence": 0.935
+    },
+    {
+      "word": "panda,",
+      "start": 8.12,
+      "end": 8.63,
+      "confidence": 0.947
+    },
+    {
+      "word": "cat,",
+      "start": 15.43,
+      "end": 15.99,
+      "confidence": 0.956
+    },
+    {
+      "word": "bear,",
+      "start": 22.74,
+      "end": 23.11,
+      "confidence": 0.915
+    },
+    {
+      "word": "goat,",
+      "start": 30.08,
+      "end": 30.5,
+      "confidence": 0.933
+    },
+    {
+      "word": "tiger,",
+      "start": 37.77,
+      "end": 38.33,
+      "confidence": 0.978
+    },
+    {
+      "word": "monkey,",
+      "start": 45.29,
+      "end": 45.74,
+      "confidence": 0.904
+    },
+    {
+      "word": "otter",
+      "start": 52.57,
+      "end": 53.04,
+      "confidence": 0.981
+    }
+  ]
+}

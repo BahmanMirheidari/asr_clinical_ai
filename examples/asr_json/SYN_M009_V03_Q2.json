@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M009_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M009_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "deer, whale, panda, sheep, dolphin, ant, mouse",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "deer,",
+      "start": 1.22,
+      "end": 1.72,
+      "confidence": 0.974
+    },
+    {
+      "word": "whale,",
+      "start": 8.73,
+      "end": 9.16,
+      "confidence": 0.914
+    },
+    {
+      "word": "panda,",
+      "start": 18.05,
+      "end": 18.51,
+      "confidence": 0.952
+    },
+    {
+      "word": "sheep,",
+      "start": 26.18,
+      "end": 26.7,
+      "confidence": 0.938
+    },
+    {
+      "word": "dolphin,",
+      "start": 34.32,
+      "end": 34.82,
+      "confidence": 0.991
+    },
+    {
+      "word": "ant,",
+      "start": 43.64,
+      "end": 44.2,
+      "confidence": 0.977
+    },
+    {
+      "word": "mouse",
+      "start": 52.47,
+      "end": 52.64,
+      "confidence": 0.902
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_M002_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M002_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "perhaps, present, promise, pencil, puddle, porch",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "perhaps,",
+      "start": 1.26,
+      "end": 1.63,
+      "confidence": 0.909
+    },
+    {
+      "word": "present,",
+      "start": 10.04,
+      "end": 10.36,
+      "confidence": 0.912
+    },
+    {
+      "word": "promise,",
+      "start": 20.95,
+      "end": 21.47,
+      "confidence": 0.929
+    },
+    {
+      "word": "pencil,",
+      "start": 31.2,
+      "end": 31.47,
+      "confidence": 0.924
+    },
+    {
+      "word": "puddle,",
+      "start": 40.15,
+      "end": 40.34,
+      "confidence": 0.945
+    },
+    {
+      "word": "porch",
+      "start": 50.55,
+      "end": 50.77,
+      "confidence": 0.953
+    }
+  ]
+}

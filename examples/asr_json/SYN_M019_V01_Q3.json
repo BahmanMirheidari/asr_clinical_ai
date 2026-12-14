@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_M019_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M019_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "piano, patient, prepare, planet, puzzle, people, paper, present, perfect, purpose, parade",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "piano,",
+      "start": 0.63,
+      "end": 0.8,
+      "confidence": 0.947
+    },
+    {
+      "word": "patient,",
+      "start": 6.03,
+      "end": 6.33,
+      "confidence": 0.968
+    },
+    {
+      "word": "prepare,",
+      "start": 11.3,
+      "end": 11.81,
+      "confidence": 0.919
+    },
+    {
+      "word": "planet,",
+      "start": 16.67,
+      "end": 17.24,
+      "confidence": 0.955
+    },
+    {
+      "word": "puzzle,",
+      "start": 22.39,
+      "end": 22.8,
+      "confidence": 0.931
+    },
+    {
+      "word": "people,",
+      "start": 27.47,
+      "end": 27.87,
+      "confidence": 0.919
+    },
+    {
+      "word": "paper,",
+      "start": 32.78,
+      "end": 33.03,
+      "confidence": 0.992
+    },
+    {
+      "word": "present,",
+      "start": 38.39,
+      "end": 38.88,
+      "confidence": 0.929
+    },
+    {
+      "word": "perfect,",
+      "start": 44.36,
+      "end": 44.64,
+      "confidence": 0.986
+    },
+    {
+      "word": "purpose,",
+      "start": 49.34,
+      "end": 49.92,
+      "confidence": 0.988
+    },
+    {
+      "word": "parade",
+      "start": 55.13,
+      "end": 55.5,
+      "confidence": 0.959
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_D009_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D009_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "horse, deer, tiger, cat, monkey, lion",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "horse,",
+      "start": 0.45,
+      "end": 0.97,
+      "confidence": 0.967
+    },
+    {
+      "word": "deer,",
+      "start": 11.05,
+      "end": 11.35,
+      "confidence": 0.915
+    },
+    {
+      "word": "tiger,",
+      "start": 20.98,
+      "end": 21.46,
+      "confidence": 0.969
+    },
+    {
+      "word": "cat,",
+      "start": 31.2,
+      "end": 31.46,
+      "confidence": 0.905
+    },
+    {
+      "word": "monkey,",
+      "start": 40.28,
+      "end": 40.61,
+      "confidence": 0.912
+    },
+    {
+      "word": "lion",
+      "start": 50.16,
+      "end": 50.35,
+      "confidence": 0.913
+    }
+  ]
+}

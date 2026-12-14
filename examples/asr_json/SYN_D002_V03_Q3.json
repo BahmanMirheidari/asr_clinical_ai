@@ -1,0 +1,15 @@
+{
+  "audio_file": "SYN_D002_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D002_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "paper",
+  "word_count": 1,
+  "word_timestamps": [
+    {
+      "word": "paper",
+      "start": 1.74,
+      "end": 2.32,
+      "confidence": 0.988
+    }
+  ]
+}

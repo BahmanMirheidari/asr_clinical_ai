@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_M005_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M005_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "dog, mouse, otter, lion, fox, rabbit, frog, zebra, eagle, dolphin",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "dog,",
+      "start": 0.86,
+      "end": 1.19,
+      "confidence": 0.964
+    },
+    {
+      "word": "mouse,",
+      "start": 6.19,
+      "end": 6.57,
+      "confidence": 0.96
+    },
+    {
+      "word": "otter,",
+      "start": 12.66,
+      "end": 13.01,
+      "confidence": 0.934
+    },
+    {
+      "word": "lion,",
+      "start": 18.79,
+      "end": 19.05,
+      "confidence": 0.989
+    },
+    {
+      "word": "fox,",
+      "start": 24.44,
+      "end": 24.81,
+      "confidence": 0.942
+    },
+    {
+      "word": "rabbit,",
+      "start": 30.07,
+      "end": 30.28,
+      "confidence": 0.966
+    },
+    {
+      "word": "frog,",
+      "start": 36.15,
+      "end": 36.34,
+      "confidence": 0.911
+    },
+    {
+      "word": "zebra,",
+      "start": 42.37,
+      "end": 42.59,
+      "confidence": 0.96
+    },
+    {
+      "word": "eagle,",
+      "start": 48.45,
+      "end": 48.65,
+      "confidence": 0.911
+    },
+    {
+      "word": "dolphin",
+      "start": 54.61,
+      "end": 54.81,
+      "confidence": 0.958
+    }
+  ]
+}

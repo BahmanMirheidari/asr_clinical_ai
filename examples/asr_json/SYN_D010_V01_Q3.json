@@ -1,0 +1,27 @@
+{
+  "audio_file": "SYN_D010_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D010_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "patient, pencil, paperclip",
+  "word_count": 3,
+  "word_timestamps": [
+    {
+      "word": "patient,",
+      "start": 0.46,
+      "end": 0.95,
+      "confidence": 0.979
+    },
+    {
+      "word": "pencil,",
+      "start": 22.15,
+      "end": 22.45,
+      "confidence": 0.979
+    },
+    {
+      "word": "paperclip",
+      "start": 41.53,
+      "end": 41.96,
+      "confidence": 0.978
+    }
+  ]
+}

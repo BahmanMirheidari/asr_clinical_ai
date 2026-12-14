@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_M009_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M009_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "parade, popular, picture, paperclip, perfect, protect, planet, perhaps, prepare, pleasant",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "parade,",
+      "start": 0.11,
+      "end": 0.4,
+      "confidence": 0.954
+    },
+    {
+      "word": "popular,",
+      "start": 6.43,
+      "end": 6.76,
+      "confidence": 0.959
+    },
+    {
+      "word": "picture,",
+      "start": 12.71,
+      "end": 13.01,
+      "confidence": 0.971
+    },
+    {
+      "word": "paperclip,",
+      "start": 18.55,
+      "end": 18.98,
+      "confidence": 0.922
+    },
+    {
+      "word": "perfect,",
+      "start": 24.46,
+      "end": 24.87,
+      "confidence": 0.94
+    },
+    {
+      "word": "protect,",
+      "start": 30.4,
+      "end": 30.83,
+      "confidence": 0.947
+    },
+    {
+      "word": "planet,",
+      "start": 36.14,
+      "end": 36.36,
+      "confidence": 0.98
+    },
+    {
+      "word": "perhaps,",
+      "start": 42.86,
+      "end": 43.35,
+      "confidence": 0.97
+    },
+    {
+      "word": "prepare,",
+      "start": 48.48,
+      "end": 48.77,
+      "confidence": 0.903
+    },
+    {
+      "word": "pleasant",
+      "start": 54.24,
+      "end": 54.69,
+      "confidence": 0.991
+    }
+  ]
+}

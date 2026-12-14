@@ -1,0 +1,93 @@
+{
+  "audio_file": "SYN_D004_V01_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_D004_V01_Q1.wav",
+  "duration": 20.0,
+  "transcript": "The window is open near a chair. A person is standing beside a table.",
+  "word_count": 14,
+  "word_timestamps": [
+    {
+      "word": "The",
+      "start": 0.13,
+      "end": 0.54,
+      "confidence": 0.927
+    },
+    {
+      "word": "window",
+      "start": 1.6,
+      "end": 2.03,
+      "confidence": 0.946
+    },
+    {
+      "word": "is",
+      "start": 2.86,
+      "end": 3.33,
+      "confidence": 0.985
+    },
+    {
+      "word": "open",
+      "start": 4.44,
+      "end": 4.69,
+      "confidence": 0.968
+    },
+    {
+      "word": "near",
+      "start": 5.87,
+      "end": 6.1,
+      "confidence": 0.992
+    },
+    {
+      "word": "a",
+      "start": 7.3,
+      "end": 7.65,
+      "confidence": 0.973
+    },
+    {
+      "word": "chair.",
+      "start": 8.57,
+      "end": 9.04,
+      "confidence": 0.909
+    },
+    {
+      "word": "A",
+      "start": 10.1,
+      "end": 10.47,
+      "confidence": 0.983
+    },
+    {
+      "word": "person",
+      "start": 11.62,
+      "end": 12.17,
+      "confidence": 0.994
+    },
+    {
+      "word": "is",
+      "start": 12.87,
+      "end": 13.4,
+      "confidence": 0.938
+    },
+    {
+      "word": "standing",
+      "start": 14.41,
+      "end": 14.85,
+      "confidence": 0.907
+    },
+    {
+      "word": "beside",
+      "start": 15.77,
+      "end": 16.02,
+      "confidence": 0.939
+    },
+    {
+      "word": "a",
+      "start": 17.33,
+      "end": 17.83,
+      "confidence": 0.961
+    },
+    {
+      "word": "table.",
+      "start": 18.67,
+      "end": 19.24,
+      "confidence": 0.917
+    }
+  ]
+}

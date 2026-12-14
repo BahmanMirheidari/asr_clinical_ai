@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_M009_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M009_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "purple, present, perhaps, pocketbook, pepper, paperclip, patient, purpose, paper, picture, parcel",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "purple,",
+      "start": 0.62,
+      "end": 1.2,
+      "confidence": 0.944
+    },
+    {
+      "word": "present,",
+      "start": 5.83,
+      "end": 6.01,
+      "confidence": 0.9
+    },
+    {
+      "word": "perhaps,",
+      "start": 11.37,
+      "end": 11.75,
+      "confidence": 0.919
+    },
+    {
+      "word": "pocketbook,",
+      "start": 16.7,
+      "end": 16.91,
+      "confidence": 0.905
+    },
+    {
+      "word": "pepper,",
+      "start": 22.37,
+      "end": 22.57,
+      "confidence": 0.964
+    },
+    {
+      "word": "paperclip,",
+      "start": 27.64,
+      "end": 27.85,
+      "confidence": 0.9
+    },
+    {
+      "word": "patient,",
+      "start": 32.79,
+      "end": 33.17,
+      "confidence": 0.994
+    },
+    {
+      "word": "purpose,",
+      "start": 38.56,
+      "end": 39.09,
+      "confidence": 0.965
+    },
+    {
+      "word": "paper,",
+      "start": 43.89,
+      "end": 44.28,
+      "confidence": 0.921
+    },
+    {
+      "word": "picture,",
+      "start": 49.32,
+      "end": 49.7,
+      "confidence": 0.945
+    },
+    {
+      "word": "parcel",
+      "start": 54.66,
+      "end": 54.87,
+      "confidence": 0.943
+    }
+  ]
+}

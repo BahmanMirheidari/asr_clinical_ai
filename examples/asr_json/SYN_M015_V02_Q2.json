@@ -1,0 +1,63 @@
+{
+  "audio_file": "SYN_M015_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M015_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "eagle, dog, goat, sheep, dolphin, bear, lion, deer, frog",
+  "word_count": 9,
+  "word_timestamps": [
+    {
+      "word": "eagle,",
+      "start": 0.19,
+      "end": 0.43,
+      "confidence": 0.946
+    },
+    {
+      "word": "dog,",
+      "start": 6.77,
+      "end": 6.97,
+      "confidence": 0.96
+    },
+    {
+      "word": "goat,",
+      "start": 13.35,
+      "end": 13.61,
+      "confidence": 0.915
+    },
+    {
+      "word": "sheep,",
+      "start": 20.91,
+      "end": 21.15,
+      "confidence": 0.97
+    },
+    {
+      "word": "dolphin,",
+      "start": 27.44,
+      "end": 27.85,
+      "confidence": 0.926
+    },
+    {
+      "word": "bear,",
+      "start": 34.0,
+      "end": 34.47,
+      "confidence": 0.933
+    },
+    {
+      "word": "lion,",
+      "start": 40.2,
+      "end": 40.67,
+      "confidence": 0.992
+    },
+    {
+      "word": "deer,",
+      "start": 47.43,
+      "end": 47.61,
+      "confidence": 0.925
+    },
+    {
+      "word": "frog",
+      "start": 54.09,
+      "end": 54.4,
+      "confidence": 0.937
+    }
+  ]
+}

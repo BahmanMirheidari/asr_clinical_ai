@@ -1,0 +1,15 @@
+{
+  "audio_file": "SYN_D001_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D001_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pillow",
+  "word_count": 1,
+  "word_timestamps": [
+    {
+      "word": "pillow",
+      "start": 1.84,
+      "end": 2.21,
+      "confidence": 0.977
+    }
+  ]
+}

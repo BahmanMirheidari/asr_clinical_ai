@@ -1,0 +1,39 @@
+{
+  "audio_file": "SYN_D003_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D003_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "peach, pocket, picture, perfect, puzzle",
+  "word_count": 5,
+  "word_timestamps": [
+    {
+      "word": "peach,",
+      "start": 0.42,
+      "end": 0.68,
+      "confidence": 0.98
+    },
+    {
+      "word": "pocket,",
+      "start": 12.3,
+      "end": 12.51,
+      "confidence": 0.919
+    },
+    {
+      "word": "picture,",
+      "start": 25.43,
+      "end": 25.79,
+      "confidence": 0.939
+    },
+    {
+      "word": "perfect,",
+      "start": 37.05,
+      "end": 37.31,
+      "confidence": 0.949
+    },
+    {
+      "word": "puzzle",
+      "start": 48.76,
+      "end": 48.97,
+      "confidence": 0.964
+    }
+  ]
+}

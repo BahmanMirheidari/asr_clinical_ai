@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_M013_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M013_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "paper, pocketbook, prepare, perhaps, parade, people",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "paper,",
+      "start": 0.76,
+      "end": 1.16,
+      "confidence": 0.949
+    },
+    {
+      "word": "pocketbook,",
+      "start": 11.16,
+      "end": 11.5,
+      "confidence": 0.919
+    },
+    {
+      "word": "prepare,",
+      "start": 21.24,
+      "end": 21.71,
+      "confidence": 0.923
+    },
+    {
+      "word": "perhaps,",
+      "start": 30.68,
+      "end": 30.85,
+      "confidence": 0.928
+    },
+    {
+      "word": "parade,",
+      "start": 40.69,
+      "end": 41.24,
+      "confidence": 0.958
+    },
+    {
+      "word": "people",
+      "start": 50.15,
+      "end": 50.54,
+      "confidence": 0.992
+    }
+  ]
+}

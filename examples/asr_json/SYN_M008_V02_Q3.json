@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_M008_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M008_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pocketbook, prepare, promise, popular, pleasant, present, picture, porch, peach, purple",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "pocketbook,",
+      "start": 0.05,
+      "end": 0.38,
+      "confidence": 0.927
+    },
+    {
+      "word": "prepare,",
+      "start": 6.73,
+      "end": 7.04,
+      "confidence": 0.948
+    },
+    {
+      "word": "promise,",
+      "start": 12.83,
+      "end": 13.37,
+      "confidence": 0.977
+    },
+    {
+      "word": "popular,",
+      "start": 18.76,
+      "end": 18.99,
+      "confidence": 0.954
+    },
+    {
+      "word": "pleasant,",
+      "start": 24.61,
+      "end": 25.09,
+      "confidence": 0.929
+    },
+    {
+      "word": "present,",
+      "start": 30.89,
+      "end": 31.14,
+      "confidence": 0.959
+    },
+    {
+      "word": "picture,",
+      "start": 36.16,
+      "end": 36.56,
+      "confidence": 0.918
+    },
+    {
+      "word": "porch,",
+      "start": 42.49,
+      "end": 42.96,
+      "confidence": 0.968
+    },
+    {
+      "word": "peach,",
+      "start": 48.5,
+      "end": 48.86,
+      "confidence": 0.952
+    },
+    {
+      "word": "purple",
+      "start": 54.02,
+      "end": 54.54,
+      "confidence": 0.935
+    }
+  ]
+}

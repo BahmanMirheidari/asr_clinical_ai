@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_M008_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M008_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pleasant, possible, perhaps, pocketbook, protect, peach, perfect, purpose, pencil, planet, paper",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "pleasant,",
+      "start": 0.64,
+      "end": 0.93,
+      "confidence": 0.914
+    },
+    {
+      "word": "possible,",
+      "start": 6.07,
+      "end": 6.25,
+      "confidence": 0.994
+    },
+    {
+      "word": "perhaps,",
+      "start": 11.31,
+      "end": 11.79,
+      "confidence": 0.911
+    },
+    {
+      "word": "pocketbook,",
+      "start": 16.48,
+      "end": 16.77,
+      "confidence": 0.941
+    },
+    {
+      "word": "protect,",
+      "start": 21.97,
+      "end": 22.18,
+      "confidence": 0.949
+    },
+    {
+      "word": "peach,",
+      "start": 27.69,
+      "end": 28.27,
+      "confidence": 0.915
+    },
+    {
+      "word": "perfect,",
+      "start": 33.45,
+      "end": 33.77,
+      "confidence": 0.936
+    },
+    {
+      "word": "purpose,",
+      "start": 38.59,
+      "end": 38.89,
+      "confidence": 0.991
+    },
+    {
+      "word": "pencil,",
+      "start": 43.98,
+      "end": 44.38,
+      "confidence": 0.919
+    },
+    {
+      "word": "planet,",
+      "start": 49.55,
+      "end": 49.96,
+      "confidence": 0.982
+    },
+    {
+      "word": "paper",
+      "start": 54.88,
+      "end": 55.21,
+      "confidence": 0.924
+    }
+  ]
+}

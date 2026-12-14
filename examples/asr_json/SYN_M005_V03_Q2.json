@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_M005_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M005_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "lion, ant, dolphin, frog, tiger, bear, otter, eagle, mouse, dog, fox",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "lion,",
+      "start": 0.4,
+      "end": 0.75,
+      "confidence": 0.908
+    },
+    {
+      "word": "ant,",
+      "start": 5.72,
+      "end": 6.08,
+      "confidence": 0.903
+    },
+    {
+      "word": "dolphin,",
+      "start": 11.13,
+      "end": 11.62,
+      "confidence": 0.903
+    },
+    {
+      "word": "frog,",
+      "start": 16.37,
+      "end": 16.67,
+      "confidence": 0.952
+    },
+    {
+      "word": "tiger,",
+      "start": 22.35,
+      "end": 22.7,
+      "confidence": 0.966
+    },
+    {
+      "word": "bear,",
+      "start": 28.03,
+      "end": 28.41,
+      "confidence": 0.955
+    },
+    {
+      "word": "otter,",
+      "start": 33.54,
+      "end": 34.1,
+      "confidence": 0.983
+    },
+    {
+      "word": "eagle,",
+      "start": 38.97,
+      "end": 39.35,
+      "confidence": 0.964
+    },
+    {
+      "word": "mouse,",
+      "start": 43.64,
+      "end": 44.06,
+      "confidence": 0.935
+    },
+    {
+      "word": "dog,",
+      "start": 49.36,
+      "end": 49.81,
+      "confidence": 0.905
+    },
+    {
+      "word": "fox",
+      "start": 55.14,
+      "end": 55.67,
+      "confidence": 0.915
+    }
+  ]
+}

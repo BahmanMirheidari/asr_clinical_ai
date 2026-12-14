@@ -1,0 +1,33 @@
+{
+  "audio_file": "SYN_D005_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D005_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "people, perhaps, porch, prepare",
+  "word_count": 4,
+  "word_timestamps": [
+    {
+      "word": "people,",
+      "start": 1.28,
+      "end": 1.5,
+      "confidence": 0.958
+    },
+    {
+      "word": "perhaps,",
+      "start": 15.86,
+      "end": 16.14,
+      "confidence": 0.921
+    },
+    {
+      "word": "porch,",
+      "start": 30.67,
+      "end": 31.14,
+      "confidence": 0.938
+    },
+    {
+      "word": "prepare",
+      "start": 47.11,
+      "end": 47.31,
+      "confidence": 0.939
+    }
+  ]
+}

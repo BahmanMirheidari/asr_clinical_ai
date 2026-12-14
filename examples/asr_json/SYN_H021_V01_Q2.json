@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_H021_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H021_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "zebra, cat, fox, dolphin, whale, horse, frog",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "zebra,",
+      "start": 0.7,
+      "end": 1.02,
+      "confidence": 0.932
+    },
+    {
+      "word": "cat,",
+      "start": 8.89,
+      "end": 9.33,
+      "confidence": 0.978
+    },
+    {
+      "word": "fox,",
+      "start": 17.34,
+      "end": 17.86,
+      "confidence": 0.965
+    },
+    {
+      "word": "dolphin,",
+      "start": 26.62,
+      "end": 27.18,
+      "confidence": 0.96
+    },
+    {
+      "word": "whale,",
+      "start": 35.46,
+      "end": 35.63,
+      "confidence": 0.905
+    },
+    {
+      "word": "horse,",
+      "start": 42.92,
+      "end": 43.36,
+      "confidence": 0.952
+    },
+    {
+      "word": "frog",
+      "start": 51.63,
+      "end": 51.97,
+      "confidence": 0.913
+    }
+  ]
+}

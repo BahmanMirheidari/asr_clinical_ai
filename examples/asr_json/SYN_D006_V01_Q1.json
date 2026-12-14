@@ -1,0 +1,93 @@
+{
+  "audio_file": "SYN_D006_V01_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_D006_V01_Q1.wav",
+  "duration": 20.0,
+  "transcript": "A bag is resting on the floor. A person is standing beside a table.",
+  "word_count": 14,
+  "word_timestamps": [
+    {
+      "word": "A",
+      "start": 0.18,
+      "end": 0.58,
+      "confidence": 0.908
+    },
+    {
+      "word": "bag",
+      "start": 1.5,
+      "end": 1.66,
+      "confidence": 0.905
+    },
+    {
+      "word": "is",
+      "start": 2.89,
+      "end": 3.36,
+      "confidence": 0.957
+    },
+    {
+      "word": "resting",
+      "start": 4.48,
+      "end": 4.98,
+      "confidence": 0.992
+    },
+    {
+      "word": "on",
+      "start": 5.78,
+      "end": 6.18,
+      "confidence": 0.973
+    },
+    {
+      "word": "the",
+      "start": 7.18,
+      "end": 7.74,
+      "confidence": 0.983
+    },
+    {
+      "word": "floor.",
+      "start": 8.68,
+      "end": 8.95,
+      "confidence": 0.974
+    },
+    {
+      "word": "A",
+      "start": 10.1,
+      "end": 10.34,
+      "confidence": 0.94
+    },
+    {
+      "word": "person",
+      "start": 11.5,
+      "end": 11.84,
+      "confidence": 0.974
+    },
+    {
+      "word": "is",
+      "start": 12.94,
+      "end": 13.19,
+      "confidence": 0.954
+    },
+    {
+      "word": "standing",
+      "start": 14.31,
+      "end": 14.81,
+      "confidence": 0.92
+    },
+    {
+      "word": "beside",
+      "start": 15.87,
+      "end": 16.18,
+      "confidence": 0.94
+    },
+    {
+      "word": "a",
+      "start": 17.2,
+      "end": 17.72,
+      "confidence": 0.931
+    },
+    {
+      "word": "table.",
+      "start": 18.61,
+      "end": 19.01,
+      "confidence": 0.947
+    }
+  ]
+}

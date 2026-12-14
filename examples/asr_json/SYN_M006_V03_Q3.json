@@ -1,0 +1,63 @@
+{
+  "audio_file": "SYN_M006_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M006_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pepper, people, parade, peach, patient, pocketbook, porch, promise, puddle",
+  "word_count": 9,
+  "word_timestamps": [
+    {
+      "word": "pepper,",
+      "start": 0.99,
+      "end": 1.26,
+      "confidence": 0.922
+    },
+    {
+      "word": "people,",
+      "start": 7.37,
+      "end": 7.93,
+      "confidence": 0.942
+    },
+    {
+      "word": "parade,",
+      "start": 13.57,
+      "end": 14.15,
+      "confidence": 0.943
+    },
+    {
+      "word": "peach,",
+      "start": 20.35,
+      "end": 20.59,
+      "confidence": 0.98
+    },
+    {
+      "word": "patient,",
+      "start": 27.21,
+      "end": 27.38,
+      "confidence": 0.953
+    },
+    {
+      "word": "pocketbook,",
+      "start": 33.6,
+      "end": 34.07,
+      "confidence": 0.936
+    },
+    {
+      "word": "porch,",
+      "start": 40.29,
+      "end": 40.7,
+      "confidence": 0.975
+    },
+    {
+      "word": "promise,",
+      "start": 46.96,
+      "end": 47.47,
+      "confidence": 0.987
+    },
+    {
+      "word": "puddle",
+      "start": 53.63,
+      "end": 53.93,
+      "confidence": 0.926
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_M014_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M014_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "possible, promise, paperclip, puzzle, purple, pencil, piano, people",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "possible,",
+      "start": 0.2,
+      "end": 0.4,
+      "confidence": 0.947
+    },
+    {
+      "word": "promise,",
+      "start": 8.12,
+      "end": 8.49,
+      "confidence": 0.936
+    },
+    {
+      "word": "paperclip,",
+      "start": 15.21,
+      "end": 15.49,
+      "confidence": 0.926
+    },
+    {
+      "word": "puzzle,",
+      "start": 22.87,
+      "end": 23.45,
+      "confidence": 0.917
+    },
+    {
+      "word": "purple,",
+      "start": 30.18,
+      "end": 30.75,
+      "confidence": 0.959
+    },
+    {
+      "word": "pencil,",
+      "start": 38.28,
+      "end": 38.51,
+      "confidence": 0.989
+    },
+    {
+      "word": "piano,",
+      "start": 45.99,
+      "end": 46.18,
+      "confidence": 0.94
+    },
+    {
+      "word": "people",
+      "start": 53.22,
+      "end": 53.56,
+      "confidence": 0.91
+    }
+  ]
+}

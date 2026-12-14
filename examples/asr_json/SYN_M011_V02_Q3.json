@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_M011_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M011_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "purpose, pepper, promise, pleasant, prepare, pencil, pillow, perhaps, piano, patient",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "purpose,",
+      "start": 0.36,
+      "end": 0.73,
+      "confidence": 0.968
+    },
+    {
+      "word": "pepper,",
+      "start": 6.34,
+      "end": 6.65,
+      "confidence": 0.941
+    },
+    {
+      "word": "promise,",
+      "start": 12.44,
+      "end": 12.79,
+      "confidence": 0.93
+    },
+    {
+      "word": "pleasant,",
+      "start": 18.59,
+      "end": 18.94,
+      "confidence": 0.94
+    },
+    {
+      "word": "prepare,",
+      "start": 24.57,
+      "end": 24.87,
+      "confidence": 0.903
+    },
+    {
+      "word": "pencil,",
+      "start": 30.4,
+      "end": 30.82,
+      "confidence": 0.969
+    },
+    {
+      "word": "pillow,",
+      "start": 36.12,
+      "end": 36.3,
+      "confidence": 0.917
+    },
+    {
+      "word": "perhaps,",
+      "start": 42.18,
+      "end": 42.38,
+      "confidence": 0.989
+    },
+    {
+      "word": "piano,",
+      "start": 48.7,
+      "end": 49.17,
+      "confidence": 0.957
+    },
+    {
+      "word": "patient",
+      "start": 54.01,
+      "end": 54.41,
+      "confidence": 0.966
+    }
+  ]
+}

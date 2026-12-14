@@ -1,0 +1,99 @@
+{
+  "audio_file": "SYN_D002_V01_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_D002_V01_Q1.wav",
+  "duration": 20.0,
+  "transcript": "The window is open near a chair. A small dog is looking at a ball.",
+  "word_count": 15,
+  "word_timestamps": [
+    {
+      "word": "The",
+      "start": 0.02,
+      "end": 0.31,
+      "confidence": 0.902
+    },
+    {
+      "word": "window",
+      "start": 1.5,
+      "end": 1.95,
+      "confidence": 0.961
+    },
+    {
+      "word": "is",
+      "start": 2.8,
+      "end": 3.23,
+      "confidence": 0.971
+    },
+    {
+      "word": "open",
+      "start": 4.04,
+      "end": 4.6,
+      "confidence": 0.972
+    },
+    {
+      "word": "near",
+      "start": 5.44,
+      "end": 5.8,
+      "confidence": 0.988
+    },
+    {
+      "word": "a",
+      "start": 6.85,
+      "end": 7.42,
+      "confidence": 0.96
+    },
+    {
+      "word": "chair.",
+      "start": 8.05,
+      "end": 8.59,
+      "confidence": 0.978
+    },
+    {
+      "word": "A",
+      "start": 9.49,
+      "end": 9.87,
+      "confidence": 0.984
+    },
+    {
+      "word": "small",
+      "start": 10.76,
+      "end": 11.17,
+      "confidence": 0.967
+    },
+    {
+      "word": "dog",
+      "start": 12.12,
+      "end": 12.56,
+      "confidence": 0.906
+    },
+    {
+      "word": "is",
+      "start": 13.35,
+      "end": 13.57,
+      "confidence": 0.982
+    },
+    {
+      "word": "looking",
+      "start": 14.87,
+      "end": 15.4,
+      "confidence": 0.973
+    },
+    {
+      "word": "at",
+      "start": 16.1,
+      "end": 16.32,
+      "confidence": 0.923
+    },
+    {
+      "word": "a",
+      "start": 17.44,
+      "end": 18.0,
+      "confidence": 0.957
+    },
+    {
+      "word": "ball.",
+      "start": 18.86,
+      "end": 19.04,
+      "confidence": 0.934
+    }
+  ]
+}

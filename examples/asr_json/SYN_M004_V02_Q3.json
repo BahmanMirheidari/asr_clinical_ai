@@ -1,0 +1,63 @@
+{
+  "audio_file": "SYN_M004_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M004_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "picture, pocket, perhaps, patient, puddle, pepper, promise, pencil, protect",
+  "word_count": 9,
+  "word_timestamps": [
+    {
+      "word": "picture,",
+      "start": 0.41,
+      "end": 0.76,
+      "confidence": 0.946
+    },
+    {
+      "word": "pocket,",
+      "start": 7.04,
+      "end": 7.41,
+      "confidence": 0.907
+    },
+    {
+      "word": "perhaps,",
+      "start": 13.94,
+      "end": 14.2,
+      "confidence": 0.901
+    },
+    {
+      "word": "patient,",
+      "start": 20.18,
+      "end": 20.4,
+      "confidence": 0.954
+    },
+    {
+      "word": "puddle,",
+      "start": 27.09,
+      "end": 27.34,
+      "confidence": 0.94
+    },
+    {
+      "word": "pepper,",
+      "start": 34.13,
+      "end": 34.51,
+      "confidence": 0.913
+    },
+    {
+      "word": "promise,",
+      "start": 40.95,
+      "end": 41.53,
+      "confidence": 0.947
+    },
+    {
+      "word": "pencil,",
+      "start": 47.31,
+      "end": 47.58,
+      "confidence": 0.941
+    },
+    {
+      "word": "protect",
+      "start": 54.06,
+      "end": 54.32,
+      "confidence": 0.943
+    }
+  ]
+}

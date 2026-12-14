@@ -1,0 +1,39 @@
+{
+  "audio_file": "SYN_D003_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D003_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pocketbook, purpose, people, parade, paper",
+  "word_count": 5,
+  "word_timestamps": [
+    {
+      "word": "pocketbook,",
+      "start": 0.19,
+      "end": 0.69,
+      "confidence": 0.958
+    },
+    {
+      "word": "purpose,",
+      "start": 12.84,
+      "end": 13.01,
+      "confidence": 0.98
+    },
+    {
+      "word": "people,",
+      "start": 24.54,
+      "end": 24.97,
+      "confidence": 0.927
+    },
+    {
+      "word": "parade,",
+      "start": 36.81,
+      "end": 37.07,
+      "confidence": 0.966
+    },
+    {
+      "word": "paper",
+      "start": 48.79,
+      "end": 49.32,
+      "confidence": 0.989
+    }
+  ]
+}

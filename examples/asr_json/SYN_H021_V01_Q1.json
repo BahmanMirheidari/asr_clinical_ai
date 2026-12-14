@@ -1,0 +1,219 @@
+{
+  "audio_file": "SYN_H021_V01_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_H021_V01_Q1.wav",
+  "duration": 20.0,
+  "transcript": "A bag is resting on the floor. A person is standing beside a table. The window is open near a chair. A small dog is looking at a ball. A cup sits beside a plate.",
+  "word_count": 35,
+  "word_timestamps": [
+    {
+      "word": "A",
+      "start": 0.05,
+      "end": 0.31,
+      "confidence": 0.918
+    },
+    {
+      "word": "bag",
+      "start": 0.61,
+      "end": 0.87,
+      "confidence": 0.914
+    },
+    {
+      "word": "is",
+      "start": 1.18,
+      "end": 1.55,
+      "confidence": 0.964
+    },
+    {
+      "word": "resting",
+      "start": 1.78,
+      "end": 2.15,
+      "confidence": 0.926
+    },
+    {
+      "word": "on",
+      "start": 2.33,
+      "end": 2.52,
+      "confidence": 0.967
+    },
+    {
+      "word": "the",
+      "start": 2.93,
+      "end": 3.3,
+      "confidence": 0.98
+    },
+    {
+      "word": "floor.",
+      "start": 3.49,
+      "end": 3.72,
+      "confidence": 0.939
+    },
+    {
+      "word": "A",
+      "start": 4.03,
+      "end": 4.4,
+      "confidence": 0.966
+    },
+    {
+      "word": "person",
+      "start": 4.58,
+      "end": 4.9,
+      "confidence": 0.954
+    },
+    {
+      "word": "is",
+      "start": 5.19,
+      "end": 5.51,
+      "confidence": 0.904
+    },
+    {
+      "word": "standing",
+      "start": 5.75,
+      "end": 6.12,
+      "confidence": 0.979
+    },
+    {
+      "word": "beside",
+      "start": 6.3,
+      "end": 6.67,
+      "confidence": 0.99
+    },
+    {
+      "word": "a",
+      "start": 6.94,
+      "end": 7.15,
+      "confidence": 0.976
+    },
+    {
+      "word": "table.",
+      "start": 7.51,
+      "end": 7.88,
+      "confidence": 0.907
+    },
+    {
+      "word": "The",
+      "start": 8.03,
+      "end": 8.4,
+      "confidence": 0.993
+    },
+    {
+      "word": "window",
+      "start": 8.64,
+      "end": 8.95,
+      "confidence": 0.96
+    },
+    {
+      "word": "is",
+      "start": 9.17,
+      "end": 9.51,
+      "confidence": 0.982
+    },
+    {
+      "word": "open",
+      "start": 9.72,
+      "end": 9.97,
+      "confidence": 0.94
+    },
+    {
+      "word": "near",
+      "start": 10.35,
+      "end": 10.58,
+      "confidence": 0.944
+    },
+    {
+      "word": "a",
+      "start": 10.9,
+      "end": 11.27,
+      "confidence": 0.97
+    },
+    {
+      "word": "chair.",
+      "start": 11.43,
+      "end": 11.7,
+      "confidence": 0.928
+    },
+    {
+      "word": "A",
+      "start": 12.0,
+      "end": 12.28,
+      "confidence": 0.908
+    },
+    {
+      "word": "small",
+      "start": 12.6,
+      "end": 12.85,
+      "confidence": 0.918
+    },
+    {
+      "word": "dog",
+      "start": 13.19,
+      "end": 13.56,
+      "confidence": 0.992
+    },
+    {
+      "word": "is",
+      "start": 13.76,
+      "end": 14.11,
+      "confidence": 0.917
+    },
+    {
+      "word": "looking",
+      "start": 14.36,
+      "end": 14.73,
+      "confidence": 0.959
+    },
+    {
+      "word": "at",
+      "start": 14.89,
+      "end": 15.26,
+      "confidence": 0.968
+    },
+    {
+      "word": "a",
+      "start": 15.47,
+      "end": 15.68,
+      "confidence": 0.909
+    },
+    {
+      "word": "ball.",
+      "start": 16.05,
+      "end": 16.36,
+      "confidence": 0.926
+    },
+    {
+      "word": "A",
+      "start": 16.65,
+      "end": 17.02,
+      "confidence": 0.924
+    },
+    {
+      "word": "cup",
+      "start": 17.19,
+      "end": 17.45,
+      "confidence": 0.943
+    },
+    {
+      "word": "sits",
+      "start": 17.76,
+      "end": 18.13,
+      "confidence": 0.935
+    },
+    {
+      "word": "beside",
+      "start": 18.3,
+      "end": 18.67,
+      "confidence": 0.993
+    },
+    {
+      "word": "a",
+      "start": 18.87,
+      "end": 19.24,
+      "confidence": 0.929
+    },
+    {
+      "word": "plate.",
+      "start": 19.43,
+      "end": 19.81,
+      "confidence": 0.995
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_D010_V02_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_D010_V02_Q1.wav",
+  "duration": 20.0,
+  "transcript": "A small dog is looking at a ball.",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "A",
+      "start": 0.17,
+      "end": 0.63,
+      "confidence": 0.95
+    },
+    {
+      "word": "small",
+      "start": 2.69,
+      "end": 3.16,
+      "confidence": 0.989
+    },
+    {
+      "word": "dog",
+      "start": 5.08,
+      "end": 5.47,
+      "confidence": 0.908
+    },
+    {
+      "word": "is",
+      "start": 7.62,
+      "end": 8.12,
+      "confidence": 0.912
+    },
+    {
+      "word": "looking",
+      "start": 10.3,
+      "end": 10.82,
+      "confidence": 0.924
+    },
+    {
+      "word": "at",
+      "start": 12.83,
+      "end": 13.01,
+      "confidence": 0.97
+    },
+    {
+      "word": "a",
+      "start": 15.23,
+      "end": 15.52,
+      "confidence": 0.928
+    },
+    {
+      "word": "ball.",
+      "start": 17.52,
+      "end": 18.06,
+      "confidence": 0.926
+    }
+  ]
+}

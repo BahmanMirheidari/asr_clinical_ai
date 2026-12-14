@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_M003_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M003_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "paint, patient, pillow, parcel, planet, purpose, pocketbook, protect",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "paint,",
+      "start": 1.09,
+      "end": 1.33,
+      "confidence": 0.928
+    },
+    {
+      "word": "patient,",
+      "start": 7.95,
+      "end": 8.25,
+      "confidence": 0.903
+    },
+    {
+      "word": "pillow,",
+      "start": 15.42,
+      "end": 15.76,
+      "confidence": 0.933
+    },
+    {
+      "word": "parcel,",
+      "start": 23.12,
+      "end": 23.66,
+      "confidence": 0.982
+    },
+    {
+      "word": "planet,",
+      "start": 30.25,
+      "end": 30.67,
+      "confidence": 0.936
+    },
+    {
+      "word": "purpose,",
+      "start": 37.96,
+      "end": 38.32,
+      "confidence": 0.987
+    },
+    {
+      "word": "pocketbook,",
+      "start": 45.33,
+      "end": 45.5,
+      "confidence": 0.947
+    },
+    {
+      "word": "protect",
+      "start": 53.44,
+      "end": 53.76,
+      "confidence": 0.964
+    }
+  ]
+}

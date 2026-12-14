@@ -1,0 +1,81 @@
+{
+  "audio_file": "SYN_H007_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H007_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "deer, dolphin, cat, ant, mouse, horse, dog, fox, rabbit, bear, frog, tiger",
+  "word_count": 12,
+  "word_timestamps": [
+    {
+      "word": "deer,",
+      "start": 0.16,
+      "end": 0.74,
+      "confidence": 0.99
+    },
+    {
+      "word": "dolphin,",
+      "start": 5.06,
+      "end": 5.44,
+      "confidence": 0.913
+    },
+    {
+      "word": "cat,",
+      "start": 10.59,
+      "end": 10.76,
+      "confidence": 0.908
+    },
+    {
+      "word": "ant,",
+      "start": 15.09,
+      "end": 15.52,
+      "confidence": 0.955
+    },
+    {
+      "word": "mouse,",
+      "start": 20.12,
+      "end": 20.65,
+      "confidence": 0.973
+    },
+    {
+      "word": "horse,",
+      "start": 25.23,
+      "end": 25.74,
+      "confidence": 0.912
+    },
+    {
+      "word": "dog,",
+      "start": 30.09,
+      "end": 30.59,
+      "confidence": 0.907
+    },
+    {
+      "word": "fox,",
+      "start": 35.53,
+      "end": 35.86,
+      "confidence": 0.957
+    },
+    {
+      "word": "rabbit,",
+      "start": 40.69,
+      "end": 41.08,
+      "confidence": 0.955
+    },
+    {
+      "word": "bear,",
+      "start": 45.74,
+      "end": 45.99,
+      "confidence": 0.993
+    },
+    {
+      "word": "frog,",
+      "start": 50.68,
+      "end": 51.1,
+      "confidence": 0.98
+    },
+    {
+      "word": "tiger",
+      "start": 55.33,
+      "end": 55.78,
+      "confidence": 0.921
+    }
+  ]
+}

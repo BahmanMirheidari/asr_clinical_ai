@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_H015_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H015_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "promise, purpose, piano, perhaps, planet, pepper, protect, patient, pencil, porch, peach",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "promise,",
+      "start": 0.25,
+      "end": 0.71,
+      "confidence": 0.971
+    },
+    {
+      "word": "purpose,",
+      "start": 6.04,
+      "end": 6.45,
+      "confidence": 0.962
+    },
+    {
+      "word": "piano,",
+      "start": 11.55,
+      "end": 11.8,
+      "confidence": 0.952
+    },
+    {
+      "word": "perhaps,",
+      "start": 16.97,
+      "end": 17.44,
+      "confidence": 0.937
+    },
+    {
+      "word": "planet,",
+      "start": 22.29,
+      "end": 22.66,
+      "confidence": 0.973
+    },
+    {
+      "word": "pepper,",
+      "start": 27.42,
+      "end": 27.76,
+      "confidence": 0.938
+    },
+    {
+      "word": "protect,",
+      "start": 33.49,
+      "end": 34.01,
+      "confidence": 0.94
+    },
+    {
+      "word": "patient,",
+      "start": 38.93,
+      "end": 39.39,
+      "confidence": 0.979
+    },
+    {
+      "word": "pencil,",
+      "start": 44.2,
+      "end": 44.53,
+      "confidence": 0.97
+    },
+    {
+      "word": "porch,",
+      "start": 49.16,
+      "end": 49.69,
+      "confidence": 0.948
+    },
+    {
+      "word": "peach",
+      "start": 54.83,
+      "end": 55.13,
+      "confidence": 0.956
+    }
+  ]
+}

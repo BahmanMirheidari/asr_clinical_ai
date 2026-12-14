@@ -1,0 +1,81 @@
+{
+  "audio_file": "SYN_M020_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M020_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "ant, eagle, fox, dolphin, bear, horse, cat, zebra, lion, deer, goat, dog",
+  "word_count": 12,
+  "word_timestamps": [
+    {
+      "word": "ant,",
+      "start": 0.34,
+      "end": 0.77,
+      "confidence": 0.967
+    },
+    {
+      "word": "eagle,",
+      "start": 5.01,
+      "end": 5.22,
+      "confidence": 0.92
+    },
+    {
+      "word": "fox,",
+      "start": 10.59,
+      "end": 10.82,
+      "confidence": 0.973
+    },
+    {
+      "word": "dolphin,",
+      "start": 15.34,
+      "end": 15.79,
+      "confidence": 0.958
+    },
+    {
+      "word": "bear,",
+      "start": 20.53,
+      "end": 20.95,
+      "confidence": 0.991
+    },
+    {
+      "word": "horse,",
+      "start": 25.27,
+      "end": 25.7,
+      "confidence": 0.986
+    },
+    {
+      "word": "cat,",
+      "start": 30.11,
+      "end": 30.49,
+      "confidence": 0.905
+    },
+    {
+      "word": "zebra,",
+      "start": 35.2,
+      "end": 35.72,
+      "confidence": 0.918
+    },
+    {
+      "word": "lion,",
+      "start": 40.33,
+      "end": 40.89,
+      "confidence": 0.979
+    },
+    {
+      "word": "deer,",
+      "start": 45.37,
+      "end": 45.8,
+      "confidence": 0.921
+    },
+    {
+      "word": "goat,",
+      "start": 50.69,
+      "end": 50.94,
+      "confidence": 0.96
+    },
+    {
+      "word": "dog",
+      "start": 55.24,
+      "end": 55.66,
+      "confidence": 0.971
+    }
+  ]
+}

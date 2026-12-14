@@ -1,0 +1,21 @@
+{
+  "audio_file": "SYN_D002_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D002_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "purple, paper",
+  "word_count": 2,
+  "word_timestamps": [
+    {
+      "word": "purple,",
+      "start": 0.95,
+      "end": 1.47,
+      "confidence": 0.977
+    },
+    {
+      "word": "paper",
+      "start": 31.38,
+      "end": 31.77,
+      "confidence": 0.973
+    }
+  ]
+}

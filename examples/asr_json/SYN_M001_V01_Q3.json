@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M001_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M001_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "prepare, perhaps, possible, present, patient, popular, people",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "prepare,",
+      "start": 0.86,
+      "end": 1.09,
+      "confidence": 0.98
+    },
+    {
+      "word": "perhaps,",
+      "start": 8.71,
+      "end": 9.11,
+      "confidence": 0.914
+    },
+    {
+      "word": "possible,",
+      "start": 18.24,
+      "end": 18.63,
+      "confidence": 0.957
+    },
+    {
+      "word": "present,",
+      "start": 26.48,
+      "end": 26.71,
+      "confidence": 0.961
+    },
+    {
+      "word": "patient,",
+      "start": 34.6,
+      "end": 35.08,
+      "confidence": 0.982
+    },
+    {
+      "word": "popular,",
+      "start": 43.67,
+      "end": 44.23,
+      "confidence": 0.93
+    },
+    {
+      "word": "people",
+      "start": 52.0,
+      "end": 52.21,
+      "confidence": 0.939
+    }
+  ]
+}

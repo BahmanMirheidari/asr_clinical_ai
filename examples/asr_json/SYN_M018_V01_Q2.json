@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_M018_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M018_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "tiger, eagle, dog, dolphin, rabbit, sheep, otter, horse, lion, monkey",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "tiger,",
+      "start": 0.67,
+      "end": 0.85,
+      "confidence": 0.927
+    },
+    {
+      "word": "eagle,",
+      "start": 6.76,
+      "end": 6.94,
+      "confidence": 0.971
+    },
+    {
+      "word": "dog,",
+      "start": 12.26,
+      "end": 12.55,
+      "confidence": 0.995
+    },
+    {
+      "word": "dolphin,",
+      "start": 18.57,
+      "end": 18.81,
+      "confidence": 0.939
+    },
+    {
+      "word": "rabbit,",
+      "start": 24.3,
+      "end": 24.51,
+      "confidence": 0.979
+    },
+    {
+      "word": "sheep,",
+      "start": 30.64,
+      "end": 31.02,
+      "confidence": 0.963
+    },
+    {
+      "word": "otter,",
+      "start": 36.05,
+      "end": 36.46,
+      "confidence": 0.971
+    },
+    {
+      "word": "horse,",
+      "start": 42.08,
+      "end": 42.57,
+      "confidence": 0.941
+    },
+    {
+      "word": "lion,",
+      "start": 48.18,
+      "end": 48.46,
+      "confidence": 0.972
+    },
+    {
+      "word": "monkey",
+      "start": 54.9,
+      "end": 55.13,
+      "confidence": 0.91
+    }
+  ]
+}

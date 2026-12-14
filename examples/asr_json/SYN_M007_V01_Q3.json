@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_M007_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M007_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "picture, promise, pencil, prepare, porch, pillow, pocket, present",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "picture,",
+      "start": 0.63,
+      "end": 0.81,
+      "confidence": 0.905
+    },
+    {
+      "word": "promise,",
+      "start": 7.81,
+      "end": 8.06,
+      "confidence": 0.975
+    },
+    {
+      "word": "pencil,",
+      "start": 15.76,
+      "end": 16.31,
+      "confidence": 0.918
+    },
+    {
+      "word": "prepare,",
+      "start": 23.61,
+      "end": 23.81,
+      "confidence": 0.959
+    },
+    {
+      "word": "porch,",
+      "start": 30.23,
+      "end": 30.8,
+      "confidence": 0.963
+    },
+    {
+      "word": "pillow,",
+      "start": 37.71,
+      "end": 38.26,
+      "confidence": 0.939
+    },
+    {
+      "word": "pocket,",
+      "start": 45.73,
+      "end": 46.15,
+      "confidence": 0.962
+    },
+    {
+      "word": "present",
+      "start": 52.96,
+      "end": 53.53,
+      "confidence": 0.958
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "audio_file": "SYN_D007_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D007_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "sheep, frog, lion",
+  "word_count": 3,
+  "word_timestamps": [
+    {
+      "word": "sheep,",
+      "start": 0.98,
+      "end": 1.51,
+      "confidence": 0.958
+    },
+    {
+      "word": "frog,",
+      "start": 20.22,
+      "end": 20.77,
+      "confidence": 0.95
+    },
+    {
+      "word": "lion",
+      "start": 41.43,
+      "end": 41.99,
+      "confidence": 0.951
+    }
+  ]
+}

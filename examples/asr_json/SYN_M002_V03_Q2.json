@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_M002_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M002_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "ant, deer, goat, horse, rabbit, tiger, mouse, otter",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "ant,",
+      "start": 0.75,
+      "end": 1.01,
+      "confidence": 0.937
+    },
+    {
+      "word": "deer,",
+      "start": 8.16,
+      "end": 8.39,
+      "confidence": 0.951
+    },
+    {
+      "word": "goat,",
+      "start": 16.1,
+      "end": 16.47,
+      "confidence": 0.905
+    },
+    {
+      "word": "horse,",
+      "start": 23.38,
+      "end": 23.64,
+      "confidence": 0.909
+    },
+    {
+      "word": "rabbit,",
+      "start": 30.04,
+      "end": 30.4,
+      "confidence": 0.953
+    },
+    {
+      "word": "tiger,",
+      "start": 38.53,
+      "end": 39.01,
+      "confidence": 0.914
+    },
+    {
+      "word": "mouse,",
+      "start": 45.98,
+      "end": 46.23,
+      "confidence": 0.976
+    },
+    {
+      "word": "otter",
+      "start": 52.83,
+      "end": 53.24,
+      "confidence": 0.927
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "audio_file": "SYN_M013_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M013_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "lion, goat, sheep, monkey, deer, panda, otter, dog, frog, fox, cat, rabbit",
+  "word_count": 12,
+  "word_timestamps": [
+    {
+      "word": "lion,",
+      "start": 0.35,
+      "end": 0.79,
+      "confidence": 0.952
+    },
+    {
+      "word": "goat,",
+      "start": 5.01,
+      "end": 5.31,
+      "confidence": 0.91
+    },
+    {
+      "word": "sheep,",
+      "start": 10.53,
+      "end": 10.85,
+      "confidence": 0.901
+    },
+    {
+      "word": "monkey,",
+      "start": 15.22,
+      "end": 15.59,
+      "confidence": 0.925
+    },
+    {
+      "word": "deer,",
+      "start": 20.32,
+      "end": 20.85,
+      "confidence": 0.963
+    },
+    {
+      "word": "panda,",
+      "start": 25.72,
+      "end": 25.98,
+      "confidence": 0.923
+    },
+    {
+      "word": "otter,",
+      "start": 30.62,
+      "end": 31.12,
+      "confidence": 0.987
+    },
+    {
+      "word": "dog,",
+      "start": 35.09,
+      "end": 35.29,
+      "confidence": 0.986
+    },
+    {
+      "word": "frog,",
+      "start": 40.14,
+      "end": 40.49,
+      "confidence": 0.985
+    },
+    {
+      "word": "fox,",
+      "start": 45.3,
+      "end": 45.64,
+      "confidence": 0.936
+    },
+    {
+      "word": "cat,",
+      "start": 50.64,
+      "end": 51.15,
+      "confidence": 0.955
+    },
+    {
+      "word": "rabbit",
+      "start": 55.62,
+      "end": 56.11,
+      "confidence": 0.912
+    }
+  ]
+}

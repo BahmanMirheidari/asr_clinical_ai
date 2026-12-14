@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_M001_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M001_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "protect, people, puzzle, pleasant, purpose, paperclip",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "protect,",
+      "start": 0.19,
+      "end": 0.64,
+      "confidence": 0.911
+    },
+    {
+      "word": "people,",
+      "start": 10.12,
+      "end": 10.37,
+      "confidence": 0.93
+    },
+    {
+      "word": "puzzle,",
+      "start": 20.35,
+      "end": 20.84,
+      "confidence": 0.954
+    },
+    {
+      "word": "pleasant,",
+      "start": 30.59,
+      "end": 30.88,
+      "confidence": 0.979
+    },
+    {
+      "word": "purpose,",
+      "start": 40.74,
+      "end": 40.93,
+      "confidence": 0.97
+    },
+    {
+      "word": "paperclip",
+      "start": 50.23,
+      "end": 50.74,
+      "confidence": 0.956
+    }
+  ]
+}

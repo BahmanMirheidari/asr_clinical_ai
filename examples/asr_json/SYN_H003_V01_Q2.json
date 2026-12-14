@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_H003_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H003_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "dolphin, goat, panda, lion, sheep, zebra, monkey",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "dolphin,",
+      "start": 0.18,
+      "end": 0.62,
+      "confidence": 0.904
+    },
+    {
+      "word": "goat,",
+      "start": 8.84,
+      "end": 9.38,
+      "confidence": 0.965
+    },
+    {
+      "word": "panda,",
+      "start": 17.53,
+      "end": 18.07,
+      "confidence": 0.989
+    },
+    {
+      "word": "lion,",
+      "start": 26.72,
+      "end": 27.29,
+      "confidence": 0.908
+    },
+    {
+      "word": "sheep,",
+      "start": 34.86,
+      "end": 35.1,
+      "confidence": 0.935
+    },
+    {
+      "word": "zebra,",
+      "start": 43.27,
+      "end": 43.7,
+      "confidence": 0.902
+    },
+    {
+      "word": "monkey",
+      "start": 51.88,
+      "end": 52.46,
+      "confidence": 0.915
+    }
+  ]
+}

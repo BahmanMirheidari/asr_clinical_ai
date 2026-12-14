@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_M015_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M015_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pencil, paint, popular, present, paperclip, pleasant, protect, puddle",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "pencil,",
+      "start": 1.07,
+      "end": 1.47,
+      "confidence": 0.93
+    },
+    {
+      "word": "paint,",
+      "start": 7.93,
+      "end": 8.46,
+      "confidence": 0.91
+    },
+    {
+      "word": "popular,",
+      "start": 15.17,
+      "end": 15.41,
+      "confidence": 0.977
+    },
+    {
+      "word": "present,",
+      "start": 22.91,
+      "end": 23.43,
+      "confidence": 0.93
+    },
+    {
+      "word": "paperclip,",
+      "start": 30.44,
+      "end": 30.71,
+      "confidence": 0.961
+    },
+    {
+      "word": "pleasant,",
+      "start": 38.28,
+      "end": 38.48,
+      "confidence": 0.926
+    },
+    {
+      "word": "protect,",
+      "start": 45.44,
+      "end": 45.88,
+      "confidence": 0.967
+    },
+    {
+      "word": "puddle",
+      "start": 53.03,
+      "end": 53.6,
+      "confidence": 0.972
+    }
+  ]
+}

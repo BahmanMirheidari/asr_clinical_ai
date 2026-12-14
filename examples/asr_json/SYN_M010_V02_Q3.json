@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_M010_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M010_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "picture, pleasant, perfect, pillow, patient, planet, people, piano, pepper, promise, popular",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "picture,",
+      "start": 0.47,
+      "end": 0.81,
+      "confidence": 0.943
+    },
+    {
+      "word": "pleasant,",
+      "start": 6.15,
+      "end": 6.49,
+      "confidence": 0.937
+    },
+    {
+      "word": "perfect,",
+      "start": 11.35,
+      "end": 11.55,
+      "confidence": 0.943
+    },
+    {
+      "word": "pillow,",
+      "start": 16.56,
+      "end": 16.76,
+      "confidence": 0.904
+    },
+    {
+      "word": "patient,",
+      "start": 22.6,
+      "end": 22.82,
+      "confidence": 0.972
+    },
+    {
+      "word": "planet,",
+      "start": 27.63,
+      "end": 27.84,
+      "confidence": 0.977
+    },
+    {
+      "word": "people,",
+      "start": 33.12,
+      "end": 33.48,
+      "confidence": 0.979
+    },
+    {
+      "word": "piano,",
+      "start": 38.99,
+      "end": 39.45,
+      "confidence": 0.923
+    },
+    {
+      "word": "pepper,",
+      "start": 43.72,
+      "end": 44.11,
+      "confidence": 0.978
+    },
+    {
+      "word": "promise,",
+      "start": 49.83,
+      "end": 50.14,
+      "confidence": 0.906
+    },
+    {
+      "word": "popular",
+      "start": 54.94,
+      "end": 55.24,
+      "confidence": 0.976
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "audio_file": "SYN_M006_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M006_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "pillow, purpose, piano, perhaps, possible, pleasant, pocket, peach, parcel",
+  "word_count": 9,
+  "word_timestamps": [
+    {
+      "word": "pillow,",
+      "start": 0.91,
+      "end": 1.08,
+      "confidence": 0.905
+    },
+    {
+      "word": "purpose,",
+      "start": 6.78,
+      "end": 7.14,
+      "confidence": 0.979
+    },
+    {
+      "word": "piano,",
+      "start": 13.94,
+      "end": 14.42,
+      "confidence": 0.97
+    },
+    {
+      "word": "perhaps,",
+      "start": 20.59,
+      "end": 20.94,
+      "confidence": 0.928
+    },
+    {
+      "word": "possible,",
+      "start": 26.88,
+      "end": 27.17,
+      "confidence": 0.981
+    },
+    {
+      "word": "pleasant,",
+      "start": 33.86,
+      "end": 34.43,
+      "confidence": 0.9
+    },
+    {
+      "word": "pocket,",
+      "start": 40.95,
+      "end": 41.13,
+      "confidence": 0.924
+    },
+    {
+      "word": "peach,",
+      "start": 47.15,
+      "end": 47.42,
+      "confidence": 0.992
+    },
+    {
+      "word": "parcel",
+      "start": 53.96,
+      "end": 54.5,
+      "confidence": 0.954
+    }
+  ]
+}

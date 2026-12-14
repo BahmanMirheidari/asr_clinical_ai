@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_M011_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M011_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "frog, dolphin, horse, tiger, whale, fox, goat, ant, sheep, zebra",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "frog,",
+      "start": 0.6,
+      "end": 1.12,
+      "confidence": 0.928
+    },
+    {
+      "word": "dolphin,",
+      "start": 6.08,
+      "end": 6.44,
+      "confidence": 0.926
+    },
+    {
+      "word": "horse,",
+      "start": 12.66,
+      "end": 13.15,
+      "confidence": 0.934
+    },
+    {
+      "word": "tiger,",
+      "start": 18.2,
+      "end": 18.63,
+      "confidence": 0.971
+    },
+    {
+      "word": "whale,",
+      "start": 24.44,
+      "end": 24.91,
+      "confidence": 0.911
+    },
+    {
+      "word": "fox,",
+      "start": 30.83,
+      "end": 31.32,
+      "confidence": 0.916
+    },
+    {
+      "word": "goat,",
+      "start": 36.36,
+      "end": 36.56,
+      "confidence": 0.913
+    },
+    {
+      "word": "ant,",
+      "start": 42.37,
+      "end": 42.6,
+      "confidence": 0.923
+    },
+    {
+      "word": "sheep,",
+      "start": 48.02,
+      "end": 48.59,
+      "confidence": 0.924
+    },
+    {
+      "word": "zebra",
+      "start": 54.61,
+      "end": 54.89,
+      "confidence": 0.922
+    }
+  ]
+}

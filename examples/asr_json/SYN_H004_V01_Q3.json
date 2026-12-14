@@ -1,0 +1,87 @@
+{
+  "audio_file": "SYN_H004_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H004_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "planet, perfect, picture, paint, people, paperclip, perhaps, parcel, possible, pillow, popular, piano, prepare",
+  "word_count": 13,
+  "word_timestamps": [
+    {
+      "word": "planet,",
+      "start": 0.48,
+      "end": 0.79,
+      "confidence": 0.932
+    },
+    {
+      "word": "perfect,",
+      "start": 4.9,
+      "end": 5.33,
+      "confidence": 0.958
+    },
+    {
+      "word": "picture,",
+      "start": 9.26,
+      "end": 9.7,
+      "confidence": 0.936
+    },
+    {
+      "word": "paint,",
+      "start": 14.46,
+      "end": 14.96,
+      "confidence": 0.95
+    },
+    {
+      "word": "people,",
+      "start": 18.64,
+      "end": 19.12,
+      "confidence": 0.934
+    },
+    {
+      "word": "paperclip,",
+      "start": 23.29,
+      "end": 23.49,
+      "confidence": 0.927
+    },
+    {
+      "word": "perhaps,",
+      "start": 28.09,
+      "end": 28.35,
+      "confidence": 0.914
+    },
+    {
+      "word": "parcel,",
+      "start": 32.48,
+      "end": 32.78,
+      "confidence": 0.923
+    },
+    {
+      "word": "possible,",
+      "start": 37.28,
+      "end": 37.61,
+      "confidence": 0.931
+    },
+    {
+      "word": "pillow,",
+      "start": 41.66,
+      "end": 42.09,
+      "confidence": 0.928
+    },
+    {
+      "word": "popular,",
+      "start": 46.71,
+      "end": 47.13,
+      "confidence": 0.94
+    },
+    {
+      "word": "piano,",
+      "start": 51.43,
+      "end": 51.63,
+      "confidence": 0.96
+    },
+    {
+      "word": "prepare",
+      "start": 55.49,
+      "end": 55.91,
+      "confidence": 0.931
+    }
+  ]
+}

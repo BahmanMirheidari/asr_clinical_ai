@@ -1,0 +1,219 @@
+{
+  "audio_file": "SYN_H007_V01_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_H007_V01_Q1.wav",
+  "duration": 20.0,
+  "transcript": "A small dog is looking at a ball. A bag is resting on the floor. A cup sits beside a plate. The window is open near a chair. A person is standing beside a table.",
+  "word_count": 35,
+  "word_timestamps": [
+    {
+      "word": "A",
+      "start": 0.04,
+      "end": 0.22,
+      "confidence": 0.967
+    },
+    {
+      "word": "small",
+      "start": 0.65,
+      "end": 1.02,
+      "confidence": 0.961
+    },
+    {
+      "word": "dog",
+      "start": 1.2,
+      "end": 1.57,
+      "confidence": 0.959
+    },
+    {
+      "word": "is",
+      "start": 1.77,
+      "end": 2.14,
+      "confidence": 0.929
+    },
+    {
+      "word": "looking",
+      "start": 2.33,
+      "end": 2.7,
+      "confidence": 0.942
+    },
+    {
+      "word": "at",
+      "start": 2.89,
+      "end": 3.26,
+      "confidence": 0.91
+    },
+    {
+      "word": "a",
+      "start": 3.48,
+      "end": 3.85,
+      "confidence": 0.91
+    },
+    {
+      "word": "ball.",
+      "start": 4.01,
+      "end": 4.38,
+      "confidence": 0.935
+    },
+    {
+      "word": "A",
+      "start": 4.63,
+      "end": 5.0,
+      "confidence": 0.968
+    },
+    {
+      "word": "bag",
+      "start": 5.16,
+      "end": 5.53,
+      "confidence": 0.906
+    },
+    {
+      "word": "is",
+      "start": 5.8,
+      "end": 6.01,
+      "confidence": 0.952
+    },
+    {
+      "word": "resting",
+      "start": 6.33,
+      "end": 6.67,
+      "confidence": 0.935
+    },
+    {
+      "word": "on",
+      "start": 6.86,
+      "end": 7.14,
+      "confidence": 0.954
+    },
+    {
+      "word": "the",
+      "start": 7.46,
+      "end": 7.71,
+      "confidence": 0.93
+    },
+    {
+      "word": "floor.",
+      "start": 8.05,
+      "end": 8.23,
+      "confidence": 0.904
+    },
+    {
+      "word": "A",
+      "start": 8.65,
+      "end": 8.91,
+      "confidence": 0.914
+    },
+    {
+      "word": "cup",
+      "start": 9.17,
+      "end": 9.54,
+      "confidence": 0.96
+    },
+    {
+      "word": "sits",
+      "start": 9.71,
+      "end": 9.95,
+      "confidence": 0.972
+    },
+    {
+      "word": "beside",
+      "start": 10.3,
+      "end": 10.62,
+      "confidence": 0.953
+    },
+    {
+      "word": "a",
+      "start": 10.93,
+      "end": 11.29,
+      "confidence": 0.949
+    },
+    {
+      "word": "plate.",
+      "start": 11.51,
+      "end": 11.81,
+      "confidence": 0.905
+    },
+    {
+      "word": "The",
+      "start": 12.06,
+      "end": 12.38,
+      "confidence": 0.967
+    },
+    {
+      "word": "window",
+      "start": 12.64,
+      "end": 13.01,
+      "confidence": 0.961
+    },
+    {
+      "word": "is",
+      "start": 13.2,
+      "end": 13.58,
+      "confidence": 0.968
+    },
+    {
+      "word": "open",
+      "start": 13.74,
+      "end": 13.93,
+      "confidence": 0.967
+    },
+    {
+      "word": "near",
+      "start": 14.31,
+      "end": 14.69,
+      "confidence": 0.994
+    },
+    {
+      "word": "a",
+      "start": 14.93,
+      "end": 15.22,
+      "confidence": 0.925
+    },
+    {
+      "word": "chair.",
+      "start": 15.47,
+      "end": 15.66,
+      "confidence": 0.961
+    },
+    {
+      "word": "A",
+      "start": 16.05,
+      "end": 16.22,
+      "confidence": 0.976
+    },
+    {
+      "word": "person",
+      "start": 16.62,
+      "end": 16.84,
+      "confidence": 0.961
+    },
+    {
+      "word": "is",
+      "start": 17.15,
+      "end": 17.33,
+      "confidence": 0.967
+    },
+    {
+      "word": "standing",
+      "start": 17.76,
+      "end": 18.04,
+      "confidence": 0.956
+    },
+    {
+      "word": "beside",
+      "start": 18.36,
+      "end": 18.57,
+      "confidence": 0.948
+    },
+    {
+      "word": "a",
+      "start": 18.94,
+      "end": 19.31,
+      "confidence": 0.981
+    },
+    {
+      "word": "table.",
+      "start": 19.51,
+      "end": 19.74,
+      "confidence": 0.994
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "audio_file": "SYN_D001_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D001_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "purpose, paint",
+  "word_count": 2,
+  "word_timestamps": [
+    {
+      "word": "purpose,",
+      "start": 2.78,
+      "end": 2.97,
+      "confidence": 0.995
+    },
+    {
+      "word": "paint",
+      "start": 33.11,
+      "end": 33.27,
+      "confidence": 0.924
+    }
+  ]
+}

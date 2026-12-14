@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_M019_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M019_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "ant, sheep, lion, eagle, rabbit, bear",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "ant,",
+      "start": 1.27,
+      "end": 1.48,
+      "confidence": 0.971
+    },
+    {
+      "word": "sheep,",
+      "start": 11.01,
+      "end": 11.54,
+      "confidence": 0.961
+    },
+    {
+      "word": "lion,",
+      "start": 20.75,
+      "end": 20.97,
+      "confidence": 0.991
+    },
+    {
+      "word": "eagle,",
+      "start": 31.38,
+      "end": 31.63,
+      "confidence": 0.922
+    },
+    {
+      "word": "rabbit,",
+      "start": 40.25,
+      "end": 40.74,
+      "confidence": 0.945
+    },
+    {
+      "word": "bear",
+      "start": 50.99,
+      "end": 51.35,
+      "confidence": 0.98
+    }
+  ]
+}

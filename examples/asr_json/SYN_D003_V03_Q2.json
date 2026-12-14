@@ -1,0 +1,27 @@
+{
+  "audio_file": "SYN_D003_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D003_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "sheep, whale, tiger",
+  "word_count": 3,
+  "word_timestamps": [
+    {
+      "word": "sheep,",
+      "start": 1.27,
+      "end": 1.5,
+      "confidence": 0.905
+    },
+    {
+      "word": "whale,",
+      "start": 22.76,
+      "end": 23.05,
+      "confidence": 0.931
+    },
+    {
+      "word": "tiger",
+      "start": 42.11,
+      "end": 42.4,
+      "confidence": 0.975
+    }
+  ]
+}

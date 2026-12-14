@@ -1,0 +1,27 @@
+{
+  "audio_file": "SYN_D002_V02_Q1.wav",
+  "audio_path": "synthetic_audio/SYN_D002_V02_Q1.wav",
+  "duration": 20.0,
+  "transcript": "Um, a dog.",
+  "word_count": 3,
+  "word_timestamps": [
+    {
+      "word": "Um,",
+      "start": 0.98,
+      "end": 1.43,
+      "confidence": 0.961
+    },
+    {
+      "word": "a",
+      "start": 6.78,
+      "end": 7.21,
+      "confidence": 0.935
+    },
+    {
+      "word": "dog.",
+      "start": 14.04,
+      "end": 14.36,
+      "confidence": 0.931
+    }
+  ]
+}

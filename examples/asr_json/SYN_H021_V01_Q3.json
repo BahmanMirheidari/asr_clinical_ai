@@ -1,0 +1,63 @@
+{
+  "audio_file": "SYN_H021_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H021_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "present, puddle, pleasant, possible, perfect, pepper, parade, promise, pocketbook",
+  "word_count": 9,
+  "word_timestamps": [
+    {
+      "word": "present,",
+      "start": 0.21,
+      "end": 0.7,
+      "confidence": 0.981
+    },
+    {
+      "word": "puddle,",
+      "start": 7.27,
+      "end": 7.72,
+      "confidence": 0.962
+    },
+    {
+      "word": "pleasant,",
+      "start": 14.32,
+      "end": 14.76,
+      "confidence": 0.942
+    },
+    {
+      "word": "possible,",
+      "start": 20.8,
+      "end": 21.13,
+      "confidence": 0.954
+    },
+    {
+      "word": "perfect,",
+      "start": 27.18,
+      "end": 27.48,
+      "confidence": 0.955
+    },
+    {
+      "word": "pepper,",
+      "start": 33.83,
+      "end": 34.38,
+      "confidence": 0.97
+    },
+    {
+      "word": "parade,",
+      "start": 40.59,
+      "end": 41.07,
+      "confidence": 0.974
+    },
+    {
+      "word": "promise,",
+      "start": 47.52,
+      "end": 47.94,
+      "confidence": 0.992
+    },
+    {
+      "word": "pocketbook",
+      "start": 53.81,
+      "end": 54.28,
+      "confidence": 0.989
+    }
+  ]
+}

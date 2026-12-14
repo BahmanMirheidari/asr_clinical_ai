@@ -1,0 +1,81 @@
+{
+  "audio_file": "SYN_M007_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M007_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "deer, bear, monkey, ant, otter, mouse, horse, tiger, eagle, cat, zebra, dolphin",
+  "word_count": 12,
+  "word_timestamps": [
+    {
+      "word": "deer,",
+      "start": 0.02,
+      "end": 0.59,
+      "confidence": 0.944
+    },
+    {
+      "word": "bear,",
+      "start": 5.27,
+      "end": 5.49,
+      "confidence": 0.902
+    },
+    {
+      "word": "monkey,",
+      "start": 10.04,
+      "end": 10.43,
+      "confidence": 0.988
+    },
+    {
+      "word": "ant,",
+      "start": 15.67,
+      "end": 16.09,
+      "confidence": 0.941
+    },
+    {
+      "word": "otter,",
+      "start": 20.72,
+      "end": 21.17,
+      "confidence": 0.983
+    },
+    {
+      "word": "mouse,",
+      "start": 25.05,
+      "end": 25.56,
+      "confidence": 0.972
+    },
+    {
+      "word": "horse,",
+      "start": 30.18,
+      "end": 30.56,
+      "confidence": 0.955
+    },
+    {
+      "word": "tiger,",
+      "start": 35.2,
+      "end": 35.51,
+      "confidence": 0.965
+    },
+    {
+      "word": "eagle,",
+      "start": 40.55,
+      "end": 40.94,
+      "confidence": 0.918
+    },
+    {
+      "word": "cat,",
+      "start": 45.58,
+      "end": 46.16,
+      "confidence": 0.994
+    },
+    {
+      "word": "zebra,",
+      "start": 50.3,
+      "end": 50.69,
+      "confidence": 0.957
+    },
+    {
+      "word": "dolphin",
+      "start": 55.47,
+      "end": 55.85,
+      "confidence": 0.922
+    }
+  ]
+}

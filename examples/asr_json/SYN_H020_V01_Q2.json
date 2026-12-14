@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_H020_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H020_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "monkey, deer, sheep, whale, cat, bear, otter, dolphin, eagle, horse",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "monkey,",
+      "start": 0.38,
+      "end": 0.7,
+      "confidence": 0.992
+    },
+    {
+      "word": "deer,",
+      "start": 6.26,
+      "end": 6.47,
+      "confidence": 0.957
+    },
+    {
+      "word": "sheep,",
+      "start": 12.64,
+      "end": 13.11,
+      "confidence": 0.935
+    },
+    {
+      "word": "whale,",
+      "start": 18.87,
+      "end": 19.19,
+      "confidence": 0.971
+    },
+    {
+      "word": "cat,",
+      "start": 24.05,
+      "end": 24.6,
+      "confidence": 0.905
+    },
+    {
+      "word": "bear,",
+      "start": 30.49,
+      "end": 30.81,
+      "confidence": 0.974
+    },
+    {
+      "word": "otter,",
+      "start": 36.17,
+      "end": 36.59,
+      "confidence": 0.953
+    },
+    {
+      "word": "dolphin,",
+      "start": 42.01,
+      "end": 42.46,
+      "confidence": 0.925
+    },
+    {
+      "word": "eagle,",
+      "start": 48.29,
+      "end": 48.8,
+      "confidence": 0.977
+    },
+    {
+      "word": "horse",
+      "start": 54.07,
+      "end": 54.51,
+      "confidence": 0.958
+    }
+  ]
+}

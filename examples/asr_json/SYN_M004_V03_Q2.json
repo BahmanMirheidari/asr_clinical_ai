@@ -1,0 +1,69 @@
+{
+  "audio_file": "SYN_M004_V03_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M004_V03_Q2.wav",
+  "duration": 60.0,
+  "transcript": "rabbit, monkey, goat, bear, sheep, dolphin, deer, cat, otter, horse",
+  "word_count": 10,
+  "word_timestamps": [
+    {
+      "word": "rabbit,",
+      "start": 0.14,
+      "end": 0.41,
+      "confidence": 0.982
+    },
+    {
+      "word": "monkey,",
+      "start": 6.04,
+      "end": 6.3,
+      "confidence": 0.92
+    },
+    {
+      "word": "goat,",
+      "start": 12.68,
+      "end": 12.89,
+      "confidence": 0.974
+    },
+    {
+      "word": "bear,",
+      "start": 18.07,
+      "end": 18.28,
+      "confidence": 0.922
+    },
+    {
+      "word": "sheep,",
+      "start": 24.68,
+      "end": 25.02,
+      "confidence": 0.97
+    },
+    {
+      "word": "dolphin,",
+      "start": 30.49,
+      "end": 30.67,
+      "confidence": 0.992
+    },
+    {
+      "word": "deer,",
+      "start": 36.5,
+      "end": 36.75,
+      "confidence": 0.975
+    },
+    {
+      "word": "cat,",
+      "start": 42.1,
+      "end": 42.55,
+      "confidence": 0.924
+    },
+    {
+      "word": "otter,",
+      "start": 48.1,
+      "end": 48.27,
+      "confidence": 0.911
+    },
+    {
+      "word": "horse",
+      "start": 54.35,
+      "end": 54.72,
+      "confidence": 0.971
+    }
+  ]
+}

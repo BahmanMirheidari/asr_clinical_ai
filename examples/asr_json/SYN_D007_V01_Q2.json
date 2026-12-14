@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_D007_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D007_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "fox, whale, frog, mouse, sheep, panda",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "fox,",
+      "start": 1.29,
+      "end": 1.49,
+      "confidence": 0.918
+    },
+    {
+      "word": "whale,",
+      "start": 10.55,
+      "end": 11.05,
+      "confidence": 0.909
+    },
+    {
+      "word": "frog,",
+      "start": 20.41,
+      "end": 20.97,
+      "confidence": 0.991
+    },
+    {
+      "word": "mouse,",
+      "start": 30.21,
+      "end": 30.57,
+      "confidence": 0.903
+    },
+    {
+      "word": "sheep,",
+      "start": 41.08,
+      "end": 41.65,
+      "confidence": 0.91
+    },
+    {
+      "word": "panda",
+      "start": 50.22,
+      "end": 50.75,
+      "confidence": 0.924
+    }
+  ]
+}

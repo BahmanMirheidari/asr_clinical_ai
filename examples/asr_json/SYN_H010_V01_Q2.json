@@ -1,0 +1,63 @@
+{
+  "audio_file": "SYN_H010_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_H010_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "goat, panda, rabbit, dolphin, ant, fox, eagle, mouse, bear",
+  "word_count": 9,
+  "word_timestamps": [
+    {
+      "word": "goat,",
+      "start": 0.79,
+      "end": 0.99,
+      "confidence": 0.961
+    },
+    {
+      "word": "panda,",
+      "start": 6.76,
+      "end": 7.31,
+      "confidence": 0.926
+    },
+    {
+      "word": "rabbit,",
+      "start": 13.53,
+      "end": 13.96,
+      "confidence": 0.984
+    },
+    {
+      "word": "dolphin,",
+      "start": 20.03,
+      "end": 20.47,
+      "confidence": 0.901
+    },
+    {
+      "word": "ant,",
+      "start": 27.33,
+      "end": 27.53,
+      "confidence": 0.914
+    },
+    {
+      "word": "fox,",
+      "start": 33.51,
+      "end": 33.73,
+      "confidence": 0.947
+    },
+    {
+      "word": "eagle,",
+      "start": 40.99,
+      "end": 41.24,
+      "confidence": 0.906
+    },
+    {
+      "word": "mouse,",
+      "start": 46.81,
+      "end": 47.34,
+      "confidence": 0.944
+    },
+    {
+      "word": "bear",
+      "start": 53.5,
+      "end": 53.69,
+      "confidence": 0.911
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_M006_V01_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M006_V01_Q2.wav",
+  "duration": 60.0,
+  "transcript": "goat, whale, bear, dolphin, horse, zebra, cat, sheep",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "goat,",
+      "start": 0.49,
+      "end": 0.83,
+      "confidence": 0.949
+    },
+    {
+      "word": "whale,",
+      "start": 8.12,
+      "end": 8.32,
+      "confidence": 0.94
+    },
+    {
+      "word": "bear,",
+      "start": 15.23,
+      "end": 15.45,
+      "confidence": 0.906
+    },
+    {
+      "word": "dolphin,",
+      "start": 23.5,
+      "end": 23.75,
+      "confidence": 0.903
+    },
+    {
+      "word": "horse,",
+      "start": 31.01,
+      "end": 31.53,
+      "confidence": 0.98
+    },
+    {
+      "word": "zebra,",
+      "start": 37.64,
+      "end": 37.97,
+      "confidence": 0.948
+    },
+    {
+      "word": "cat,",
+      "start": 45.99,
+      "end": 46.25,
+      "confidence": 0.966
+    },
+    {
+      "word": "sheep",
+      "start": 53.57,
+      "end": 53.79,
+      "confidence": 0.994
+    }
+  ]
+}

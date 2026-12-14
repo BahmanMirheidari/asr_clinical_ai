@@ -1,0 +1,51 @@
+{
+  "audio_file": "SYN_M004_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M004_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "possible, purple, planet, perfect, purpose, pepper, peach",
+  "word_count": 7,
+  "word_timestamps": [
+    {
+      "word": "possible,",
+      "start": 1.12,
+      "end": 1.57,
+      "confidence": 0.918
+    },
+    {
+      "word": "purple,",
+      "start": 9.61,
+      "end": 10.14,
+      "confidence": 0.982
+    },
+    {
+      "word": "planet,",
+      "start": 17.34,
+      "end": 17.53,
+      "confidence": 0.905
+    },
+    {
+      "word": "perfect,",
+      "start": 26.35,
+      "end": 26.82,
+      "confidence": 0.955
+    },
+    {
+      "word": "purpose,",
+      "start": 34.82,
+      "end": 35.17,
+      "confidence": 0.956
+    },
+    {
+      "word": "pepper,",
+      "start": 42.99,
+      "end": 43.18,
+      "confidence": 0.971
+    },
+    {
+      "word": "peach",
+      "start": 52.58,
+      "end": 53.0,
+      "confidence": 0.935
+    }
+  ]
+}

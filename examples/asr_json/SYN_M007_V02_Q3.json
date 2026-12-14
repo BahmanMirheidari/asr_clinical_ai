@@ -1,0 +1,57 @@
+{
+  "audio_file": "SYN_M007_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M007_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "parcel, pocket, paper, puddle, piano, purpose, purple, prepare",
+  "word_count": 8,
+  "word_timestamps": [
+    {
+      "word": "parcel,",
+      "start": 0.69,
+      "end": 1.05,
+      "confidence": 0.959
+    },
+    {
+      "word": "pocket,",
+      "start": 8.31,
+      "end": 8.56,
+      "confidence": 0.918
+    },
+    {
+      "word": "paper,",
+      "start": 15.74,
+      "end": 15.97,
+      "confidence": 0.974
+    },
+    {
+      "word": "puddle,",
+      "start": 23.16,
+      "end": 23.62,
+      "confidence": 0.902
+    },
+    {
+      "word": "piano,",
+      "start": 31.12,
+      "end": 31.63,
+      "confidence": 0.939
+    },
+    {
+      "word": "purpose,",
+      "start": 37.64,
+      "end": 38.2,
+      "confidence": 0.96
+    },
+    {
+      "word": "purple,",
+      "start": 45.39,
+      "end": 45.6,
+      "confidence": 0.965
+    },
+    {
+      "word": "prepare",
+      "start": 53.52,
+      "end": 54.03,
+      "confidence": 0.905
+    }
+  ]
+}

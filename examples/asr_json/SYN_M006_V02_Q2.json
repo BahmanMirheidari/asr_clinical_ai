@@ -1,0 +1,75 @@
+{
+  "audio_file": "SYN_M006_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_M006_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "whale, panda, frog, bear, zebra, sheep, eagle, monkey, ant, mouse, horse",
+  "word_count": 11,
+  "word_timestamps": [
+    {
+      "word": "whale,",
+      "start": 0.04,
+      "end": 0.42,
+      "confidence": 0.95
+    },
+    {
+      "word": "panda,",
+      "start": 5.48,
+      "end": 5.99,
+      "confidence": 0.979
+    },
+    {
+      "word": "frog,",
+      "start": 11.18,
+      "end": 11.75,
+      "confidence": 0.929
+    },
+    {
+      "word": "bear,",
+      "start": 16.36,
+      "end": 16.75,
+      "confidence": 0.967
+    },
+    {
+      "word": "zebra,",
+      "start": 22.15,
+      "end": 22.59,
+      "confidence": 0.931
+    },
+    {
+      "word": "sheep,",
+      "start": 27.29,
+      "end": 27.54,
+      "confidence": 0.916
+    },
+    {
+      "word": "eagle,",
+      "start": 33.13,
+      "end": 33.39,
+      "confidence": 0.962
+    },
+    {
+      "word": "monkey,",
+      "start": 38.22,
+      "end": 38.58,
+      "confidence": 0.933
+    },
+    {
+      "word": "ant,",
+      "start": 43.7,
+      "end": 43.98,
+      "confidence": 0.922
+    },
+    {
+      "word": "mouse,",
+      "start": 49.35,
+      "end": 49.85,
+      "confidence": 0.929
+    },
+    {
+      "word": "horse",
+      "start": 54.75,
+      "end": 55.3,
+      "confidence": 0.977
+    }
+  ]
+}

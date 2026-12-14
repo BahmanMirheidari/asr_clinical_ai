@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_H022_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H022_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "paint, puddle, piano, prepare, pleasant, pepper",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "paint,",
+      "start": 0.31,
+      "end": 0.79,
+      "confidence": 0.975
+    },
+    {
+      "word": "puddle,",
+      "start": 10.71,
+      "end": 10.96,
+      "confidence": 0.955
+    },
+    {
+      "word": "piano,",
+      "start": 20.21,
+      "end": 20.7,
+      "confidence": 0.982
+    },
+    {
+      "word": "prepare,",
+      "start": 30.79,
+      "end": 31.24,
+      "confidence": 0.992
+    },
+    {
+      "word": "pleasant,",
+      "start": 41.17,
+      "end": 41.7,
+      "confidence": 0.987
+    },
+    {
+      "word": "pepper",
+      "start": 51.18,
+      "end": 51.58,
+      "confidence": 0.918
+    }
+  ]
+}

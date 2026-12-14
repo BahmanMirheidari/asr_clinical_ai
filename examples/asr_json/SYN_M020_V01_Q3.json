@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_M020_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M020_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "piano, porch, popular, present, promise, purple",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "piano,",
+      "start": 0.99,
+      "end": 1.54,
+      "confidence": 0.974
+    },
+    {
+      "word": "porch,",
+      "start": 10.62,
+      "end": 11.15,
+      "confidence": 0.923
+    },
+    {
+      "word": "popular,",
+      "start": 21.08,
+      "end": 21.4,
+      "confidence": 0.994
+    },
+    {
+      "word": "present,",
+      "start": 31.33,
+      "end": 31.68,
+      "confidence": 0.955
+    },
+    {
+      "word": "promise,",
+      "start": 40.4,
+      "end": 40.65,
+      "confidence": 0.977
+    },
+    {
+      "word": "purple",
+      "start": 50.97,
+      "end": 51.55,
+      "confidence": 0.905
+    }
+  ]
+}

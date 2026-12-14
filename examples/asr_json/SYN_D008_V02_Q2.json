@@ -1,0 +1,45 @@
+{
+  "audio_file": "SYN_D008_V02_Q2.wav",
+  "audio_path": "synthetic_audio/SYN_D008_V02_Q2.wav",
+  "duration": 60.0,
+  "transcript": "cat, deer, dog, mouse, panda, monkey",
+  "word_count": 6,
+  "word_timestamps": [
+    {
+      "word": "cat,",
+      "start": 0.27,
+      "end": 0.49,
+      "confidence": 0.977
+    },
+    {
+      "word": "deer,",
+      "start": 10.17,
+      "end": 10.55,
+      "confidence": 0.909
+    },
+    {
+      "word": "dog,",
+      "start": 20.44,
+      "end": 20.98,
+      "confidence": 0.995
+    },
+    {
+      "word": "mouse,",
+      "start": 31.3,
+      "end": 31.83,
+      "confidence": 0.961
+    },
+    {
+      "word": "panda,",
+      "start": 40.75,
+      "end": 41.16,
+      "confidence": 0.981
+    },
+    {
+      "word": "monkey",
+      "start": 51.32,
+      "end": 51.82,
+      "confidence": 0.99
+    }
+  ]
+}

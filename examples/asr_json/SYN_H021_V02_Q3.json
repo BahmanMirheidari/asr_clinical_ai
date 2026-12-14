@@ -1,0 +1,81 @@
+{
+  "audio_file": "SYN_H021_V02_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_H021_V02_Q3.wav",
+  "duration": 60.0,
+  "transcript": "promise, possible, pleasant, perhaps, popular, parcel, porch, perfect, patient, puzzle, purple, paper",
+  "word_count": 12,
+  "word_timestamps": [
+    {
+      "word": "promise,",
+      "start": 0.4,
+      "end": 0.95,
+      "confidence": 0.907
+    },
+    {
+      "word": "possible,",
+      "start": 5.35,
+      "end": 5.65,
+      "confidence": 0.959
+    },
+    {
+      "word": "pleasant,",
+      "start": 10.42,
+      "end": 10.76,
+      "confidence": 0.935
+    },
+    {
+      "word": "perhaps,",
+      "start": 15.6,
+      "end": 16.04,
+      "confidence": 0.955
+    },
+    {
+      "word": "popular,",
+      "start": 20.11,
+      "end": 20.32,
+      "confidence": 0.978
+    },
+    {
+      "word": "parcel,",
+      "start": 25.71,
+      "end": 26.02,
+      "confidence": 0.982
+    },
+    {
+      "word": "porch,",
+      "start": 30.44,
+      "end": 31.0,
+      "confidence": 0.911
+    },
+    {
+      "word": "perfect,",
+      "start": 35.02,
+      "end": 35.46,
+      "confidence": 0.948
+    },
+    {
+      "word": "patient,",
+      "start": 40.43,
+      "end": 40.84,
+      "confidence": 0.944
+    },
+    {
+      "word": "puzzle,",
+      "start": 45.32,
+      "end": 45.78,
+      "confidence": 0.946
+    },
+    {
+      "word": "purple,",
+      "start": 50.26,
+      "end": 50.72,
+      "confidence": 0.939
+    },
+    {
+      "word": "paper",
+      "start": 55.33,
+      "end": 55.89,
+      "confidence": 0.909
+    }
+  ]
+}

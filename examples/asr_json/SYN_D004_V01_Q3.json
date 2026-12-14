@@ -1,0 +1,39 @@
+{
+  "audio_file": "SYN_D004_V01_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_D004_V01_Q3.wav",
+  "duration": 60.0,
+  "transcript": "patient, protect, piano, paint, perhaps",
+  "word_count": 5,
+  "word_timestamps": [
+    {
+      "word": "patient,",
+      "start": 0.16,
+      "end": 0.47,
+      "confidence": 0.98
+    },
+    {
+      "word": "protect,",
+      "start": 13.47,
+      "end": 13.97,
+      "confidence": 0.912
+    },
+    {
+      "word": "piano,",
+      "start": 24.7,
+      "end": 25.08,
+      "confidence": 0.945
+    },
+    {
+      "word": "paint,",
+      "start": 36.61,
+      "end": 36.84,
+      "confidence": 0.9
+    },
+    {
+      "word": "perhaps",
+      "start": 48.75,
+      "end": 49.0,
+      "confidence": 0.963
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "audio_file": "SYN_M009_V03_Q3.wav",
+  "audio_path": "synthetic_audio/SYN_M009_V03_Q3.wav",
+  "duration": 60.0,
+  "transcript": "purpose, possible, pocketbook, prepare, parade, paint, promise, picture, protect, puddle, paperclip, present",
+  "word_count": 12,
+  "word_timestamps": [
+    {
+      "word": "purpose,",
+      "start": 0.56,
+      "end": 0.76,
+      "confidence": 0.994
+    },
+    {
+      "word": "possible,",
+      "start": 5.2,
+      "end": 5.66,
+      "confidence": 0.96
+    },
+    {
+      "word": "pocketbook,",
+      "start": 10.02,
+      "end": 10.4,
+      "confidence": 0.928
+    },
+    {
+      "word": "prepare,",
+      "start": 15.29,
+      "end": 15.86,
+      "confidence": 0.973
+    },
+    {
+      "word": "parade,",
+      "start": 20.11,
+      "end": 20.48,
+      "confidence": 0.963
+    },
+    {
+      "word": "paint,",
+      "start": 25.41,
+      "end": 25.63,
+      "confidence": 0.953
+    },
+    {
+      "word": "promise,",
+      "start": 30.04,
+      "end": 30.34,
+      "confidence": 0.979
+    },
+    {
+      "word": "picture,",
+      "start": 35.62,
+      "end": 36.03,
+      "confidence": 0.918
+    },
+    {
+      "word": "protect,",
+      "start": 40.36,
+      "end": 40.85,
+      "confidence": 0.979
+    },
+    {
+      "word": "puddle,",
+      "start": 45.48,
+      "end": 46.02,
+      "confidence": 0.972
+    },
+    {
+      "word": "paperclip,",
+      "start": 50.22,
+      "end": 50.61,
+      "confidence": 0.939
+    },
+    {
+      "word": "present",
+      "start": 55.6,
+      "end": 55.87,
+      "confidence": 0.916
+    }
+  ]
+}
