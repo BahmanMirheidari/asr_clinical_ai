@@ -84,6 +84,10 @@ python -m clinical_asr_api.import_data \
 
 ## Run locally
 
+This quick start is for checking API startup and data storage. `/predict` will
+remain unavailable until you complete the model training step below with
+`--fit-final` and point `CLINICAL_ASR_MODEL_DIR` at the generated model files.
+
 ```bash
 python -m venv .venv
 source .venv/bin/activate
@@ -147,13 +151,67 @@ python -m clinical_asr_api.train \
   --model-dir data/models
 ```
 
-Diagnosis (`DIAG`) uses TF-IDF plus logistic regression. PHQ-9, GAD-7, MoCA
-total, and each available MoCA subscore use TF-IDF plus Ridge regression.
-The transcripts from a visit are concatenated with their question IDs (for
-example, `Q1: ...` and `Q3: ...`), so one visit-level model can use text from
-multiple prompts. Empty questions add no text. Age and gender are not model
-features. Missing outcome labels are excluded separately per target, never
-imputed as zero.
+By default, diagnosis (`DIAG`) uses TF-IDF plus logistic regression. PHQ-9,
+GAD-7, MoCA total, and each available MoCA subscore use TF-IDF plus Ridge
+regression. Optional `roberta` and `bert` backends use frozen pretrained
+embeddings: each question is encoded separately and put into its stable Q1-Q14
+feature slot, then the visit-level vectors are fit with Logistic Regression or
+Ridge. This preserves prompt identity and makes missing questions zero-filled.
+Age and gender are not model features. Missing outcome labels are excluded
+separately per target, never imputed as zero.
+
+Select the backend with `--model-backend`. Transformer backends require the
+optional PyTorch/Transformers dependencies and download the selected pretrained
+weights from Hugging Face on first use. On Intel Macs, the installed Python
+version matters: official PyTorch wheels are available for this platform with
+Python 3.12, but not Python 3.13. This repository's default `.venv` may use
+Python 3.13, so create a separate environment for RoBERTa/BERT instead of
+replacing it:
+
+```bash
+python3.12 -m venv .venv-roberta
+.venv-roberta/bin/python -m pip install --upgrade pip
+.venv-roberta/bin/python -m pip install --index-url https://pypi.org/simple -e '.[test,transformers]'
+```
+
+For the transformer commands, use `.venv-roberta/bin/python` (not `.venv/bin/python`):
+
+```bash
+.venv-roberta/bin/python -m clinical_asr_api.train \
+  --database data/research_deidentified/research.sqlite3 \
+  --output-dir data/research_deidentified/evaluation \
+  --cv-folds 5 \
+  --model-backend roberta
+```
+
+To use BERT instead, select `--model-backend bert`. The defaults are
+`FacebookAI/roberta-base` and `google-bert/bert-base-uncased`; `--encoder-model`
+can specify another compatible Hugging Face encoder. Example:
+
+```bash
+.venv-roberta/bin/python -m clinical_asr_api.train \
+  --database data/research_deidentified/research.sqlite3 \
+  --output-dir data/research_deidentified/evaluation \
+  --cv-folds 5 \
+  --model-backend bert \
+  --encoder-model google-bert/bert-base-uncased \
+  --fit-final \
+  --model-dir data/research_deidentified/models
+```
+
+Run the same evaluation command separately for `tfidf`, `roberta`, and/or
+`bert` to compare them on identical participant-grouped splits. Every generated
+artifact identifies its backend in its filename and CSV content, for example
+`predictions_roberta.csv`, `metrics_roberta.csv`, `summary_roberta.md`,
+`diagnosis_cv_roberta_confusion.png`, `manifest_roberta.json`, and
+`diagnosis_roberta.joblib`. Inference selects the manifest using
+`CLINICAL_ASR_MODEL_BACKEND=tfidf|roberta|bert`; the returned JSON includes
+`model_backend`, and its plot path is suffixed with the backend name.
+
+Transformer embeddings are cached once per visit during an evaluation run, but
+the encoder itself is not fine-tuned. Compare scores on human-labeled data; a
+pretrained encoder is not guaranteed to outperform TF-IDF, and its embedding
+contributions are not word-level explanations.
 
 The splitter groups on `research_ID`; repeat visits cannot appear on both sides
 of a fold. The holdout reserves approximately 20% of participant groups and
@@ -161,22 +219,30 @@ the 5-fold CV uses only the remaining training participants, so the two
 prediction sets do not overlap. CV gives one out-of-fold prediction per
 eligible training visit. Continuous scores are stratified using temporary rank
 bins for fold balance; the model still predicts the original numeric score.
-Metrics are visit-level: participants with more recorded visits contribute
-more observations. If the intended result is one estimate per participant,
-aggregate predictions by participant before scoring.
+Metrics are reported at both visit and participant units. Participant-level
+rows average a participant's regression outcomes/predictions across their
+evaluated visits; diagnosis uses the modal actual visit label and the mean of
+visit-level class probabilities. This summary treats repeat visits as one
+participant observation and is reported alongside, not instead of, visit-level
+metrics.
 
-The evaluation directory contains:
+The evaluation directory contains backend-suffixed files, including:
 
-- `predictions.csv`: actual and predicted values, fold, participant/visit IDs,
+- `predictions_<backend>.csv`: actual and predicted values, backend, fold, participant/visit IDs,
   evaluation scope, and class probability JSON where applicable
-- `metrics.csv`: holdout and pooled out-of-fold accuracy, balanced accuracy,
+- `predictions_participant_<backend>.csv`: predictions aggregated to one row per
+  participant, target, and evaluation scope, with visit count and visit values
+- `metrics_<backend>.csv`: holdout and pooled out-of-fold accuracy, balanced accuracy,
   macro F1, macro and per-class sensitivity/specificity, MAE, RMSE, R2, and
-  fold mean/SD
-- `question_coverage.csv`: nonempty/missing visit transcript count for Q1-Q14
-- `summary.md` and PNG plots: confusion matrices and one-vs-rest ROC for
+  fold mean/SD; diagnosis includes macro one-vs-rest ROC AUC. The report and CSV
+  include 95% participant-cluster bootstrap percentile intervals for available
+  metrics (500 resamples); intervals can be unavailable when too few valid
+  class-preserving resamples are possible.
+- `question_coverage_<backend>.csv`: nonempty/missing visit transcript count for Q1-Q14
+- `summary_<backend>.md` and suffixed PNG plots: confusion matrices and one-vs-rest ROC for
   diagnosis; predicted-vs-actual/error-bar and residual plots for scores; a
   question coverage plot
-- `data/models/manifest.json` and one `.joblib` per target when `--fit-final`
+- `data/models/manifest_<backend>.json` and one backend-suffixed `.joblib` per target when `--fit-final`
   is provided
 
 The classification probabilities are uncalibrated. API score intervals use
@@ -241,64 +307,142 @@ curl http://127.0.0.1:8000/participants/D003
 
 #### 3. Evaluate, then fit final models
 
-The evaluation always produces a participant-grouped holdout and CV results.
-This command uses a 20% holdout and 5 folds over the remaining training
-participants. `--fit-final` additionally refits one final model per available
-target on all labeled records and saves it for local prediction:
+The evaluation produces a participant-grouped 20% holdout and 5-fold CV on the
+remaining training participants. This first command demonstrates the TF-IDF
+classical baseline and writes its fitted artifacts for Step D:
 
 ```bash
 .venv/bin/python -m clinical_asr_api.train \
   --database data/synthetic_demo/research.sqlite3 \
   --output-dir data/synthetic_demo/evaluation \
   --cv-folds 5 \
+  --model-backend tfidf \
   --fit-final \
   --model-dir data/synthetic_demo/models
 ```
 
-Open `data/synthetic_demo/evaluation/summary.md` for metrics and plot links.
-The directory also contains `predictions.csv`, `metrics.csv`,
-`question_coverage.csv`, and PNG plots. The model directory contains
-`manifest.json` and one `.joblib` per fitted target. The CV/holdout models
-measure evaluation performance; the final refit models are separate artifacts
-for prediction. Synthetic metrics and models are demonstrations only.
+Open `data/synthetic_demo/evaluation/summary_tfidf.md` for metrics and plot
+links. The directory also contains `predictions_tfidf.csv`, `metrics_tfidf.csv`,
+`question_coverage_tfidf.csv`, and suffixed PNG plots. The model directory
+contains `manifest_tfidf.json` and one TF-IDF `.joblib` per fitted target. The
+CV/holdout models measure evaluation performance; the final refit models are
+separate artifacts for prediction. Synthetic metrics and models are
+demonstrations only.
 
-#### 4. Start the local API and request a prediction
-
-In a terminal that stays open, start the API bound to loopback:
+To use RoBERTa instead, install RAG support into the Python 3.12 environment
+and run the same database/splits with that backend. Use its matching metrics
+file in Step C and its model directory/backend setting in Step D:
 
 ```bash
+.venv-roberta/bin/python -m pip install --index-url https://pypi.org/simple -e '.[test,transformers,rag]'
+.venv-roberta/bin/python -m clinical_asr_api.train \
+  --database data/synthetic_demo/research.sqlite3 \
+  --output-dir data/synthetic_demo/evaluation \
+  --cv-folds 5 \
+  --model-backend roberta \
+  --fit-final \
+  --model-dir data/synthetic_demo/models
+```
+
+#### C. Compare Llama/RAG on the same held-out participants
+
+Install the optional LangChain/LangGraph dependencies in the environment you
+will use to run the API/evaluator, and make sure Ollama is running:
+
+```bash
+.venv/bin/python -m pip install -e '.[test,rag]'
+ollama pull llama3.1
+ollama pull nomic-embed-text
+```
+
+No `data/approved_evidence` folder is required for evaluation: each fold's RAG
+examples are built from that fold's training visits and human labels. Do not
+use the static full-cohort demo index for CV; it can contain held-out labels.
+Start with the diagnosis holdout smoke test, comparing against the TF-IDF
+metrics produced in Step 3:
+
+```bash
+.venv/bin/python -m clinical_asr_api.evaluate_agentic \
+  --database data/synthetic_demo/research.sqlite3 \
+  --output-dir data/synthetic_demo/agentic_evaluation \
+  --model llama3.1 \
+  --targets diagnosis \
+  --evaluation-scope holdout \
+  --classical-metrics data/synthetic_demo/evaluation/metrics_tfidf.csv
+```
+
+The commands above use TF-IDF and `.venv`. If Step 3 used RoBERTa, use
+`.venv-roberta/bin/python` for the evaluator and use
+`--classical-metrics data/synthetic_demo/evaluation/metrics_roberta.csv` instead.
+
+Then run the full holdout plus CV comparison when ready. This can take a long
+time with local Llama on a CPU; progress is printed per fold and visit:
+
+```bash
+.venv/bin/python -m clinical_asr_api.evaluate_agentic \
+  --database data/synthetic_demo/research.sqlite3 \
+  --output-dir data/synthetic_demo/agentic_evaluation \
+  --model llama3.1 \
+  --targets diagnosis,phq9_total,gad7_total,moca_total,moca_subscores \
+  --evaluation-scope both \
+  --classical-metrics data/synthetic_demo/evaluation/metrics_tfidf.csv
+```
+
+For RoBERTa, use `.venv-roberta/bin/python` and the RoBERTa metrics path here
+too.
+
+This writes separate agentic predictions, metrics, and report files plus a
+comparison CSV. Llama emits hard labels rather than class probabilities, so
+agentic diagnosis AUC is unavailable. These synthetic results only test the
+workflow; they are not clinical evidence.
+
+#### 4. Start the local API and infer on a new visit
+
+Start the API in a terminal that stays open. The example below enables both the
+classical TF-IDF models and local Llama/RAG proposals. The static index built
+from `examples` is only for a synthetic smoke test; for research, index
+approved sources and eligible training examples only:
+
+```bash
+.venv/bin/python -m clinical_asr_api.evidence_graph \
+  --source-dir examples \
+  --index-dir data/synthetic_demo/rag_index
+
 CLINICAL_ASR_DB=data/synthetic_demo/research.sqlite3 \
 CLINICAL_ASR_MODEL_DIR=data/synthetic_demo/models \
+CLINICAL_ASR_MODEL_BACKEND=tfidf \
+CLINICAL_ASR_RAG_ENABLED=true \
+CLINICAL_ASR_RAG_INDEX=data/synthetic_demo/rag_index \
+CLINICAL_ASR_OLLAMA_MODEL=llama3.1 \
+CLINICAL_ASR_OLLAMA_EMBEDDING_MODEL=nomic-embed-text \
   .venv/bin/uvicorn clinical_asr_api.main:app --app-dir src \
   --host 127.0.0.1 --port 8000
 ```
 
-In another terminal, check health, read the imported participant, and submit
-the sample Q3 JSON as one same-visit prediction request:
+If Step 3 fitted RoBERTa, run Uvicorn from `.venv-roberta/bin/uvicorn` and set
+`CLINICAL_ASR_MODEL_BACKEND=roberta`; keep the same model directory. The API
+loads `manifest_<backend>.json`, so the backend must match the fitted artifact.
+
+In another terminal, submit all available questions for one new visit together
+as a JSON array. All records must identify the same visit in `audio_file`;
+replace the directory and filename prefix with your unseen session's ASR files:
 
 ```bash
 curl http://127.0.0.1:8000/health
-curl http://127.0.0.1:8000/participants/D003
+.venv/bin/python -c 'import json,pathlib; p=pathlib.Path("/path/to/new_asr_json"); print(json.dumps([json.loads(f.read_text()) for f in sorted(p.glob("NEW_SESSION_Q*.json"))]))' \
+  > /tmp/new-visit.json
 curl -X POST http://127.0.0.1:8000/predict \
   -H 'Content-Type: application/json' \
-  --data-binary @examples/asr_json/SYN_D003_V01_Q3.json
+  --data-binary @/tmp/new-visit.json
 ```
 
-To submit all available Q1-Q3 records for one visit as a JSON array:
-
-```bash
-.venv/bin/python -c 'import json,pathlib; p=pathlib.Path("examples/asr_json"); print(json.dumps([json.loads(f.read_text()) for f in sorted(p.glob("SYN_D003_V01_Q*.json"))]))' \
-  > /tmp/session.json
-curl -X POST http://127.0.0.1:8000/predict \
-  -H 'Content-Type: application/json' \
-  --data-binary @/tmp/session.json
-```
-
-The response contains a diagnosis class and uncalibrated class probabilities,
-score estimates and empirical error intervals, included transcripts, missing
-question IDs, and model-weighted terms by question. These terms are model
-associations, not clinical facts. A single unlabeled request cannot produce
-evaluation metrics or plots.
+The response contains classical `predictions`, separate `agentic_prediction`,
+`evidence_analysis`, the question transcripts used, missing question IDs, and
+`visualization_url`. Open the returned URL to view the new visit against the
+fitted training cohort. This inference plot is not a new evaluation report;
+accuracy and other evaluation metrics remain in the offline Step 3/C reports.
+The bundled index and sample inputs are synthetic smoke-test fixtures only;
+they do not count as unseen clinical data or meaningful model evaluation.
 
 #### Use your own research data
 
@@ -344,12 +488,11 @@ transport and storage protections, audit/retention policies, and operational
 monitoring), plus independent clinical and technical validation. The current
 safe example is a loopback-only local demonstration.
 
-The response contains a diagnosis class and uncalibrated class probabilities,
-numeric score estimates with empirical error intervals, the question
-transcripts used, missing/empty question IDs, and model-weighted terms per
-question. Those terms are associations for researcher review, not causal
-explanations or clinical facts. An unlabeled request cannot produce
-accuracy/fit metrics; use the saved evaluation report and plots for those.
+The `/predict` response keeps `predictions` (classical), `agentic_prediction`
+(Llama/RAG), and `evidence_analysis` separate. Classical model associations
+are not causal explanations; agentic scores and labels are unvalidated
+hypotheses. An unlabeled request cannot produce accuracy/fit metrics; use the
+saved evaluation reports and plots for those.
 
 Response shape (values abbreviated):
 
@@ -375,18 +518,151 @@ Response shape (values abbreviated):
 The numbers above only illustrate the response format; they are not results
 from real data.
 
-### Llama, LangGraph, and RAG
+### Optional local Llama evidence retrieval
 
-They are **not currently integrated**. The score/class predictors are
-scikit-learn models, not Llama outputs. Llama could later support optional,
-human-reviewed transcript structuring; RAG could retrieve an approved codebook
-or protocol with citations. Neither should generate outcome labels or replace
-supervised evaluation. LangGraph is useful only if a real multi-step workflow
-needs orchestration and audit logging. The actual integrations are pending the
-model/runtime and trusted knowledge-source requirements.
+The supervised diagnosis and score models remain scikit-learn pipelines. An
+optional local LangGraph workflow can retrieve approved protocol/codebook
+documents and human-reviewed examples, then produce quote-grounded observations
+for review. It does not create or change diagnosis/score predictions. Evidence
+findings are hypothesis-generating, not clinical explanations or proof.
 
-The generated cohort is only a software demonstration. Its synthetic
-class-dependent response lengths are deliberately artificial, so evaluation
-metrics from it are not evidence of clinical performance.
+Install the optional integration and pull the local generation and embedding
+models with Ollama:
+
+```bash
+.venv/bin/python -m pip install -e '.[test,rag]'
+ollama pull llama3.1
+ollama pull nomic-embed-text
+```
+
+The source directory is not created or populated automatically. For a software
+smoke test, index the bundled synthetic corpus (not clinical evidence):
+
+```bash
+.venv-roberta/bin/python -m clinical_asr_api.evidence_graph \
+  --source-dir examples \
+  --index-dir data/synthetic_demo/rag_index
+```
+
+For real research workflows, create a source directory and put only approved,
+de-identified material in it. Supported files are `.csv`, `.json`, `.md`, and
+`.txt`; CSV rows and JSON list entries are indexed as separate documents. The
+directory must contain at least one supported, nonempty file. The index command
+copies normalized source text to the configured local index directory:
+
+```bash
+.venv/bin/python -m clinical_asr_api.evidence_graph \
+  --source-dir data/approved_evidence \
+  --index-dir data/rag_index
+```
+
+At API startup, local Ollama embeddings build an in-memory vector index from
+those documents. Enable the evidence workflow and point the API at the index:
+
+```bash
+CLINICAL_ASR_RAG_ENABLED=true \
+CLINICAL_ASR_RAG_INDEX=data/rag_index \
+CLINICAL_ASR_OLLAMA_MODEL=llama3.1 \
+CLINICAL_ASR_OLLAMA_EMBEDDING_MODEL=nomic-embed-text \
+  .venv/bin/uvicorn clinical_asr_api.main:app --app-dir src \
+  --host 127.0.0.1 --port 8000
+```
+
+The `/predict` response returns two distinct prediction types:
+
+- `predictions`: classical supervised-model outputs from the selected TF-IDF,
+  RoBERTa, or BERT backend
+- `agentic_prediction`: an independent local Llama proposal based on the input
+  transcript and retrieved approved protocol/example documents, with its own
+  proposed diagnosis, available score estimates, exact transcript quotes, and
+  source IDs. Empty or unsupported scores can be null; estimates are not
+  calibrated or validated.
+
+`evidence_analysis` separately reports transcript clues relative to the
+classical outputs. The agentic model does not see those classical predictions
+when generating its proposal, and neither output is allowed to overwrite the
+other. The response also returns `visualization_url`; opening that URL shows
+the predicted class probabilities beside training-cohort class shares and each
+score estimate against its training distribution. Score bands are empirical
+cross-validation errors, not clinical thresholds or formal confidence
+intervals. Plots are stored under the model directory's `prediction_plots`
+folder by default.
+
+The classical and agentic pipelines have separate evaluation outputs. The
+agentic evaluator below reuses the participant-grouped splits and reports its
+own metrics; it does not use or change the classical model's predictions. Its
+RAG index is rebuilt from training-fold examples, never held-out participant
+labels. Keep human-reviewed labels as ground truth. There is no automatic
+"high accuracy" promotion threshold: define acceptance criteria on an
+independent, representative, human-labeled cohort. The bundled synthetic
+cohort is only a software demonstration and provides no evidence of clinical
+performance.
+
+#### Evaluate Llama/RAG on the same splits
+
+The agentic evaluator reuses the same participant-grouped split algorithm and
+seeds as the classical evaluator. It automatically builds fold-specific RAG
+evidence from that fold's training visits and human labels, then evaluates only
+held-out visits. An optional `--protocol-dir` adds the same approved reference
+documents to every fold. Do not point this evaluator at the static full-cohort
+`rag_index`; that index may include held-out labels.
+
+Start with diagnosis to confirm Ollama and the RAG workflow, then add score
+targets. Each held-out request includes all question transcripts for that visit.
+The evaluator calls the LLM once per target and held-out visit, so evaluating
+all MoCA subscores can take considerably longer than the diagnosis-only run.
+
+```bash
+.venv-roberta/bin/python -m clinical_asr_api.evaluate_agentic \
+  --database data/synthetic_demo/research.sqlite3 \
+  --output-dir data/synthetic_demo/agentic_evaluation \
+  --model llama3.1 \
+  --targets diagnosis \
+  --evaluation-scope holdout \
+  --classical-metrics data/synthetic_demo/evaluation/metrics_roberta.csv
+```
+
+To evaluate all configured targets, use:
+
+```bash
+.venv-roberta/bin/python -m clinical_asr_api.evaluate_agentic \
+  --database data/synthetic_demo/research.sqlite3 \
+  --output-dir data/synthetic_demo/agentic_evaluation \
+  --model llama3.1 \
+  --targets diagnosis,phq9_total,gad7_total,moca_total,moca_subscores \
+  --evaluation-scope both \
+  --classical-metrics data/synthetic_demo/evaluation/metrics_roberta.csv
+```
+
+If you have approved external protocol/codebook documents, provide their
+directory with `--protocol-dir data/approved_evidence`. That directory must
+contain supported non-empty `.csv`, `.json`, `.md`, or `.txt` files. It is
+optional: fold training examples are generated from the database automatically.
+The output includes `predictions_agentic_<model>.csv`,
+`predictions_agentic_participant_<model>.csv`, `metrics_agentic_<model>.csv`,
+and `summary_agentic_<model>.md`. Metrics include classification and regression
+measures plus participant-clustered 95% intervals. Llama does not emit class
+probabilities, so AUC is explicitly unavailable for this path. Unanswered
+outputs are retained and counted rather than silently treated as correct.
+When `--classical-metrics` is supplied, the run also writes a
+`comparison_<classical>_vs_agentic_<model>.csv` with side-by-side estimates and
+confidence intervals. It computes metric deltas only when observation counts,
+participant counts, and the actual visit/participant IDs match; otherwise the
+row is marked unpaired. The comparison requires the classical evaluation to
+have used the same database, split seeds, and target definitions.
+If the agentic run has already finished, create or refresh only the comparison
+without calling Ollama again:
+
+```bash
+.venv-roberta/bin/python -m clinical_asr_api.evaluate_agentic \
+  --output-dir data/synthetic_demo/agentic_evaluation \
+  --model llama3.1 \
+  --classical-metrics data/synthetic_demo/evaluation/metrics_roberta.csv \
+  --compare-existing
+```
+
+This compares model behavior on the same held-out split; it does not validate
+agentic proposals as clinical diagnoses or questionnaire scores. Results on
+the bundled synthetic cohort only demonstrate software behavior.
 
 Run tests with `pytest`.

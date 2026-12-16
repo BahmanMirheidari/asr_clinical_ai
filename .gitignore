@@ -1,9 +1,12 @@
 .venv/
+.venv-*/
 __pycache__/
 .pytest_cache/
 *.py[cod]
 .env
 data/
+models/
 *.sqlite3
 *.db
 *.egg-info/
+.DS_Store

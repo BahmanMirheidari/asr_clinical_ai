@@ -5,6 +5,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import httpx
+import pytest
 
 from clinical_asr_api.import_data import import_outcomes, import_visits
 from clinical_asr_api.main import create_app
@@ -259,7 +260,7 @@ def test_imports_research_csv_and_asr_json(tmp_path):
     }
 
 
-def test_evaluation_predictions_keep_participants_grouped(tmp_path):
+def test_evaluation_predictions_keep_participants_grouped(tmp_path, monkeypatch):
     database = tmp_path / "training.sqlite3"
     initialize(database)
     for index in range(20):
@@ -329,10 +330,13 @@ def test_evaluation_predictions_keep_participants_grouped(tmp_path):
 
     output_dir = tmp_path / "results"
     predictions_path, metrics_path = run_evaluation(database, output_dir)
+    participant_predictions_path = output_dir / "predictions_participant_tfidf.csv"
     with predictions_path.open(newline="", encoding="utf-8") as file:
         predictions = list(csv.DictReader(file))
     with metrics_path.open(newline="", encoding="utf-8") as file:
         metrics = list(csv.DictReader(file))
+    with participant_predictions_path.open(newline="", encoding="utf-8") as file:
+        participant_predictions = list(csv.DictReader(file))
 
     diagnosis_cv = [
         row for row in predictions if row["target"] == "diagnosis" and row["evaluation"] == "cv"
@@ -362,12 +366,38 @@ def test_evaluation_predictions_keep_participants_grouped(tmp_path):
         ("moca_subscores.attention", "holdout"),
     }
     assert all(row["class_probabilities"] for row in diagnosis_cv)
-    assert (output_dir / "summary.md").is_file()
-    assert (output_dir / "diagnosis_cv_confusion.png").is_file()
+    assert (output_dir / "summary_tfidf.md").is_file()
+    assert (output_dir / "diagnosis_cv_tfidf_confusion.png").is_file()
     metrics_by_target = {row["target"]: row for row in metrics if row["evaluation"] == "cv"}
     assert metrics_by_target["diagnosis"]["sensitivity_macro"]
     assert metrics_by_target["phq9_total"]["rmse"]
     assert metrics_by_target["phq9_total"]["training_scope"] == "holdout_training_partition"
+    assert (output_dir / "predictions_participant_tfidf.csv").is_file()
+    p00_aggregates = [
+        row
+        for row in participant_predictions
+        if row["target"] == "diagnosis" and row["participant_id"] == "P00"
+    ]
+    assert p00_aggregates
+    assert all(int(row["n_visits_aggregated"]) == 2 for row in p00_aggregates)
+    diagnosis_cv_metrics = next(
+        row
+        for row in metrics
+        if row["target"] == "diagnosis"
+        and row["evaluation"] == "cv"
+        and row["unit"] == "visit"
+    )
+    assert diagnosis_cv_metrics["roc_auc"]
+    assert diagnosis_cv_metrics["roc_auc_ci95_lower"]
+    assert diagnosis_cv_metrics["roc_auc_ci95_upper"]
+    assert diagnosis_cv_metrics["macro_f1_ci95_lower"]
+    assert any(
+        row["target"] == "phq9_total"
+        and row["evaluation"] == "cv"
+        and row["unit"] == "participant"
+        and row.get("rmse_ci95_lower")
+        for row in metrics
+    )
 
     model_dir = tmp_path / "models"
     manifest_path = fit_final_models(database, model_dir, predictions_path)
@@ -400,7 +430,499 @@ def test_evaluation_predictions_keep_participants_grouped(tmp_path):
     assert "Q14" not in response_body["questions_missing_or_empty"]
     prediction_body = response_body["predictions"]
     assert prediction_body["diagnosis"]["class_probabilities"]
+    assert response_body["evidence_analysis"] is None
+    plot_response = request(app, "GET", response_body["visualization_url"])
+    assert plot_response.status_code == 200
+    assert plot_response.headers["content-type"] == "image/png"
     assert set(
         prediction_body["diagnosis"]["model_weighted_terms_by_question"]
     ) == {"Q1", "Q3", "Q14"}
     assert prediction_body["phq9_total"]["empirical_90pct_interval"]
+
+    import numpy as np
+    from clinical_asr_api import main as api_module
+    from clinical_asr_api import train as training_module
+
+    def fake_features(question_texts, backend, model_name=None):
+        features = np.zeros((1, 28), dtype=np.float32)
+        for question_id, text in question_texts.items():
+            position = (int(question_id[1:]) - 1) * 2
+            features[0, position] = 1.0 if "class A" in text else -1.0
+            features[0, position + 1] = len(text)
+        return features
+
+    monkeypatch.setattr(training_module, "encode_question_features", fake_features)
+    roberta_predictions, roberta_metrics = run_evaluation(
+        database, output_dir, backend="roberta"
+    )
+    assert roberta_predictions.name == "predictions_roberta.csv"
+    assert roberta_metrics.name == "metrics_roberta.csv"
+    assert (output_dir / "summary_roberta.md").is_file()
+    with roberta_metrics.open(newline="", encoding="utf-8") as file:
+        assert {row["model_backend"] for row in csv.DictReader(file)} == {"roberta"}
+
+    roberta_manifest = fit_final_models(
+        database, model_dir, roberta_predictions, backend="roberta"
+    )
+    assert roberta_manifest.name == "manifest_roberta.json"
+    monkeypatch.setattr(api_module, "encode_question_features", fake_features)
+    monkeypatch.setenv("CLINICAL_ASR_MODEL_BACKEND", "roberta")
+    roberta_app = create_app(tmp_path / "roberta-predict.sqlite3", model_dir)
+    roberta_response = request(
+        roberta_app,
+        "POST",
+        "/predict",
+        {"audio_file": "unseen_roberta_Q1.wav", "transcript": "new response"},
+    )
+    assert roberta_response.status_code == 200
+    roberta_body = roberta_response.json()
+    assert roberta_body["model_backend"] == "roberta"
+    assert "/prediction-plots/roberta/" in roberta_body["visualization_url"]
+    assert roberta_body["predictions"]["diagnosis"][
+        "model_embedding_contributions_by_question"
+    ]
+
+
+def test_evaluation_rejects_database_without_labeled_transcripts(tmp_path):
+    database = tmp_path / "empty.sqlite3"
+    initialize(database)
+
+    with pytest.raises(ValueError, match="No labeled visits with nonempty transcripts"):
+        run_evaluation(database, tmp_path / "evaluation")
+
+
+def test_agentic_evaluation_reuses_classical_splits_and_excludes_heldout_evidence(tmp_path):
+    from clinical_asr_api.evaluate_agentic import run_agentic_evaluation
+    from clinical_asr_api.train import _make_splits, _target_rows, load_training_rows
+
+    database = tmp_path / "agentic-training.sqlite3"
+    initialize(database)
+    for index in range(20):
+        participant_id = f"A{index:02}"
+        diagnosis = "HC" if index % 2 == 0 else "MCI"
+        save_visit(
+            database,
+            {
+                "participant_id": participant_id,
+                "visit_id": "visit-1",
+                "recorded_at": None,
+                "dir_name": None,
+                "responses": [
+                    {
+                        "question_id": "Q1",
+                        "text": f"participant={participant_id} synthetic response",
+                        "timestamp": None,
+                    }
+                ],
+            },
+        )
+        save_outcome(
+            database,
+            participant_id,
+            "visit-1",
+            {
+                "diagnosis": diagnosis,
+                "phq9_total": None,
+                "gad7_total": None,
+                "moca_total": None,
+                "age": None,
+                "gender": None,
+                "moca_subscores": {},
+            },
+        )
+
+    indexed_participants_by_split = []
+
+    def predictor_factory(documents, requested_target):
+        assert requested_target == "diagnosis"
+        indexed_participants = {
+            document.metadata["participant_id"]
+            for document in documents
+            if document.metadata.get("participant_id")
+        }
+        indexed_participants_by_split.append(indexed_participants)
+
+        def predict(transcript):
+            test_participant = transcript.split("participant=", 1)[1].split()[0]
+            assert test_participant not in indexed_participants
+            return {"diagnosis_label": "HC", "rationale_findings": []}
+
+        return predict
+
+    output = run_agentic_evaluation(
+        database,
+        tmp_path / "agentic-results",
+        predictor_factory=predictor_factory,
+        targets=["diagnosis"],
+    )
+    with output["predictions"].open(newline="", encoding="utf-8") as file:
+        agentic_rows = list(csv.DictReader(file))
+
+    samples = _target_rows(load_training_rows(database), "diagnosis")[0]
+    holdout_splits = _make_splits(samples, "diagnosis", "classification", 5, 42)
+    holdout_train, holdout_test = holdout_splits[0]
+    expected_holdout = {samples[int(index)]["participant_id"] for index in holdout_test}
+    cv_samples = [samples[int(index)] for index in holdout_train]
+    cv_splits = _make_splits(cv_samples, "diagnosis", "classification", 5, 43)
+    expected_cv = {
+        (fold, cv_samples[int(index)]["participant_id"])
+        for fold, (_, test_indices) in enumerate(cv_splits, start=1)
+        for index in test_indices
+    }
+    actual_holdout = {
+        row["participant_id"] for row in agentic_rows if row["evaluation"] == "holdout"
+    }
+    actual_cv = {
+        (int(row["fold"]), row["participant_id"])
+        for row in agentic_rows
+        if row["evaluation"] == "cv"
+    }
+    assert actual_holdout == expected_holdout
+    assert actual_cv == expected_cv
+    assert len(indexed_participants_by_split) == 6
+    assert output["participant_predictions"].is_file()
+    assert output["metrics"].is_file()
+    assert output["summary"].is_file()
+
+
+def test_agentic_classical_comparison_requires_matching_sample_counts(tmp_path):
+    from clinical_asr_api.evaluate_agentic import _write_metric_comparison
+
+    agentic_path = tmp_path / "metrics_agentic_llama3_1.csv"
+    classical_path = tmp_path / "metrics_roberta.csv"
+    rows = {
+        agentic_path: [
+            {
+                "evaluation": "holdout",
+                "target": "diagnosis",
+                "task": "classification",
+                "unit": "visit",
+                "status": "completed",
+                "n_observations": "1",
+                "n_participants": "1",
+                "n_unanswered": "0",
+                "accuracy": "0.6",
+                "accuracy_ci95_lower": "0.4",
+                "accuracy_ci95_upper": "0.8",
+            },
+            {
+                "evaluation": "cv",
+                "target": "phq9_total",
+                "task": "regression",
+                "unit": "visit",
+                "status": "completed",
+                "n_observations": "1",
+                "n_participants": "1",
+                "n_unanswered": "1",
+                "mae": "2.0",
+            },
+        ],
+        classical_path: [
+            {
+                "evaluation": "holdout",
+                "target": "diagnosis",
+                "task": "classification",
+                "unit": "visit",
+                "status": "completed",
+                "n_observations": "1",
+                "n_participants": "1",
+                "accuracy": "0.8",
+                "roc_auc": "0.9",
+            },
+            {
+                "evaluation": "cv",
+                "target": "phq9_total",
+                "task": "regression",
+                "unit": "visit",
+                "status": "completed",
+                "n_observations": "1",
+                "n_participants": "1",
+                "mae": "1.0",
+            },
+            {
+                "evaluation": "cv",
+                "target": "phq9_total",
+                "task": "regression",
+                "unit": "visit",
+                "status": "completed",
+                "n_observations": "2",
+                "n_participants": "2",
+                "mae": "1.0",
+            },
+        ],
+    }
+    for path, records in rows.items():
+        with path.open("w", newline="", encoding="utf-8") as file:
+            writer = csv.DictWriter(file, fieldnames=sorted({key for row in records for key in row}))
+            writer.writeheader()
+            writer.writerows(records)
+    prediction_rows = {
+        tmp_path / "predictions_agentic_llama3_1.csv": [
+            {"evaluation": "holdout", "target": "diagnosis", "participant_id": "P1", "visit_id": "V1", "predicted": "HC"},
+            {"evaluation": "cv", "target": "phq9_total", "participant_id": "P1", "visit_id": "V2", "predicted": "3"},
+        ],
+        tmp_path / "predictions_roberta.csv": [
+            {"evaluation": "holdout", "target": "diagnosis", "participant_id": "P1", "visit_id": "V1", "predicted": "HC"},
+            {"evaluation": "cv", "target": "phq9_total", "participant_id": "P1", "visit_id": "V2", "predicted": "4"},
+            {"evaluation": "cv", "target": "phq9_total", "participant_id": "P2", "visit_id": "V2", "predicted": "5"},
+        ],
+    }
+    for path, records in prediction_rows.items():
+        with path.open("w", newline="", encoding="utf-8") as file:
+            writer = csv.DictWriter(file, fieldnames=list(records[0]))
+            writer.writeheader()
+            writer.writerows(records)
+
+    output_path = _write_metric_comparison(
+        agentic_path, classical_path, tmp_path, "llama3_1"
+    )
+    with output_path.open(newline="", encoding="utf-8") as file:
+        comparison_rows = list(csv.DictReader(file))
+    classification_comparison = next(
+        row for row in comparison_rows if row["target"] == "diagnosis"
+    )
+    regression_comparison = next(
+        row for row in comparison_rows if row["target"] == "phq9_total"
+    )
+
+    assert classification_comparison["paired_delta_valid"] == "True"
+    assert classification_comparison["same_sample_ids"] == "True"
+    assert float(classification_comparison["accuracy_agentic_minus_classical"]) == pytest.approx(-0.2)
+    assert classification_comparison["roc_auc_agentic"] == ""
+    assert regression_comparison["paired_delta_valid"] == "False"
+    assert regression_comparison["same_sample_ids"] == "False"
+    assert regression_comparison["mae_agentic_minus_classical"] == ""
+
+
+def test_transformer_question_features_keep_question_positions():
+    import numpy as np
+
+    from clinical_asr_api.text_features import encode_question_features
+
+    calls = []
+
+    def fake_encoder(texts, model_name):
+        calls.append((texts, model_name))
+        return np.asarray([[1.0, 2.0], [3.0, 4.0]], dtype=np.float32)
+
+    features = encode_question_features(
+        {"Q1": "first response", "Q3": "third response"},
+        "roberta",
+        encoder=fake_encoder,
+    )
+
+    assert features.shape == (1, 28)
+    assert np.array_equal(features[0, 0:2], [1.0, 2.0])
+    assert np.array_equal(features[0, 2:4], [0.0, 0.0])
+    assert np.array_equal(features[0, 4:6], [3.0, 4.0])
+    assert calls == [(["first response", "third response"], "FacebookAI/roberta-base")]
+
+
+def test_transformer_dependency_guidance_for_intel_macos_python_313():
+    from clinical_asr_api.text_features import transformer_dependency_guidance
+
+    message = transformer_dependency_guidance(
+        system="darwin", machine="x86_64", python_version=(3, 13)
+    )
+
+    assert "Python 3.12 environment" in message
+    assert "https://pypi.org/simple" in message
+
+
+def test_evidence_graph_adds_findings_without_changing_predictions(tmp_path):
+    database = tmp_path / "training.sqlite3"
+    initialize(database)
+    for participant_id, diagnosis in (("P001", "HC"), ("P002", "MCI")):
+        save_visit(
+            database,
+            {
+                "participant_id": participant_id,
+                "visit_id": "visit-1",
+                "recorded_at": None,
+                "dir_name": None,
+                "responses": [{"question_id": "Q1", "text": f"{diagnosis} words", "timestamp": None}],
+            },
+        )
+        save_outcome(
+            database,
+            participant_id,
+            "visit-1",
+            {
+                "diagnosis": diagnosis,
+                "phq9_total": None,
+                "gad7_total": None,
+                "moca_total": None,
+                "age": None,
+                "gender": None,
+                "moca_subscores": {},
+            },
+        )
+    output_dir = tmp_path / "results"
+    predictions_path, _ = run_evaluation(database, output_dir)
+    model_dir = tmp_path / "models"
+    fit_final_models(database, model_dir, predictions_path)
+
+    class EvidenceRunner:
+        def invoke(self, state):
+            assert "diagnosis" in state["predictions"]
+            assert "transcript class" in state["transcript"]
+            return {
+                "report": {"findings": [], "limitations": ["test"]},
+                "agentic_prediction": {
+                    "model_backend": "llama_rag_agentic",
+                    "diagnosis_label": "HC",
+                    "phq9_total": 2,
+                    "gad7_total": 1,
+                    "moca_total": 28,
+                    "moca_subscores": {},
+                    "rationale_findings": [],
+                    "limitations": [],
+                    "retrieved_sources": [],
+                },
+            }
+
+    app = create_app(
+        tmp_path / "predict.sqlite3", model_dir, evidence_runner=EvidenceRunner()
+    )
+    response = request(
+        app,
+        "POST",
+        "/predict",
+        {"audio_file": "new_session_Q1.wav", "transcript": "transcript class new"},
+    )
+    assert response.status_code == 200
+    body = response.json()
+    assert body["evidence_analysis"]["limitations"] == ["test"]
+    assert body["agentic_prediction"]["diagnosis_label"] == "HC"
+    assert body["agentic_prediction"]["model_backend"] == "llama_rag_agentic"
+    assert body["predictions"]["diagnosis"]["predicted_class"] in {"HC", "MCI"}
+
+
+def test_rag_indexer_normalizes_csv_and_json_sources(tmp_path):
+    pytest.importorskip("langchain_ollama")
+    pytest.importorskip("langgraph")
+    from clinical_asr_api import evidence_graph
+
+    source_dir = tmp_path / "approved_sources"
+    source_dir.mkdir()
+    (source_dir / "protocol.md").write_text("Approved protocol excerpt.", encoding="utf-8")
+    (source_dir / "labels.csv").write_text(
+        "label,description\nHC,Human-reviewed example\n", encoding="utf-8"
+    )
+    (source_dir / "records.json").write_text(
+        json.dumps([{"transcript": "example one"}, {"transcript": "example two"}]),
+        encoding="utf-8",
+    )
+
+    index_dir = tmp_path / "rag_index"
+    assert evidence_graph.index_knowledge(source_dir, index_dir) == 4
+    indexed = json.loads((index_dir / "documents.json").read_text(encoding="utf-8"))
+    assert len(indexed) == 4
+    assert any(document["metadata"].get("row") == 2 for document in indexed)
+    assert sum(document["metadata"].get("entry", 0) > 0 for document in indexed) == 2
+
+    class FakeEmbeddings:
+        def embed_documents(self, texts):
+            return [[float(index + 1), 1.0] for index, _ in enumerate(texts)]
+
+        def embed_query(self, text):
+            return [1.0, 1.0]
+
+    class FakeStructuredModel:
+        def with_structured_output(self, schema):
+            self.schema = schema
+            return self
+
+        def invoke(self, messages):
+            if self.schema is evidence_graph.AgenticPrediction:
+                return evidence_graph.AgenticPrediction(
+                    diagnosis_label="MCI",
+                    phq9_total=8,
+                    gad7_total=4,
+                    moca_total=24,
+                    moca_subscores={"attention": 4},
+                    rationale_findings=[
+                        evidence_graph.AgenticFinding(
+                            target="diagnosis_label",
+                            transcript_quote="example one",
+                            rationale="A test-only cited rationale.",
+                            source_ids=["S1", "unknown"],
+                        ),
+                        evidence_graph.AgenticFinding(
+                            target="phq9_total",
+                            transcript_quote="not in transcript",
+                            rationale="Fabricated quote",
+                            source_ids=["S1"],
+                        ),
+                    ],
+                    limitations=[],
+                )
+            return evidence_graph.EvidenceReport(
+                findings=[
+                    evidence_graph.EvidenceFinding(
+                        target="diagnosis",
+                        transcript_quote="example one",
+                        observation="Quoted example text",
+                        interpretation="A test-only observation",
+                        source_ids=["S1", "unknown"],
+                    ),
+                    evidence_graph.EvidenceFinding(
+                        target="diagnosis",
+                        transcript_quote="not in transcript",
+                        observation="Fabricated quote",
+                        interpretation="Must be rejected",
+                        source_ids=["S1"],
+                    ),
+                ],
+                limitations=[],
+            )
+
+    monkeypatch = pytest.MonkeyPatch()
+    monkeypatch.setattr(
+        evidence_graph, "_embeddings", lambda base_url, embedding_model: FakeEmbeddings()
+    )
+    monkeypatch.setattr(
+        evidence_graph, "ChatOllama", lambda **kwargs: FakeStructuredModel()
+    )
+    try:
+        graph = evidence_graph.create_evidence_graph(
+            index_dir, "local-test-model", "http://localhost", "local-test-embeddings"
+        )
+        result = graph.invoke(
+            {"transcript": "example one", "predictions": {"diagnosis": "HC"}}
+        )
+    finally:
+        monkeypatch.undo()
+    assert len(result["report"]["findings"]) == 1
+    assert result["report"]["findings"][0]["source_ids"] == ["S1"]
+    assert result["report"]["retrieved_sources"][0]["source"]
+    agentic = result["agentic_prediction"]
+    assert agentic["diagnosis_label"] == "MCI"
+    assert agentic["phq9_total"] == 8
+    assert len(agentic["rationale_findings"]) == 1
+    assert agentic["rationale_findings"][0]["source_ids"] == ["S1"]
+    assert agentic["model_backend"] == "llama_rag_agentic"
+
+
+def test_rag_index_cli_reports_empty_source_directory(tmp_path, monkeypatch, capsys):
+    pytest.importorskip("langchain_ollama")
+    from clinical_asr_api import evidence_graph
+
+    source_dir = tmp_path / "empty_sources"
+    source_dir.mkdir()
+    monkeypatch.setattr(
+        "sys.argv",
+        [
+            "evidence_graph",
+            "--source-dir",
+            str(source_dir),
+            "--index-dir",
+            str(tmp_path / "index"),
+        ],
+    )
+
+    with pytest.raises(SystemExit) as error:
+        evidence_graph.main()
+
+    assert error.value.code == 2
+    assert "No supported, nonempty source files found" in capsys.readouterr().err
